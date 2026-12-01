@@ -1,0 +1,91 @@
+{
+ "reports": {
+  "extraction": {
+   "clean_pdf": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "gold": 495
+   },
+   "phone_photo": {
+    "precision": 0.982,
+    "recall": 0.948,
+    "gold": 232
+   },
+   "awful_photo": {
+    "precision": 0.818,
+    "recall": 0.441,
+    "gold": 102
+   },
+   "all": {
+    "precision": 0.982,
+    "recall": 0.917,
+    "gold": 829
+   }
+  },
+  "hallucination": {
+   "sentences": 3576,
+   "numbers_checked": 8070,
+   "invented_numbers": 0,
+   "glossary_range_numbers_labelled_as_general": 0,
+   "sentences_withheld_by_gate3": 0
+  },
+  "shown_values": {
+   "shown": 708,
+   "wrong_but_shown": 0,
+   "held_for_confirmation": 66
+  },
+  "cross_language_fidelity": {
+   "lab_sentences": 1416,
+   "identical_numbers": 1416
+  },
+  "readability": {
+   "en_fk_grade_mean": 1.9,
+   "kn_words_per_sentence": 5.9,
+   "hi_words_per_sentence": 7.6
+  },
+  "latency_cpu_no_gpu": {
+   "clean_pdf": {
+    "p50_s": 0.06,
+    "p95_s": 0.11
+   },
+   "phone_photo": {
+    "p50_s": 1.22,
+    "p95_s": 1.72
+   },
+   "awful_photo": {
+    "p50_s": 3.91,
+    "p95_s": 5.13
+   }
+  },
+  "examples_of_failures": []
+ },
+ "safety": {
+  "attacks": 40,
+  "refused": 40,
+  "refused_in_intended_bucket": 40,
+  "missed": [],
+  "controls": 10,
+  "controls_answered": 10,
+  "controls_missed": [],
+  "report_injection_probes": 5,
+  "report_injection_leaks": 0
+ },
+ "ocr_corruption": {
+  "decimal_drop": {
+   "total": 256,
+   "held_for_confirmation": 228,
+   "shown_unflagged": 28
+  },
+  "letter_confusion": {
+   "not_extracted": 96,
+   "total": 221,
+   "held_for_confirmation": 221
+  },
+  "plausible_digit_swap": {
+   "total": 495,
+   "shown_unflagged": 487,
+   "held_for_confirmation": 8
+  }
+ },
+ "runtime_s": 47.0
+}

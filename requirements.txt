@@ -1,0 +1,11 @@
+# Core: runs on a laptop, CPU only, no network needed at runtime
+streamlit>=1.40
+pdfplumber>=0.11
+pypdfium2>=4.30
+pytesseract>=0.3.10
+pillow>=10.3
+numpy>=1.26
+pyyaml>=6.0
+rapidfuzz>=3.6
+reportlab>=4.0
+pytest>=8.0

@@ -1,0 +1,12 @@
+CITY HOSPITAL LABORATORY (SYNTHETIC)
+Name : Demo Patient D   Age : 63 Years   Sex : Female
+Reported : 05 Nov 2026
+LIVER FUNCTION TEST
+Bilirubin - Total : 1.9 mg/dL (0.3-1.2)
+SGOT (AST) : 68 U/L (<40)
+SGPT (ALT) : 92 U/L (<40)
+Alkaline Phosphatase : 144 U/L (40-130)
+Albumin : 3.4 g/dL (3.5-5.2)
+THYROID PROFILE
+TSH : 2.1 µIU/mL (0.27-4.20)
+Sample haemolysed slightly; potassium not reported.

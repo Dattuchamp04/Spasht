@@ -1,0 +1,7184 @@
+[
+ {
+  "file": "r00.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 27,
+  "date": "2026-04-05",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.2",
+    "value": 13.2,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.14",
+    "value": 4.14,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "38.6",
+    "value": 38.6,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "85.5",
+    "value": 85.5,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "29.4",
+    "value": 29.4,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.4",
+    "value": 33.4,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "8.4",
+    "value": 8.4,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "8246",
+    "value": 8246.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "24",
+    "value": 24.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "44",
+    "value": 44.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "1",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "6.4",
+    "value": 6.4,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "7",
+    "value": 7.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.94",
+    "value": 0.94,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "21",
+    "value": 21.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "50",
+    "value": 50.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "184",
+    "value": 184.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "3.1",
+    "value": 3.1,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.22",
+    "value": 1.22,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "9.5",
+    "value": 9.5,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "1.16",
+    "value": 1.16,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Fatima Joshi        Age/Sex : 27 Y / M\nUHID : DM915117        Mobile : 9867576382\nRef. By : Dr. Demo Physician\nCollected on : 05/04/2026     Reported on : 05/04/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHAEMOGLOBIN                    13.2        g/dL          12 - 15\nRBC Count                      4.14        mill/cumm     3.8 - 4.8\nPacked Cell Volume (PCV)       38.6        %             36 - 46\nMCV                            85.5        fL            83 - 101\nMCH                            29.4        pg            27 - 32\nMCHC                           33.4        g/dL          31.5 - 34.5\nRDW-CV                         8.4   L     %             11.6 - 14\nTotal Leucocyte Count          8246        /cumm         4000 - 10000\nNeutrophils                    24    L     %             40 - 80\nLymphocytes                    44    H     %             20 - 40\nEosinophils                    1           %             1 - 6\nPlatelet Count                 6.4   H     lakhs/cumm    1.5 - 4.5\nESR                            7           mm/hr         0 - 20\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nBilirubin - Total              0.94        mg/dL         0.3 - 1.2\nSGOT (AST)                     21          U/L           < 40\nSGPT (ALT)                     50    H     U/L           < 40\nAlkaline Phosphatase           184   H     U/L           40 - 130\nAlbumin                        3.1   L     g/dL          3.5 - 5.2\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal T3                       1.22        ng/mL         0.8 - 2\nTotal T4                       9.5         µg/dL         5.1 - 14.1\nTSH (Ultrasensitive)           1.16        µIU/mL        0.27 - 4.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r01.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "female",
+  "age": 20,
+  "date": "2026-10-04",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "91",
+    "value": 91.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "124",
+    "value": 124.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "8.7",
+    "value": 8.7,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "vitd",
+    "value_text": "25.2",
+    "value": 25.2,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "459",
+    "value": 459.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "118",
+    "value": 118.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "77.2",
+    "value": 77.2,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "0.8",
+    "value": 0.8,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Fatima Reddy        Age/Sex : 20 Y / F\nUHID : DM935349        Mobile : 9817868679\nRef. By : Dr. Demo Physician\nCollected on : 04/10/2026     Reported on : 04/10/2026\n\nDIABETES PROFILE\nFasting Blood Sugar : 91 mg/dL (70-100)\nPost Prandial Blood Sugar : 124 mg/dL (<140)\nGlycated Haemoglobin : 8.7 % (4-5.6)\n\nVITAMINS AND IRON\nVitamin D (25-OH) : 25.2 ng/mL (30-100)\nVitamin B12 : 459 pg/mL (200-900)\nIron : 118 µg/dL (50-170)\nFerritin : 77.2 ng/mL (13-150)\nCRP : 0.8 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r02.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 24,
+  "date": "2026-04-01",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "95",
+    "value": 95.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "101",
+    "value": 101.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "3.0",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.71",
+    "value": 0.71,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "19",
+    "value": 19.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "61",
+    "value": 61.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.5",
+    "value": 4.5,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "20",
+    "value": 20.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.87",
+    "value": 0.87,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "4.8",
+    "value": 4.8,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "95",
+    "value": 95.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.4",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "152",
+    "value": 152.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "7.4",
+    "value": 7.4,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "62.3",
+    "value": 62.3,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "301",
+    "value": 301.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "103",
+    "value": 103.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "220.6",
+    "value": 220.6,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.4",
+    "value": 3.4,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Rao        Age/Sex : 24 Y / F\nUHID : DM646253        Mobile : 9889953480\nRef. By : Dr. Demo Physician\nCollected on : 01/04/2026     Reported on : 01/04/2026\n\nDIABETES PROFILE\nGlucose - Fasting  95  70 - 100  mg/dL\nPost Prandial Blood Sugar  101  < 140  mg/dL\nHbA1c  3.0  4 - 5.6  %\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin  0.71  0.3 - 1.2  mg/dL\nSGOT (AST)  34  < 40  U/L\nSGPT (ALT)  19  < 40  U/L\nAlkaline Phosphatase  61  40 - 130  U/L\nAlbumin  4.5  3.5 - 5.2  gm%\n\nKIDNEY FUNCTION TEST (KFT)\nUrea  20  15 - 40  mg/dL\nSerum Creatinine  0.87  0.6 - 1.1  mg/dL\nUric Acid  4.8  2.6 - 6  mg/dL\nSodium (Na+)  95  135 - 145  mmol/L\nPotassium (K+)  4.4  3.5 - 5.1  mmol/L\nChloride  152  98 - 107  mmol/L\nCalcium  7.4  8.6 - 10.2  mg/dL\n\nVITAMINS AND IRON\nVitamin D (25-OH)  62.3  30 - 100  ng/mL\nVitamin B12  301  200 - 900  pg/mL\nIron  103  50 - 170  µg/dL\nFerritin  220.6  13 - 150  ng/mL\nCRP  3.4  < 5  mg/L\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r03.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 28,
+  "date": "2026-09-17",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "147",
+    "value": 147.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "214",
+    "value": 214.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.8",
+    "value": 4.8,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "311",
+    "value": 311.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "28",
+    "value": 28.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "67",
+    "value": 67.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "107",
+    "value": 107.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "urea",
+    "value_text": "31",
+    "value": 31.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "1.46",
+    "value": 1.46,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "7.5",
+    "value": 7.5,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "142",
+    "value": 142.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "6.9",
+    "value": 6.9,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "116",
+    "value": 116.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "15.8",
+    "value": 15.8,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Lakshmi Reddy        Age/Sex : 28 Y / M\nUHID : DM621500        Mobile : 9885005164\nRef. By : Dr. Demo Physician\nCollected on : 17/09/2026     Reported on : 17/09/2026\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nGlucose - Fasting              147   H     mg/dL         70 - 100\nPost Prandial Blood Sugar      214   H     mg/dL         < 140\nGlycated Haemoglobin           4.8         %             4 - 5.6\n\nLIPID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nCholesterol - Total            311   H     mg/dL         < 200\nHDL Cholesterol                28    L     mg/dL         > 40\nLDL Cholesterol                67          mg/dL         < 100\nTriglycerides                  107         mg/dL         < 150\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nKIDNEY FUNCTION TEST (KFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nUrea                           31          mg/dL         15 - 40\nSerum Creatinine               1.46  H     mg/dL         0.6 - 1.1\nUric Acid                      7.5   H     mg/dL         2.6 - 6\nSodium                         142         mmol/L        135 - 145\nPotassium (K+)                 6.9   H     mmol/L        3.5 - 5.1\nChloride                       116   H     mmol/L        98 - 107\nCalcium                        15.8  H     mg/dL         8.6 - 10.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r04.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "male",
+  "age": 34,
+  "date": "2026-05-24",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.6",
+    "value": 13.6,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.45",
+    "value": 4.45,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "43.4",
+    "value": 43.4,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "71.8",
+    "value": 71.8,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "28.1",
+    "value": 28.1,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "50.1",
+    "value": 50.1,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "18.3",
+    "value": 18.3,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "5124",
+    "value": 5124.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "60",
+    "value": 60.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "62",
+    "value": 62.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "4",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "2.4",
+    "value": 2.4,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "26",
+    "value": 26.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "urea",
+    "value_text": "36",
+    "value": 36.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "1.37",
+    "value": 1.37,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "4.7",
+    "value": 4.7,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "143",
+    "value": 143.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.0",
+    "value": 4.0,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "105",
+    "value": 105.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.0",
+    "value": 9.0,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.62",
+    "value": 1.62,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "7.1",
+    "value": 7.1,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "5.55",
+    "value": 5.55,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Deepak Khan        Age/Sex : 34 Y / M\nUHID : DM541581        Mobile : 9824272375\nRef. By : Dr. Demo Physician\nCollected on : 24/05/2026     Reported on : 24/05/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHAEMOGLOBIN : 13.6 g/dL (12-15)\nRBC Count : 4.45 mill/cumm (3.8-4.8)\nPCV : 43.4 % (36-46)\nMCV : 71.8 fL (83-101)\nMCH : 28.1 pg (27-32)\nMCHC : 50.1 g/dL (31.5-34.5)\nRDW : 18.3 % (11.6-14)\nTotal WBC Count : 5124 /cumm (4000-10000)\nNeutrophils : 60 % (40-80)\nLymphocytes : 62 % (20-40)\nEosinophils : 4 % (1-6)\nPlatelet Count : 2.4 lakhs/cumm (1.5-4.5)\nESR : 26 mm/hr (0-20)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 36 mg/dL (15-40)\nSerum Creatinine : 1.37 mg/dL (0.6-1.1)\nUric Acid : 4.7 mg/dL (2.6-6)\nSodium : 143 mmol/L (135-145)\nPotassium : 4.0 mmol/L (3.5-5.1)\nChloride : 105 mmol/L (98-107)\nCalcium : 9.0 mg/dL (8.6-10.2)\n\nTHYROID PROFILE\nT3 : 1.62 ng/mL (0.8-2)\nTotal T4 : 7.1 µg/dL (5.1-14.1)\nTSH (Ultrasensitive) : 5.55 µIU/mL (0.27-4.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r05.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "male",
+  "age": 53,
+  "date": "2026-11-27",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "1.70",
+    "value": 1.7,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "59",
+    "value": 59.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "33",
+    "value": 33.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "107",
+    "value": 107.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "2.8",
+    "value": 2.8,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "24",
+    "value": 24.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.80",
+    "value": 0.8,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "4.2",
+    "value": 4.2,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "122",
+    "value": 122.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.2",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "102",
+    "value": 102.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.5",
+    "value": 9.5,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "47.6",
+    "value": 47.6,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "572",
+    "value": 572.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "263",
+    "value": 263.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "214.3",
+    "value": 214.3,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "5.5",
+    "value": 5.5,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Deepak Gowda        Age/Sex : 53 Y / M\nUHID : DM606577        Mobile : 9863571584\nRef. By : Dr. Demo Physician\nCollected on : 27/11/2026     Reported on : 27/11/2026\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  1.70  0.3 - 1.2  mg/dL\nSGOT (AST)  59  < 40  U/L\nSGPT (ALT)  33  < 40  U/L\nAlkaline Phosphatase  107  40 - 130  U/L\nAlbumin  2.8  3.5 - 5.2  gm%\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea  24  15 - 40  mg/dL\nCreatinine  0.80  0.6 - 1.1  mg/dL\nUric Acid  4.2  2.6 - 6  mg/dL\nSodium (Na+)  122  135 - 145  mmol/L\nPotassium (K+)  4.2  3.5 - 5.1  mmol/L\nChloride  102  98 - 107  mmol/L\nCalcium  9.5  8.6 - 10.2  mg/dL\n\nVITAMINS AND IRON\nVitamin D (25-OH)  47.6  30 - 100  ng/mL\nVitamin B12  572  200 - 900  pg/mL\nIron  263  50 - 170  µg/dL\nFerritin  214.3  13 - 150  ng/mL\nCRP  5.5  < 5  mg/L\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r06.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 34,
+  "date": "2026-01-13",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "12.5",
+    "value": 12.5,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "6.48",
+    "value": 6.48,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "42.3",
+    "value": 42.3,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "55.1",
+    "value": 55.1,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "28.6",
+    "value": 28.6,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.5",
+    "value": 33.5,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "10.6",
+    "value": 10.6,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "3536",
+    "value": 3536.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "66",
+    "value": 66.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "28",
+    "value": 28.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "3",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "3.2",
+    "value": 3.2,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "12",
+    "value": 12.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "fbs",
+    "value_text": "95",
+    "value": 95.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "116",
+    "value": 116.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.4",
+    "value": 5.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.72",
+    "value": 0.72,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "51",
+    "value": 51.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "14",
+    "value": 14.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "173",
+    "value": 173.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.6",
+    "value": 4.6,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Ravi Rao        Age/Sex : 34 Y / F\nUHID : DM463457        Mobile : 9817495296\nRef. By : Dr. Demo Physician\nCollected on : 13/01/2026     Reported on : 13/01/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHemoglobin                     12.5        g/dL          12 - 15\nTotal RBC Count                6.48  H     mill/cumm     3.8 - 4.8\nPCV                            42.3        %             36 - 46\nMCV                            55.1  L     fL            83 - 101\nMCH                            28.6        pg            27 - 32\nMCHC                           33.5        g/dL          31.5 - 34.5\nRDW-CV                         10.6  L     %             11.6 - 14\nTotal Leucocyte Count          3536  L     /cumm         4000 - 10000\nNeutrophils                    66          %             40 - 80\nLymphocytes                    28          %             20 - 40\nEosinophils                    3           %             1 - 6\nPlatelet Count                 3.2         lakhs/cumm    1.5 - 4.5\nESR                            12          mm/hr         0 - 20\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nGlucose - Fasting              95          mg/dL         70 - 100\nPost Prandial Blood Sugar      116         mg/dL         < 140\nGlycated Haemoglobin           5.4         %             4 - 5.6\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Bilirubin                0.72        mg/dL         0.3 - 1.2\nSGOT (AST)                     51    H     U/L           < 40\nSGPT (ALT)                     14          U/L           < 40\nAlkaline Phosphatase           173   H     U/L           40 - 130\nAlbumin                        4.6         g/dL          3.5 - 5.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r07.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "male",
+  "age": 30,
+  "date": "2026-04-01",
+  "labels": [
+   {
+    "gid": "urea",
+    "value_text": "58",
+    "value": 58.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.40",
+    "value": 0.4,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "8.3",
+    "value": 8.3,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "140",
+    "value": 140.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.1",
+    "value": 4.1,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "104",
+    "value": 104.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.9",
+    "value": 9.9,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "38.6",
+    "value": 38.6,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "999",
+    "value": 999.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "248",
+    "value": 248.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "8.3",
+    "value": 8.3,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "7.1",
+    "value": 7.1,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Nair        Age/Sex : 30 Y / M\nUHID : DM997517        Mobile : 9814324743\nRef. By : Dr. Demo Physician\nCollected on : 01/04/2026     Reported on : 01/04/2026\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 58 mg/dL (15-40)\nCreatinine : 0.40 mg/dL (0.6-1.1)\nUric Acid : 8.3 mg/dL (2.6-6)\nSodium (Na+) : 140 mmol/L (135-145)\nPotassium (K+) : 4.1 mmol/L (3.5-5.1)\nChloride : 104 mmol/L (98-107)\nCalcium : 9.9 mg/dL (8.6-10.2)\n\nVITAMINS AND IRON\n25-OH Vitamin D : 38.6 ng/mL (30-100)\nVitamin B12 : 999 pg/mL (200-900)\nSerum Iron : 248 µg/dL (50-170)\nFerritin : 8.3 ng/mL (13-150)\nCRP : 7.1 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r08.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 19,
+  "date": "2026-07-24",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.4",
+    "value": 13.4,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.24",
+    "value": 4.24,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "40.1",
+    "value": 40.1,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "92.3",
+    "value": 92.3,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "30.1",
+    "value": 30.1,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.2",
+    "value": 33.2,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.6",
+    "value": 12.6,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "13399",
+    "value": 13399.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "56",
+    "value": 56.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "30",
+    "value": 30.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "3",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "3.8",
+    "value": 3.8,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "5",
+    "value": 5.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tc",
+    "value_text": "240",
+    "value": 240.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "50",
+    "value": 50.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "121",
+    "value": 121.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "94",
+    "value": 94.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.43",
+    "value": 0.43,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "50",
+    "value": 50.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "56",
+    "value": 56.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "5.7",
+    "value": 5.7,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "46",
+    "value": 46.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.80",
+    "value": 0.8,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "3.6",
+    "value": 3.6,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "140",
+    "value": 140.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.0",
+    "value": 4.0,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "101",
+    "value": 101.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "8.9",
+    "value": 8.9,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Gowda        Age/Sex : 19 Y / F\nUHID : DM645074        Mobile : 9869740433\nRef. By : Dr. Demo Physician\nCollected on : 24/07/2026     Reported on : 24/07/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHaemoglobin (Hb)  13.4  12 - 15  gm%\nRBC Count  4.24  3.8 - 4.8  mill/cumm\nHematocrit  40.1  36 - 46  %\nMCV  92.3  83 - 101  fL\nMCH  30.1  27 - 32  pg\nMCHC  33.2  31.5 - 34.5  gm%\nRDW-CV  12.6  11.6 - 14  %\nTotal Leucocyte Count  13399  4000 - 10000  /cumm\nNeutrophils  56  40 - 80  %\nLymphocytes  30  20 - 40  %\nEosinophils  3  1 - 6  %\nPlatelet Count  3.8  1.5 - 4.5  lakhs/cumm\nESR  5  0 - 20  mm/hr\n\nLIPID PROFILE\nCholesterol - Total  240  < 200  mg/dL\nHDL Cholesterol  50  > 40  mg/dL\nLDL Cholesterol  121  < 100  mg/dL\nTriglycerides  94  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin  0.43  0.3 - 1.2  mg/dL\nSGOT (AST)  32  < 40  U/L\nSGPT (ALT)  50  < 40  U/L\nAlkaline Phosphatase  56  40 - 130  U/L\nAlbumin  5.7  3.5 - 5.2  gm%\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea  46  15 - 40  mg/dL\nSerum Creatinine  0.80  0.6 - 1.1  mg/dL\nUric Acid  3.6  2.6 - 6  mg/dL\nSodium (Na+)  140  135 - 145  mmol/L\nPotassium  4.0  3.5 - 5.1  mmol/L\nChloride  101  98 - 107  mmol/L\nCalcium  8.9  8.6 - 10.2  mg/dL\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r09.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 31,
+  "date": "2026-04-18",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "14.5",
+    "value": 14.5,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.33",
+    "value": 4.33,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "38.2",
+    "value": 38.2,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "110.7",
+    "value": 110.7,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "43.1",
+    "value": 43.1,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "32.2",
+    "value": 32.2,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.0",
+    "value": 12.0,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "8460",
+    "value": 8460.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "35",
+    "value": 35.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "53",
+    "value": 53.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "8",
+    "value": 8.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "1.9",
+    "value": 1.9,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "7",
+    "value": 7.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.48",
+    "value": 0.48,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "22",
+    "value": 22.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "35",
+    "value": 35.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.1",
+    "value": 4.1,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Deepak Iyer        Age/Sex : 31 Y / M\nUHID : DM288945        Mobile : 9811597493\nRef. By : Dr. Demo Physician\nCollected on : 18/04/2026     Reported on : 18/04/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHaemoglobin (Hb)               14.5        g/dL          12 - 15\nRBC Count                      4.33        mill/cumm     3.8 - 4.8\nHematocrit                     38.2        %             36 - 46\nMCV                            110.7 H     fL            83 - 101\nMCH                            43.1  H     pg            27 - 32\nMCHC                           32.2        g/dL          31.5 - 34.5\nRDW-CV                         12.0        %             11.6 - 14\nTLC                            8460        /cumm         4000 - 10000\nNeutrophils                    35    L     %             40 - 80\nLymphocytes                    53    H     %             20 - 40\nEosinophils                    8     H     %             1 - 6\nPlatelet Count                 1.9         lakhs/cumm    1.5 - 4.5\nESR                            7           mm/hr         0 - 20\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nBilirubin - Total              0.48        mg/dL         0.3 - 1.2\nSGOT (AST)                     22          U/L           < 40\nSGPT (ALT)                     32          U/L           < 40\nAlkaline Phosphatase           35    L     U/L           40 - 130\nAlbumin                        4.1         g/dL          3.5 - 5.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r10.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "female",
+  "age": 62,
+  "date": "2026-02-20",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "18.5",
+    "value": 18.5,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.58",
+    "value": 4.58,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "39.4",
+    "value": 39.4,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "93.5",
+    "value": 93.5,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "29.4",
+    "value": 29.4,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "49.1",
+    "value": 49.1,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "17.9",
+    "value": 17.9,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "7085",
+    "value": 7085.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "57",
+    "value": 57.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "62",
+    "value": 62.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "4",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "2.6",
+    "value": 2.6,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "15",
+    "value": 15.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "fbs",
+    "value_text": "81",
+    "value": 81.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "102",
+    "value": 102.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.4",
+    "value": 5.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "urea",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.70",
+    "value": 0.7,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "2.0",
+    "value": 2.0,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "94",
+    "value": 94.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.4",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "157",
+    "value": 157.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.6",
+    "value": 9.6,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "33.0",
+    "value": 33.0,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "312",
+    "value": 312.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "146",
+    "value": 146.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "221.4",
+    "value": 221.4,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "5.9",
+    "value": 5.9,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Joshi        Age/Sex : 62 Y / F\nUHID : DM803600        Mobile : 9891064955\nRef. By : Dr. Demo Physician\nCollected on : 20/02/2026     Reported on : 20/02/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHemoglobin : 18.5 g/dL (12-15)\nRBC Count : 4.58 mill/cumm (3.8-4.8)\nPacked Cell Volume (PCV) : 39.4 % (36-46)\nMCV : 93.5 fL (83-101)\nMCH : 29.4 pg (27-32)\nMCHC : 49.1 g/dL (31.5-34.5)\nRDW-CV : 17.9 % (11.6-14)\nTLC : 7085 /cumm (4000-10000)\nNeutrophils : 57 % (40-80)\nLymphocytes : 62 % (20-40)\nEosinophils : 4 % (1-6)\nPlatelet Count : 2.6 lakhs/cumm (1.5-4.5)\nESR : 15 mm/hr (0-20)\n\nDIABETES PROFILE\nGlucose - Fasting : 81 mg/dL (70-100)\nPPBS : 102 mg/dL (<140)\nGlycated Haemoglobin : 5.4 % (4-5.6)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 25 mg/dL (15-40)\nSerum Creatinine : 0.70 mg/dL (0.6-1.1)\nUric Acid : 2.0 mg/dL (2.6-6)\nSodium (Na+) : 94 mmol/L (135-145)\nPotassium (K+) : 4.4 mmol/L (3.5-5.1)\nChloride : 157 mmol/L (98-107)\nCalcium : 9.6 mg/dL (8.6-10.2)\n\nVITAMINS AND IRON\nVitamin D (25-OH) : 33.0 ng/mL (30-100)\nVitamin B12 : 312 pg/mL (200-900)\nSerum Iron : 146 µg/dL (50-170)\nFerritin : 221.4 ng/mL (13-150)\nCRP : 5.9 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r11.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 58,
+  "date": "2026-03-09",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.3",
+    "value": 13.3,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "6.60",
+    "value": 6.6,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "30.8",
+    "value": 30.8,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "92.0",
+    "value": 92.0,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "15.8",
+    "value": 15.8,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "28.5",
+    "value": 28.5,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.2",
+    "value": 12.2,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "5364",
+    "value": 5364.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "122",
+    "value": 122.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "46",
+    "value": 46.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "8",
+    "value": 8.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "0.8",
+    "value": 0.8,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tc",
+    "value_text": "149",
+    "value": 149.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "60",
+    "value": 60.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "132",
+    "value": 132.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "98",
+    "value": 98.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.48",
+    "value": 0.48,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "24",
+    "value": 24.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "20",
+    "value": 20.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "80",
+    "value": 80.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "3.9",
+    "value": 3.9,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Rao        Age/Sex : 58 Y / F\nUHID : DM484744        Mobile : 9844039324\nRef. By : Dr. Demo Physician\nCollected on : 09/03/2026     Reported on : 09/03/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHemoglobin  13.3  12 - 15  gm%\nTotal RBC Count  6.60  3.8 - 4.8  mill/cumm\nPCV  30.8  36 - 46  %\nMCV  92.0  83 - 101  fL\nMCH  15.8  27 - 32  pg\nMCHC  28.5  31.5 - 34.5  gm%\nRDW  12.2  11.6 - 14  %\nTotal WBC Count  5364  4000 - 10000  /cumm\nNeutrophils  122  40 - 80  %\nLymphocytes  46  20 - 40  %\nEosinophils  8  1 - 6  %\nPlatelet Count  0.8  1.5 - 4.5  lakhs/cumm\nESR  25  0 - 20  mm/hr\n\nLIPID PROFILE\nCholesterol - Total  149  < 200  mg/dL\nHDL Cholesterol  60  > 40  mg/dL\nLDL Cholesterol  132  < 100  mg/dL\nTriglycerides  98  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  0.48  0.3 - 1.2  mg/dL\nSGOT (AST)  24  < 40  U/L\nSGPT (ALT)  20  < 40  U/L\nAlkaline Phosphatase  80  40 - 130  U/L\nAlbumin  3.9  3.5 - 5.2  gm%\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r12.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 70,
+  "date": "2026-09-06",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "152",
+    "value": 152.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "162",
+    "value": 162.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.0",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.48",
+    "value": 0.48,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "58",
+    "value": 58.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "36",
+    "value": 36.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "107",
+    "value": 107.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.8",
+    "value": 4.8,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "67.0",
+    "value": 67.0,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "697",
+    "value": 697.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "104",
+    "value": 104.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "36.6",
+    "value": 36.6,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.6",
+    "value": 3.6,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Imran Khan        Age/Sex : 70 Y / F\nUHID : DM454917        Mobile : 9831267655\nRef. By : Dr. Demo Physician\nCollected on : 06/09/2026     Reported on : 06/09/2026\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nFasting Blood Sugar            152   H     mg/dL         70 - 100\nPPBS                           162   H     mg/dL         < 140\nHbA1c                          5.0         %             4 - 5.6\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Bilirubin                0.48        mg/dL         0.3 - 1.2\nSGOT (AST)                     58    H     U/L           < 40\nSGPT (ALT)                     36          U/L           < 40\nAlkaline Phosphatase           107         U/L           40 - 130\nAlbumin                        4.8         g/dL          3.5 - 5.2\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\nVitamin D (25-OH)              67.0        ng/mL         30 - 100\nVitamin B12                    697         pg/mL         200 - 900\nIron                           104         µg/dL         50 - 170\nFerritin                       36.6        ng/mL         13 - 150\nCRP                            3.6         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r13.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "male",
+  "age": 77,
+  "date": "2026-08-27",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "56",
+    "value": 56.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "108",
+    "value": 108.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "2.9",
+    "value": 2.9,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "187",
+    "value": 187.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "47",
+    "value": 47.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "75",
+    "value": 75.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "136",
+    "value": 136.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "vitd",
+    "value_text": "17.1",
+    "value": 17.1,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "116",
+    "value": 116.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "100",
+    "value": 100.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "7.9",
+    "value": 7.9,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.8",
+    "value": 3.8,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Sharma        Age/Sex : 77 Y / M\nUHID : DM615762        Mobile : 9844238570\nRef. By : Dr. Demo Physician\nCollected on : 27/08/2026     Reported on : 27/08/2026\n\nDIABETES PROFILE\nFBS : 56 mg/dL (70-100)\nPost Prandial Blood Sugar : 108 mg/dL (<140)\nHbA1c : 2.9 % (4-5.6)\n\nLIPID PROFILE\nCholesterol - Total : 187 mg/dL (<200)\nHDL Cholesterol : 47 mg/dL (>40)\nLDL Cholesterol : 75 mg/dL (<100)\nTriglycerides : 136 mg/dL (<150)\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nVITAMINS AND IRON\n25-OH Vitamin D : 17.1 ng/mL (30-100)\nVitamin B12 : 116 pg/mL (200-900)\nIron : 100 µg/dL (50-170)\nFerritin : 7.9 ng/mL (13-150)\nCRP : 3.8 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r14.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 30,
+  "date": "2026-09-12",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.3",
+    "value": 13.3,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "2.78",
+    "value": 2.78,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "42.7",
+    "value": 42.7,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "138.7",
+    "value": 138.7,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "28.1",
+    "value": 28.1,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "32.3",
+    "value": 32.3,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.8",
+    "value": 12.8,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "2884",
+    "value": 2884.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "60",
+    "value": 60.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "23",
+    "value": 23.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "5",
+    "value": 5.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "3.1",
+    "value": 3.1,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "7",
+    "value": 7.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "fbs",
+    "value_text": "92",
+    "value": 92.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "104",
+    "value": 104.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.2",
+    "value": 5.2,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "164",
+    "value": 164.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "51",
+    "value": 51.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "148",
+    "value": 148.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "128",
+    "value": 128.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "vitd",
+    "value_text": "26.3",
+    "value": 26.3,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "707",
+    "value": 707.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "148",
+    "value": 148.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "222.0",
+    "value": 222.0,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "7.3",
+    "value": 7.3,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Fatima Rao        Age/Sex : 30 Y / F\nUHID : DM640583        Mobile : 9810765248\nRef. By : Dr. Demo Physician\nCollected on : 12/09/2026     Reported on : 12/09/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHemoglobin  13.3  12 - 15  gm%\nTotal RBC Count  2.78  3.8 - 4.8  mill/cumm\nPCV  42.7  36 - 46  %\nMCV  138.7  83 - 101  fL\nMCH  28.1  27 - 32  pg\nMCHC  32.3  31.5 - 34.5  gm%\nRDW  12.8  11.6 - 14  %\nTotal Leucocyte Count  2884  4000 - 10000  /cumm\nNeutrophils  60  40 - 80  %\nLymphocytes  23  20 - 40  %\nEosinophils  5  1 - 6  %\nPlatelet Count  3.1  1.5 - 4.5  lakhs/cumm\nESR  7  0 - 20  mm/hr\n\nDIABETES PROFILE\nFasting Blood Sugar  92  70 - 100  mg/dL\nPost Prandial Blood Sugar  104  < 140  mg/dL\nHbA1c  5.2  4 - 5.6  %\n\nLIPID PROFILE\nTotal Cholesterol  164  < 200  mg/dL\nHDL Cholesterol  51  > 40  mg/dL\nLDL Cholesterol  148  < 100  mg/dL\nTriglycerides  128  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nVITAMINS AND IRON\nVitamin D (25-OH)  26.3  30 - 100  ng/mL\nVitamin B12  707  200 - 900  pg/mL\nSerum Iron  148  50 - 170  µg/dL\nFerritin  222.0  13 - 150  ng/mL\nCRP  7.3  < 5  mg/L\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r15.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 21,
+  "date": "2026-04-20",
+  "labels": [
+   {
+    "gid": "tc",
+    "value_text": "177",
+    "value": 177.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "61",
+    "value": 61.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "79",
+    "value": 79.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "125",
+    "value": 125.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "vitd",
+    "value_text": "65.3",
+    "value": 65.3,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "517",
+    "value": 517.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "257",
+    "value": 257.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "67.8",
+    "value": 67.8,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.2",
+    "value": 3.2,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Lakshmi Shetty        Age/Sex : 21 Y / M\nUHID : DM208800        Mobile : 9850392284\nRef. By : Dr. Demo Physician\nCollected on : 20/04/2026     Reported on : 20/04/2026\n\nLIPID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nCholesterol - Total            177         mg/dL         < 200\nHDL Cholesterol                61          mg/dL         > 40\nLDL Cholesterol                79          mg/dL         < 100\nTriglycerides                  125         mg/dL         < 150\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\n25-OH Vitamin D                65.3        ng/mL         30 - 100\nVitamin B12                    517         pg/mL         200 - 900\nSerum Iron                     257   H     µg/dL         50 - 170\nFerritin                       67.8        ng/mL         13 - 150\nCRP                            3.2         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r16.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "female",
+  "age": 53,
+  "date": "2026-08-19",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "0.68",
+    "value": 0.68,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "27",
+    "value": 27.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "65",
+    "value": 65.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.2",
+    "value": 4.2,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.75",
+    "value": 0.75,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "5.1",
+    "value": 5.1,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "200",
+    "value": 200.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.1",
+    "value": 4.1,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "100",
+    "value": 100.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.7",
+    "value": 9.7,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.21",
+    "value": 1.21,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "10.2",
+    "value": 10.2,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "1.78",
+    "value": 1.78,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Gowda        Age/Sex : 53 Y / F\nUHID : DM482555        Mobile : 9862405265\nRef. By : Dr. Demo Physician\nCollected on : 19/08/2026     Reported on : 19/08/2026\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total : 0.68 mg/dL (0.3-1.2)\nSGOT (AST) : 25 U/L (<40)\nSGPT (ALT) : 27 U/L (<40)\nAlkaline Phosphatase : 65 U/L (40-130)\nAlbumin : 4.2 g/dL (3.5-5.2)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 34 mg/dL (15-40)\nCreatinine : 0.75 mg/dL (0.6-1.1)\nUric Acid : 5.1 mg/dL (2.6-6)\nSodium : 200 mmol/L (135-145)\nPotassium (K+) : 4.1 mmol/L (3.5-5.1)\nChloride : 100 mmol/L (98-107)\nCalcium : 9.7 mg/dL (8.6-10.2)\n\nTHYROID PROFILE\nTotal T3 : 1.21 ng/mL (0.8-2)\nT4 : 10.2 µg/dL (5.1-14.1)\nTSH (Ultrasensitive) : 1.78 µIU/mL (0.27-4.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r17.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "male",
+  "age": 37,
+  "date": "2026-02-03",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "87",
+    "value": 87.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "162",
+    "value": 162.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.7",
+    "value": 4.7,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.91",
+    "value": 0.91,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "24",
+    "value": 24.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "20",
+    "value": 20.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "86",
+    "value": 86.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "6.8",
+    "value": 6.8,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.62",
+    "value": 1.62,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "4.3",
+    "value": 4.3,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "2.66",
+    "value": 2.66,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Deepak Nair        Age/Sex : 37 Y / M\nUHID : DM604696        Mobile : 9895255145\nRef. By : Dr. Demo Physician\nCollected on : 03/02/2026     Reported on : 03/02/2026\n\nDIABETES PROFILE\nGlucose - Fasting  87  70 - 100  mg/dL\nPost Prandial Blood Sugar  162  < 140  mg/dL\nHbA1c  4.7  4 - 5.6  %\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  0.91  0.3 - 1.2  mg/dL\nSGOT (AST)  24  < 40  U/L\nSGPT (ALT)  20  < 40  U/L\nAlkaline Phosphatase  86  40 - 130  U/L\nAlbumin  6.8  3.5 - 5.2  gm%\n\nTHYROID PROFILE\nTotal T3  1.62  0.8 - 2  ng/mL\nT4  4.3  5.1 - 14.1  µg/dL\nTSH (Ultrasensitive)  2.66  0.27 - 4.2  µIU/mL\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r18.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 32,
+  "date": "2026-02-24",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "14.4",
+    "value": 14.4,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.27",
+    "value": 4.27,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "24.1",
+    "value": 24.1,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "157.2",
+    "value": 157.2,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "31.1",
+    "value": 31.1,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "32.2",
+    "value": 32.2,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.9",
+    "value": 12.9,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "5024",
+    "value": 5024.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "54",
+    "value": 54.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "53",
+    "value": 53.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "1",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "1.2",
+    "value": 1.2,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "9",
+    "value": 9.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.18",
+    "value": 0.18,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "31",
+    "value": 31.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "63",
+    "value": 63.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.4",
+    "value": 4.4,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.51",
+    "value": 1.51,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "8.1",
+    "value": 8.1,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "1.32",
+    "value": 1.32,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Patil        Age/Sex : 32 Y / M\nUHID : DM513110        Mobile : 9896170703\nRef. By : Dr. Demo Physician\nCollected on : 24/02/2026     Reported on : 24/02/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHaemoglobin (Hb)               14.4        g/dL          12 - 15\nRBC Count                      4.27        mill/cumm     3.8 - 4.8\nHematocrit                     24.1  L     %             36 - 46\nMCV                            157.2 H     fL            83 - 101\nMCH                            31.1        pg            27 - 32\nMCHC                           32.2        g/dL          31.5 - 34.5\nRDW-CV                         12.9        %             11.6 - 14\nTotal Leucocyte Count          5024        /cumm         4000 - 10000\nNeutrophils                    54          %             40 - 80\nLymphocytes                    53    H     %             20 - 40\nEosinophils                    1           %             1 - 6\nPlatelet Count                 1.2   L     lakhs/cumm    1.5 - 4.5\nESR                            9           mm/hr         0 - 20\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Bilirubin                0.18  L     mg/dL         0.3 - 1.2\nSGOT (AST)                     29          U/L           < 40\nSGPT (ALT)                     31          U/L           < 40\nAlkaline Phosphatase           63          U/L           40 - 130\nAlbumin                        4.4         g/dL          3.5 - 5.2\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nT3                             1.51        ng/mL         0.8 - 2\nT4                             8.1         µg/dL         5.1 - 14.1\nTSH                            1.32        µIU/mL        0.27 - 4.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r19.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "male",
+  "age": 21,
+  "date": "2026-02-16",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "48",
+    "value": 48.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "97",
+    "value": 97.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.9",
+    "value": 4.9,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "279",
+    "value": 279.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "54",
+    "value": 54.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "92",
+    "value": 92.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "128",
+    "value": 128.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Meena Shetty        Age/Sex : 21 Y / M\nUHID : DM135926        Mobile : 9854571305\nRef. By : Dr. Demo Physician\nCollected on : 16/02/2026     Reported on : 16/02/2026\n\nDIABETES PROFILE\nFasting Blood Sugar : 48 mg/dL (70-100)\nPost Prandial Blood Sugar : 97 mg/dL (<140)\nHbA1c : 4.9 % (4-5.6)\n\nLIPID PROFILE\nCholesterol - Total : 279 mg/dL (<200)\nHDL Cholesterol : 54 mg/dL (>40)\nLDL Cholesterol : 92 mg/dL (<100)\nTriglycerides : 128 mg/dL (<150)\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r20.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "male",
+  "age": 51,
+  "date": "2026-03-25",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "14.0",
+    "value": 14.0,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "6.22",
+    "value": 6.22,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "40.7",
+    "value": 40.7,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "140.9",
+    "value": 140.9,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "29.5",
+    "value": 29.5,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "44.5",
+    "value": 44.5,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.1",
+    "value": 12.1,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "14925",
+    "value": 14925.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "97",
+    "value": 97.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "59",
+    "value": 59.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "9",
+    "value": 9.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "7.1",
+    "value": 7.1,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.99",
+    "value": 0.99,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "19",
+    "value": 19.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "30",
+    "value": 30.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "99",
+    "value": 99.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "7.3",
+    "value": 7.3,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Deepak Joshi        Age/Sex : 51 Y / M\nUHID : DM218174        Mobile : 9813306935\nRef. By : Dr. Demo Physician\nCollected on : 25/03/2026     Reported on : 25/03/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHaemoglobin (Hb)  14.0  12 - 15  gm%\nTotal RBC Count  6.22  3.8 - 4.8  mill/cumm\nHematocrit  40.7  36 - 46  %\nMCV  140.9  83 - 101  fL\nMCH  29.5  27 - 32  pg\nMCHC  44.5  31.5 - 34.5  gm%\nRDW  12.1  11.6 - 14  %\nTLC  14925  4000 - 10000  /cumm\nNeutrophils  97  40 - 80  %\nLymphocytes  59  20 - 40  %\nEosinophils  9  1 - 6  %\nPlatelet Count  7.1  1.5 - 4.5  lakhs/cumm\nESR  29  0 - 20  mm/hr\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  0.99  0.3 - 1.2  mg/dL\nSGOT (AST)  19  < 40  U/L\nSGPT (ALT)  30  < 40  U/L\nAlkaline Phosphatase  99  40 - 130  U/L\nAlbumin  7.3  3.5 - 5.2  gm%\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r21.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 23,
+  "date": "2026-06-13",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "82",
+    "value": 82.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "113",
+    "value": 113.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.6",
+    "value": 4.6,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "urea",
+    "value_text": "35",
+    "value": 35.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.86",
+    "value": 0.86,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "7.0",
+    "value": 7.0,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "142",
+    "value": 142.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.4",
+    "value": 4.4,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "99",
+    "value": 99.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.4",
+    "value": 9.4,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.32",
+    "value": 1.32,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "9.5",
+    "value": 9.5,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "3.43",
+    "value": 3.43,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "69.4",
+    "value": 69.4,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "666",
+    "value": 666.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "258",
+    "value": 258.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "211.2",
+    "value": 211.2,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "2.3",
+    "value": 2.3,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Sharma        Age/Sex : 23 Y / F\nUHID : DM656918        Mobile : 9878165424\nRef. By : Dr. Demo Physician\nCollected on : 13/06/2026     Reported on : 13/06/2026\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nFasting Blood Sugar            82          mg/dL         70 - 100\nPost Prandial Blood Sugar      113         mg/dL         < 140\nGlycated Haemoglobin           4.6         %             4 - 5.6\n\nKIDNEY FUNCTION TEST (KFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nUrea                           35          mg/dL         15 - 40\nCreatinine                     0.86        mg/dL         0.6 - 1.1\nUric Acid                      7.0   H     mg/dL         2.6 - 6\nSodium                         142         mmol/L        135 - 145\nPotassium (K+)                 4.4         mmol/L        3.5 - 5.1\nChloride                       99          mmol/L        98 - 107\nCalcium                        9.4         mg/dL         8.6 - 10.2\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nT3                             1.32        ng/mL         0.8 - 2\nTotal T4                       9.5         µg/dL         5.1 - 14.1\nTSH (Ultrasensitive)           3.43        µIU/mL        0.27 - 4.2\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\nVitamin D (25-OH)              69.4        ng/mL         30 - 100\nVitamin B12                    666         pg/mL         200 - 900\nSerum Iron                     258   H     µg/dL         50 - 170\nFerritin                       211.2 H     ng/mL         13 - 150\nCRP                            2.3         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r22.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "female",
+  "age": 24,
+  "date": "2026-11-04",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "0.62",
+    "value": 0.62,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "26",
+    "value": 26.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "190",
+    "value": 190.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.7",
+    "value": 4.7,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "20",
+    "value": 20.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.99",
+    "value": 0.99,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "3.2",
+    "value": 3.2,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "138",
+    "value": 138.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.7",
+    "value": 4.7,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "103",
+    "value": 103.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.2",
+    "value": 9.2,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Joshi        Age/Sex : 24 Y / F\nUHID : DM238855        Mobile : 9865314786\nRef. By : Dr. Demo Physician\nCollected on : 04/11/2026     Reported on : 04/11/2026\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total : 0.62 mg/dL (0.3-1.2)\nSGOT (AST) : 26 U/L (<40)\nSGPT (ALT) : 29 U/L (<40)\nAlkaline Phosphatase : 190 U/L (40-130)\nAlbumin : 4.7 g/dL (3.5-5.2)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 20 mg/dL (15-40)\nCreatinine : 0.99 mg/dL (0.6-1.1)\nUric Acid : 3.2 mg/dL (2.6-6)\nSodium : 138 mmol/L (135-145)\nPotassium : 4.7 mmol/L (3.5-5.1)\nChloride : 103 mmol/L (98-107)\nCalcium : 9.2 mg/dL (8.6-10.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r23.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "male",
+  "age": 73,
+  "date": "2026-06-15",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "0.62",
+    "value": 0.62,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "16",
+    "value": 16.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "18",
+    "value": 18.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "89",
+    "value": 89.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.0",
+    "value": 4.0,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.80",
+    "value": 1.8,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "6.0",
+    "value": 6.0,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "1.97",
+    "value": 1.97,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "25.2",
+    "value": 25.2,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "626",
+    "value": 626.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "107",
+    "value": 107.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "31.6",
+    "value": 31.6,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.8",
+    "value": 3.8,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Manjunath Reddy        Age/Sex : 73 Y / M\nUHID : DM612294        Mobile : 9870643222\nRef. By : Dr. Demo Physician\nCollected on : 15/06/2026     Reported on : 15/06/2026\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  0.62  0.3 - 1.2  mg/dL\nSGOT (AST)  16  < 40  U/L\nSGPT (ALT)  18  < 40  U/L\nAlkaline Phosphatase  89  40 - 130  U/L\nAlbumin  4.0  3.5 - 5.2  gm%\n\nTHYROID PROFILE\nT3  1.80  0.8 - 2  ng/mL\nT4  6.0  5.1 - 14.1  µg/dL\nTSH (Ultrasensitive)  1.97  0.27 - 4.2  µIU/mL\n\nVITAMINS AND IRON\n25-OH Vitamin D  25.2  30 - 100  ng/mL\nVitamin B12  626  200 - 900  pg/mL\nIron  107  50 - 170  µg/dL\nFerritin  31.6  13 - 150  ng/mL\nCRP  3.8  < 5  mg/L\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r24.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 25,
+  "date": "2026-06-23",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "0.59",
+    "value": 0.59,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "21",
+    "value": 21.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "99",
+    "value": 99.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "2.1",
+    "value": 2.1,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "46.8",
+    "value": 46.8,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "474",
+    "value": 474.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "107",
+    "value": 107.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "81.7",
+    "value": 81.7,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "0.9",
+    "value": 0.9,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Imran Rao        Age/Sex : 25 Y / F\nUHID : DM935769        Mobile : 9812568126\nRef. By : Dr. Demo Physician\nCollected on : 23/06/2026     Reported on : 23/06/2026\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nBilirubin - Total              0.59        mg/dL         0.3 - 1.2\nSGOT (AST)                     25          U/L           < 40\nSGPT (ALT)                     21          U/L           < 40\nAlkaline Phosphatase           99          U/L           40 - 130\nAlbumin                        2.1   L     g/dL          3.5 - 5.2\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\n25-OH Vitamin D                46.8        ng/mL         30 - 100\nVitamin B12                    474         pg/mL         200 - 900\nIron                           107         µg/dL         50 - 170\nFerritin                       81.7        ng/mL         13 - 150\nCRP                            0.9         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r25.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "female",
+  "age": 33,
+  "date": "2026-01-10",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "12.9",
+    "value": 12.9,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "2.76",
+    "value": 2.76,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "39.5",
+    "value": 39.5,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "94.3",
+    "value": 94.3,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "28.9",
+    "value": 28.9,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.8",
+    "value": 33.8,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "10.6",
+    "value": 10.6,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "7371",
+    "value": 7371.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "13",
+    "value": 13.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "9",
+    "value": 9.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "2.7",
+    "value": 2.7,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "vitd",
+    "value_text": "43.7",
+    "value": 43.7,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "719",
+    "value": 719.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "140",
+    "value": 140.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "51.3",
+    "value": 51.3,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "1.2",
+    "value": 1.2,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Ravi Khan        Age/Sex : 33 Y / F\nUHID : DM320037        Mobile : 9817691741\nRef. By : Dr. Demo Physician\nCollected on : 10/01/2026     Reported on : 10/01/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHemoglobin : 12.9 g/dL (12-15)\nRBC Count : 2.76 mill/cumm (3.8-4.8)\nPacked Cell Volume (PCV) : 39.5 % (36-46)\nMCV : 94.3 fL (83-101)\nMCH : 28.9 pg (27-32)\nMCHC : 33.8 g/dL (31.5-34.5)\nRDW : 10.6 % (11.6-14)\nTLC : 7371 /cumm (4000-10000)\nNeutrophils : 32 % (40-80)\nLymphocytes : 13 % (20-40)\nEosinophils : 9 % (1-6)\nPlatelet Count : 2.7 lakhs/cumm (1.5-4.5)\nESR : 25 mm/hr (0-20)\n\nVITAMINS AND IRON\n25-OH Vitamin D : 43.7 ng/mL (30-100)\nVitamin B12 : 719 pg/mL (200-900)\nIron : 140 µg/dL (50-170)\nFerritin : 51.3 ng/mL (13-150)\nCRP : 1.2 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r26.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 63,
+  "date": "2026-08-05",
+  "labels": [
+   {
+    "gid": "tc",
+    "value_text": "175",
+    "value": 175.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "22",
+    "value": 22.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "85",
+    "value": 85.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "108",
+    "value": 108.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "1.56",
+    "value": 1.56,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "61",
+    "value": 61.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.1",
+    "value": 4.1,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Meena Khan        Age/Sex : 63 Y / F\nUHID : DM126821        Mobile : 9873613777\nRef. By : Dr. Demo Physician\nCollected on : 05/08/2026     Reported on : 05/08/2026\n\nLIPID PROFILE\nCholesterol - Total  175  < 200  mg/dL\nHDL Cholesterol  22  > 40  mg/dL\nLDL Cholesterol  85  < 100  mg/dL\nTriglycerides  108  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  1.56  0.3 - 1.2  mg/dL\nSGOT (AST)  29  < 40  U/L\nSGPT (ALT)  25  < 40  U/L\nAlkaline Phosphatase  61  40 - 130  U/L\nAlbumin  4.1  3.5 - 5.2  gm%\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r27.pdf",
+  "kind": "clean_pdf",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 75,
+  "date": "2026-11-24",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.6",
+    "value": 13.6,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.58",
+    "value": 4.58,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "37.0",
+    "value": 37.0,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "94.1",
+    "value": 94.1,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "15.4",
+    "value": 15.4,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.1",
+    "value": 33.1,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "13.3",
+    "value": 13.3,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "11112",
+    "value": 11112.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "120",
+    "value": 120.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "23",
+    "value": 23.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "3",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "2.8",
+    "value": 2.8,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "9",
+    "value": 9.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "vitd",
+    "value_text": "22.3",
+    "value": 22.3,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "182",
+    "value": 182.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "223",
+    "value": 223.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "118.6",
+    "value": 118.6,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "1.9",
+    "value": 1.9,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Asha Nair        Age/Sex : 75 Y / F\nUHID : DM121276        Mobile : 9825685491\nRef. By : Dr. Demo Physician\nCollected on : 24/11/2026     Reported on : 24/11/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHemoglobin                     13.6        g/dL          12 - 15\nTotal RBC Count                4.58        mill/cumm     3.8 - 4.8\nPCV                            37.0        %             36 - 46\nMCV                            94.1        fL            83 - 101\nMCH                            15.4  L     pg            27 - 32\nMCHC                           33.1        g/dL          31.5 - 34.5\nRDW-CV                         13.3        %             11.6 - 14\nTotal Leucocyte Count          11112 H     /cumm         4000 - 10000\nNeutrophils                    120   H     %             40 - 80\nLymphocytes                    23          %             20 - 40\nEosinophils                    3           %             1 - 6\nPlatelet Count                 2.8         lakhs/cumm    1.5 - 4.5\nESR                            9           mm/hr         0 - 20\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\n25-OH Vitamin D                22.3  L     ng/mL         30 - 100\nVitamin B12                    182   L     pg/mL         200 - 900\nSerum Iron                     223   H     µg/dL         50 - 170\nFerritin                       118.6       ng/mL         13 - 150\nCRP                            1.9         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r28.pdf",
+  "kind": "clean_pdf",
+  "layout": "colon",
+  "sex": "male",
+  "age": 31,
+  "date": "2026-02-09",
+  "labels": [
+   {
+    "gid": "tc",
+    "value_text": "299",
+    "value": 299.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "56",
+    "value": 56.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "89",
+    "value": 89.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "87",
+    "value": 87.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.20",
+    "value": 0.2,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "22",
+    "value": 22.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "30",
+    "value": 30.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "30",
+    "value": 30.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "3.9",
+    "value": 3.9,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "51",
+    "value": 51.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.51",
+    "value": 0.51,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "1.6",
+    "value": 1.6,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "137",
+    "value": 137.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.8",
+    "value": 4.8,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "104",
+    "value": 104.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.3",
+    "value": 9.3,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Iyer        Age/Sex : 31 Y / M\nUHID : DM585073        Mobile : 9889978755\nRef. By : Dr. Demo Physician\nCollected on : 09/02/2026     Reported on : 09/02/2026\n\nLIPID PROFILE\nCholesterol - Total : 299 mg/dL (<200)\nHDL Cholesterol : 56 mg/dL (>40)\nLDL Cholesterol : 89 mg/dL (<100)\nTriglycerides : 87 mg/dL (<150)\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total : 0.20 mg/dL (0.3-1.2)\nSGOT (AST) : 22 U/L (<40)\nSGPT (ALT) : 30 U/L (<40)\nAlkaline Phosphatase : 30 U/L (40-130)\nAlbumin : 3.9 g/dL (3.5-5.2)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 51 mg/dL (15-40)\nSerum Creatinine : 0.51 mg/dL (0.6-1.1)\nUric Acid : 1.6 mg/dL (2.6-6)\nSodium (Na+) : 137 mmol/L (135-145)\nPotassium (K+) : 4.8 mmol/L (3.5-5.1)\nChloride : 104 mmol/L (98-107)\nCalcium : 9.3 mg/dL (8.6-10.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r29.pdf",
+  "kind": "clean_pdf",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 42,
+  "date": "2026-02-01",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "96",
+    "value": 96.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "129",
+    "value": 129.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.4",
+    "value": 5.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "177",
+    "value": 177.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "62",
+    "value": 62.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "128",
+    "value": 128.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "130",
+    "value": 130.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "urea",
+    "value_text": "22",
+    "value": 22.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "1.00",
+    "value": 1.0,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "2.1",
+    "value": 2.1,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "141",
+    "value": 141.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "6.2",
+    "value": 6.2,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "100",
+    "value": 100.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.3",
+    "value": 9.3,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "0.58",
+    "value": 0.58,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "9.3",
+    "value": 9.3,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "3.57",
+    "value": 3.57,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Asha Rao        Age/Sex : 42 Y / F\nUHID : DM733798        Mobile : 9851402360\nRef. By : Dr. Demo Physician\nCollected on : 01/02/2026     Reported on : 01/02/2026\n\nDIABETES PROFILE\nFBS  96  70 - 100  mg/dL\nPost Prandial Blood Sugar  129  < 140  mg/dL\nGlycated Haemoglobin  5.4  4 - 5.6  %\n\nLIPID PROFILE\nCholesterol - Total  177  < 200  mg/dL\nHDL Cholesterol  62  > 40  mg/dL\nLDL Cholesterol  128  < 100  mg/dL\nTriglycerides  130  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nKIDNEY FUNCTION TEST (KFT)\nUrea  22  15 - 40  mg/dL\nCreatinine  1.00  0.6 - 1.1  mg/dL\nUric Acid  2.1  2.6 - 6  mg/dL\nSodium  141  135 - 145  mmol/L\nPotassium  6.2  3.5 - 5.1  mmol/L\nChloride  100  98 - 107  mmol/L\nCalcium  9.3  8.6 - 10.2  mg/dL\n\nTHYROID PROFILE\nTotal T3  0.58  0.8 - 2  ng/mL\nT4  9.3  5.1 - 14.1  µg/dL\nTSH  3.57  0.27 - 4.2  µIU/mL\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r30.jpg",
+  "kind": "phone_photo",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 67,
+  "date": "2026-11-06",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "0.49",
+    "value": 0.49,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "33",
+    "value": 33.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "3.8",
+    "value": 3.8,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "21",
+    "value": 21.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.95",
+    "value": 0.95,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "5.0",
+    "value": 5.0,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "224",
+    "value": 224.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "6.5",
+    "value": 6.5,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "102",
+    "value": 102.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.3",
+    "value": 9.3,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Lakshmi Khan        Age/Sex : 67 Y / F\nUHID : DM158159        Mobile : 9867144539\nRef. By : Dr. Demo Physician\nCollected on : 06/11/2026     Reported on : 06/11/2026\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Bilirubin                0.49        mg/dL         0.3 - 1.2\nSGOT (AST)                     34          U/L           < 40\nSGPT (ALT)                     33          U/L           < 40\nAlkaline Phosphatase           34    L     U/L           40 - 130\nAlbumin                        3.8         g/dL          3.5 - 5.2\n\nKIDNEY FUNCTION TEST (KFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nUrea                           21          mg/dL         15 - 40\nSerum Creatinine               0.95        mg/dL         0.6 - 1.1\nUric Acid                      5.0         mg/dL         2.6 - 6\nSodium (Na+)                   224   H     mmol/L        135 - 145\nPotassium (K+)                 6.5   H     mmol/L        3.5 - 5.1\nChloride                       102         mmol/L        98 - 107\nCalcium                        9.3         mg/dL         8.6 - 10.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r31.jpg",
+  "kind": "phone_photo",
+  "layout": "colon",
+  "sex": "male",
+  "age": 35,
+  "date": "2026-03-10",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.9",
+    "value": 13.9,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.24",
+    "value": 4.24,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "38.3",
+    "value": 38.3,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "91.1",
+    "value": 91.1,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "27.7",
+    "value": 27.7,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "47.2",
+    "value": 47.2,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.5",
+    "value": 12.5,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "14600",
+    "value": 14600.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "55",
+    "value": 55.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "2",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "7.1",
+    "value": 7.1,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "8",
+    "value": 8.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "urea",
+    "value_text": "33",
+    "value": 33.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.67",
+    "value": 0.67,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "4.0",
+    "value": 4.0,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "139",
+    "value": 139.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.3",
+    "value": 4.3,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "99",
+    "value": 99.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.1",
+    "value": 9.1,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "0.70",
+    "value": 0.7,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "12.2",
+    "value": 12.2,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "4.75",
+    "value": 4.75,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "38.9",
+    "value": 38.9,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "166",
+    "value": 166.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "146",
+    "value": 146.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "170.5",
+    "value": 170.5,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "2.5",
+    "value": 2.5,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Manjunath Shetty        Age/Sex : 35 Y / M\nUHID : DM834956        Mobile : 9886565080\nRef. By : Dr. Demo Physician\nCollected on : 10/03/2026     Reported on : 10/03/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHAEMOGLOBIN : 13.9 g/dL (12-15)\nRBC Count : 4.24 mill/cumm (3.8-4.8)\nPCV : 38.3 % (36-46)\nMCV : 91.1 fL (83-101)\nMCH : 27.7 pg (27-32)\nMCHC : 47.2 g/dL (31.5-34.5)\nRDW : 12.5 % (11.6-14)\nTotal Leucocyte Count : 14600 /cumm (4000-10000)\nNeutrophils : 55 % (40-80)\nLymphocytes : 29 % (20-40)\nEosinophils : 2 % (1-6)\nPlatelet Count : 7.1 lakhs/cumm (1.5-4.5)\nESR : 8 mm/hr (0-20)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 33 mg/dL (15-40)\nCreatinine : 0.67 mg/dL (0.6-1.1)\nUric Acid : 4.0 mg/dL (2.6-6)\nSodium (Na+) : 139 mmol/L (135-145)\nPotassium (K+) : 4.3 mmol/L (3.5-5.1)\nChloride : 99 mmol/L (98-107)\nCalcium : 9.1 mg/dL (8.6-10.2)\n\nTHYROID PROFILE\nTotal T3 : 0.70 ng/mL (0.8-2)\nTotal T4 : 12.2 µg/dL (5.1-14.1)\nTSH (Ultrasensitive) : 4.75 µIU/mL (0.27-4.2)\n\nVITAMINS AND IRON\nVitamin D (25-OH) : 38.9 ng/mL (30-100)\nVitamin B12 : 166 pg/mL (200-900)\nSerum Iron : 146 µg/dL (50-170)\nFerritin : 170.5 ng/mL (13-150)\nCRP : 2.5 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r32.jpg",
+  "kind": "phone_photo",
+  "layout": "govt_phc",
+  "sex": "male",
+  "age": 43,
+  "date": "2026-09-12",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "0.89",
+    "value": 0.89,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "28",
+    "value": 28.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "58",
+    "value": 58.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "3.9",
+    "value": 3.9,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "21",
+    "value": 21.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.70",
+    "value": 0.7,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "2.0",
+    "value": 2.0,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "184",
+    "value": 184.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.2",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "100",
+    "value": 100.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "6.6",
+    "value": 6.6,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.60",
+    "value": 1.6,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "9.0",
+    "value": 9.0,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "0.95",
+    "value": 0.95,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Shetty        Age/Sex : 43 Y / M\nUHID : DM505519        Mobile : 9897145290\nRef. By : Dr. Demo Physician\nCollected on : 12/09/2026     Reported on : 12/09/2026\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  0.89  0.3 - 1.2  mg/dL\nSGOT (AST)  28  < 40  U/L\nSGPT (ALT)  34  < 40  U/L\nAlkaline Phosphatase  58  40 - 130  U/L\nAlbumin  3.9  3.5 - 5.2  gm%\n\nKIDNEY FUNCTION TEST (KFT)\nUrea  21  15 - 40  mg/dL\nSerum Creatinine  0.70  0.6 - 1.1  mg/dL\nUric Acid  2.0  2.6 - 6  mg/dL\nSodium  184  135 - 145  mmol/L\nPotassium (K+)  4.2  3.5 - 5.1  mmol/L\nChloride  100  98 - 107  mmol/L\nCalcium  6.6  8.6 - 10.2  mg/dL\n\nTHYROID PROFILE\nT3  1.60  0.8 - 2  ng/mL\nT4  9.0  5.1 - 14.1  µg/dL\nTSH  0.95  0.27 - 4.2  µIU/mL\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r33.jpg",
+  "kind": "phone_photo",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 64,
+  "date": "2026-05-17",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "145",
+    "value": 145.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "104",
+    "value": 104.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.9",
+    "value": 4.9,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "142",
+    "value": 142.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "64",
+    "value": 64.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "72",
+    "value": 72.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "113",
+    "value": 113.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.20",
+    "value": 0.2,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "29",
+    "value": 29.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "23",
+    "value": 23.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.5",
+    "value": 4.5,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.05",
+    "value": 1.05,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "15.9",
+    "value": 15.9,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "2.20",
+    "value": 2.2,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Meena Gowda        Age/Sex : 64 Y / M\nUHID : DM776633        Mobile : 9838108297\nRef. By : Dr. Demo Physician\nCollected on : 17/05/2026     Reported on : 17/05/2026\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nFBS                            145   H     mg/dL         70 - 100\nPPBS                           104         mg/dL         < 140\nGlycated Haemoglobin           4.9         %             4 - 5.6\n\nLIPID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Cholesterol              142         mg/dL         < 200\nHDL Cholesterol                64          mg/dL         > 40\nLDL Cholesterol                72          mg/dL         < 100\nTriglycerides                  113         mg/dL         < 150\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nBilirubin - Total              0.20  L     mg/dL         0.3 - 1.2\nSGOT (AST)                     29          U/L           < 40\nSGPT (ALT)                     29          U/L           < 40\nAlkaline Phosphatase           23    L     U/L           40 - 130\nAlbumin                        4.5         g/dL          3.5 - 5.2\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal T3                       1.05        ng/mL         0.8 - 2\nT4                             15.9  H     µg/dL         5.1 - 14.1\nTSH                            2.20        µIU/mL        0.27 - 4.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r34.jpg",
+  "kind": "phone_photo",
+  "layout": "colon",
+  "sex": "male",
+  "age": 44,
+  "date": "2026-01-22",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.1",
+    "value": 13.1,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.16",
+    "value": 4.16,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "52.1",
+    "value": 52.1,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "96.4",
+    "value": 96.4,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "29.0",
+    "value": 29.0,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "28.7",
+    "value": 28.7,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "13.4",
+    "value": 13.4,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "5037",
+    "value": 5037.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "62",
+    "value": 62.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "12",
+    "value": 12.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "3",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "3.4",
+    "value": 3.4,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "14",
+    "value": 14.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "t3",
+    "value_text": "0.98",
+    "value": 0.98,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "7.5",
+    "value": 7.5,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "4.88",
+    "value": 4.88,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Rao        Age/Sex : 44 Y / M\nUHID : DM963070        Mobile : 9815071133\nRef. By : Dr. Demo Physician\nCollected on : 22/01/2026     Reported on : 22/01/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHAEMOGLOBIN : 13.1 g/dL (12-15)\nRBC Count : 4.16 mill/cumm (3.8-4.8)\nPCV : 52.1 % (36-46)\nMCV : 96.4 fL (83-101)\nMCH : 29.0 pg (27-32)\nMCHC : 28.7 g/dL (31.5-34.5)\nRDW-CV : 13.4 % (11.6-14)\nTLC : 5037 /cumm (4000-10000)\nNeutrophils : 62 % (40-80)\nLymphocytes : 12 % (20-40)\nEosinophils : 3 % (1-6)\nPlatelet Count : 3.4 lakhs/cumm (1.5-4.5)\nESR : 14 mm/hr (0-20)\n\nTHYROID PROFILE\nTotal T3 : 0.98 ng/mL (0.8-2)\nTotal T4 : 7.5 µg/dL (5.1-14.1)\nTSH (Ultrasensitive) : 4.88 µIU/mL (0.27-4.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r35.jpg",
+  "kind": "phone_photo",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 47,
+  "date": "2026-06-11",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "158",
+    "value": 158.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "97",
+    "value": 97.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "2.6",
+    "value": 2.6,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "283",
+    "value": 283.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "45",
+    "value": 45.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "118",
+    "value": 118.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "237",
+    "value": 237.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "1.38",
+    "value": 1.38,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "17",
+    "value": 17.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "74",
+    "value": 74.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.1",
+    "value": 4.1,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "144.1",
+    "value": 144.1,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "1340",
+    "value": 1340.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "90",
+    "value": 90.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "58.7",
+    "value": 58.7,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "6.9",
+    "value": 6.9,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Shetty        Age/Sex : 47 Y / F\nUHID : DM897604        Mobile : 9897283654\nRef. By : Dr. Demo Physician\nCollected on : 11/06/2026     Reported on : 11/06/2026\n\nDIABETES PROFILE\nGlucose - Fasting  158  70 - 100  mg/dL\nPost Prandial Blood Sugar  97  < 140  mg/dL\nGlycated Haemoglobin  2.6  4 - 5.6  %\n\nLIPID PROFILE\nTotal Cholesterol  283  < 200  mg/dL\nHDL Cholesterol  45  > 40  mg/dL\nLDL Cholesterol  118  < 100  mg/dL\nTriglycerides  237  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin  1.38  0.3 - 1.2  mg/dL\nSGOT (AST)  17  < 40  U/L\nSGPT (ALT)  32  < 40  U/L\nAlkaline Phosphatase  74  40 - 130  U/L\nAlbumin  4.1  3.5 - 5.2  gm%\n\nVITAMINS AND IRON\n25-OH Vitamin D  144.1  30 - 100  ng/mL\nVitamin B12  1340  200 - 900  pg/mL\nIron  90  50 - 170  µg/dL\nFerritin  58.7  13 - 150  ng/mL\nCRP  6.9  < 5  mg/L\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r36.jpg",
+  "kind": "phone_photo",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 39,
+  "date": "2026-03-23",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.2",
+    "value": 13.2,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.67",
+    "value": 4.67,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "42.5",
+    "value": 42.5,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "90.9",
+    "value": 90.9,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "28.2",
+    "value": 28.2,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.5",
+    "value": 33.5,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "12.4",
+    "value": 12.4,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "5538",
+    "value": 5538.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "50",
+    "value": 50.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "26",
+    "value": 26.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "4",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "3.1",
+    "value": 3.1,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "12",
+    "value": 12.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "t3",
+    "value_text": "2.31",
+    "value": 2.31,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "8.3",
+    "value": 8.3,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "1.09",
+    "value": 1.09,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "25.2",
+    "value": 25.2,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "729",
+    "value": 729.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "216",
+    "value": 216.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "162.7",
+    "value": 162.7,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "6.1",
+    "value": 6.1,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Deepak Sharma        Age/Sex : 39 Y / F\nUHID : DM536115        Mobile : 9898923016\nRef. By : Dr. Demo Physician\nCollected on : 23/03/2026     Reported on : 23/03/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHemoglobin                     13.2        g/dL          12 - 15\nRBC Count                      4.67        mill/cumm     3.8 - 4.8\nPCV                            42.5        %             36 - 46\nMCV                            90.9        fL            83 - 101\nMCH                            28.2        pg            27 - 32\nMCHC                           33.5        g/dL          31.5 - 34.5\nRDW-CV                         12.4        %             11.6 - 14\nTotal WBC Count                5538        /cumm         4000 - 10000\nNeutrophils                    50          %             40 - 80\nLymphocytes                    26          %             20 - 40\nEosinophils                    4           %             1 - 6\nPlatelet Count                 3.1         lakhs/cumm    1.5 - 4.5\nESR                            12          mm/hr         0 - 20\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nT3                             2.31  H     ng/mL         0.8 - 2\nTotal T4                       8.3         µg/dL         5.1 - 14.1\nTSH                            1.09        µIU/mL        0.27 - 4.2\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\nVitamin D (25-OH)              25.2  L     ng/mL         30 - 100\nVitamin B12                    729         pg/mL         200 - 900\nSerum Iron                     216   H     µg/dL         50 - 170\nFerritin                       162.7 H     ng/mL         13 - 150\nCRP                            6.1   H     mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r37.jpg",
+  "kind": "phone_photo",
+  "layout": "colon",
+  "sex": "male",
+  "age": 77,
+  "date": "2026-03-08",
+  "labels": [
+   {
+    "gid": "tbil",
+    "value_text": "1.71",
+    "value": 1.71,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "27",
+    "value": 27.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "33",
+    "value": 33.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "83",
+    "value": 83.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "2.4",
+    "value": 2.4,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "0.70",
+    "value": 0.7,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "8.7",
+    "value": 8.7,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "4.94",
+    "value": 4.94,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Manjunath Reddy        Age/Sex : 77 Y / M\nUHID : DM188361        Mobile : 9869049088\nRef. By : Dr. Demo Physician\nCollected on : 08/03/2026     Reported on : 08/03/2026\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total : 1.71 mg/dL (0.3-1.2)\nSGOT (AST) : 27 U/L (<40)\nSGPT (ALT) : 33 U/L (<40)\nAlkaline Phosphatase : 83 U/L (40-130)\nAlbumin : 2.4 g/dL (3.5-5.2)\n\nTHYROID PROFILE\nT3 : 0.70 ng/mL (0.8-2)\nTotal T4 : 8.7 µg/dL (5.1-14.1)\nTSH : 4.94 µIU/mL (0.27-4.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r38.jpg",
+  "kind": "phone_photo",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 45,
+  "date": "2026-02-26",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "12.8",
+    "value": 12.8,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.03",
+    "value": 4.03,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "23.6",
+    "value": 23.6,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "97.4",
+    "value": 97.4,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "29.7",
+    "value": 29.7,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.9",
+    "value": 33.9,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "13.1",
+    "value": 13.1,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "6415",
+    "value": 6415.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "2",
+    "value": 2.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "1.3",
+    "value": 1.3,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "7",
+    "value": 7.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tc",
+    "value_text": "318",
+    "value": 318.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "36",
+    "value": 36.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "70",
+    "value": 70.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "98",
+    "value": 98.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Meena Reddy        Age/Sex : 45 Y / F\nUHID : DM218477        Mobile : 9819554441\nRef. By : Dr. Demo Physician\nCollected on : 26/02/2026     Reported on : 26/02/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHaemoglobin (Hb)  12.8  12 - 15  gm%\nRBC Count  4.03  3.8 - 4.8  mill/cumm\nPCV  23.6  36 - 46  %\nMCV  97.4  83 - 101  fL\nMCH  29.7  27 - 32  pg\nMCHC  33.9  31.5 - 34.5  gm%\nRDW  13.1  11.6 - 14  %\nTotal Leucocyte Count  6415  4000 - 10000  /cumm\nNeutrophils  25  40 - 80  %\nLymphocytes  32  20 - 40  %\nEosinophils  2  1 - 6  %\nPlatelet Count  1.3  1.5 - 4.5  lakhs/cumm\nESR  7  0 - 20  mm/hr\n\nLIPID PROFILE\nCholesterol - Total  318  < 200  mg/dL\nHDL Cholesterol  36  > 40  mg/dL\nLDL Cholesterol  70  < 100  mg/dL\nTriglycerides  98  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r39.jpg",
+  "kind": "phone_photo",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 64,
+  "date": "2026-05-15",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "12.7",
+    "value": 12.7,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.05",
+    "value": 4.05,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "37.4",
+    "value": 37.4,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "86.0",
+    "value": 86.0,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "28.9",
+    "value": 28.9,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "41.1",
+    "value": 41.1,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "13.3",
+    "value": 13.3,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "6002",
+    "value": 6002.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "64",
+    "value": 64.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "3",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "2.7",
+    "value": 2.7,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "32",
+    "value": 32.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "fbs",
+    "value_text": "147",
+    "value": 147.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "106",
+    "value": 106.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.4",
+    "value": 5.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "t3",
+    "value_text": "0.95",
+    "value": 0.95,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "11.2",
+    "value": 11.2,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "4.78",
+    "value": 4.78,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "62.6",
+    "value": 62.6,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "454",
+    "value": 454.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "87",
+    "value": 87.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "168.5",
+    "value": 168.5,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.5",
+    "value": 3.5,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Gowda        Age/Sex : 64 Y / F\nUHID : DM808764        Mobile : 9899892516\nRef. By : Dr. Demo Physician\nCollected on : 15/05/2026     Reported on : 15/05/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHemoglobin                     12.7        g/dL          12 - 15\nRBC Count                      4.05        mill/cumm     3.8 - 4.8\nHematocrit                     37.4        %             36 - 46\nMCV                            86.0        fL            83 - 101\nMCH                            28.9        pg            27 - 32\nMCHC                           41.1  H     g/dL          31.5 - 34.5\nRDW                            13.3        %             11.6 - 14\nTotal WBC Count                6002        /cumm         4000 - 10000\nNeutrophils                    64          %             40 - 80\nLymphocytes                    32          %             20 - 40\nEosinophils                    3           %             1 - 6\nPlatelet Count                 2.7         lakhs/cumm    1.5 - 4.5\nESR                            32    H     mm/hr         0 - 20\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nFasting Blood Sugar            147   H     mg/dL         70 - 100\nPPBS                           106         mg/dL         < 140\nHbA1c                          5.4         %             4 - 5.6\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nT3                             0.95        ng/mL         0.8 - 2\nT4                             11.2        µg/dL         5.1 - 14.1\nTSH                            4.78  H     µIU/mL        0.27 - 4.2\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\n25-OH Vitamin D                62.6        ng/mL         30 - 100\nVitamin B12                    454         pg/mL         200 - 900\nIron                           87          µg/dL         50 - 170\nFerritin                       168.5 H     ng/mL         13 - 150\nCRP                            3.5         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r40.jpg",
+  "kind": "phone_photo",
+  "layout": "colon",
+  "sex": "male",
+  "age": 51,
+  "date": "2026-02-23",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "90",
+    "value": 90.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "171",
+    "value": 171.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.9",
+    "value": 4.9,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "urea",
+    "value_text": "13",
+    "value": 13.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "1.49",
+    "value": 1.49,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "3.9",
+    "value": 3.9,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "143",
+    "value": 143.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "4.2",
+    "value": 4.2,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "102",
+    "value": 102.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "7.0",
+    "value": 7.0,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "44.6",
+    "value": 44.6,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "288",
+    "value": 288.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "266",
+    "value": 266.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "60.7",
+    "value": 60.7,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "3.0",
+    "value": 3.0,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Rao        Age/Sex : 51 Y / M\nUHID : DM419488        Mobile : 9833090223\nRef. By : Dr. Demo Physician\nCollected on : 23/02/2026     Reported on : 23/02/2026\n\nDIABETES PROFILE\nFBS : 90 mg/dL (70-100)\nPost Prandial Blood Sugar : 171 mg/dL (<140)\nGlycated Haemoglobin : 4.9 % (4-5.6)\n\nKIDNEY FUNCTION TEST (KFT)\nUrea : 13 mg/dL (15-40)\nSerum Creatinine : 1.49 mg/dL (0.6-1.1)\nUric Acid : 3.9 mg/dL (2.6-6)\nSodium : 143 mmol/L (135-145)\nPotassium : 4.2 mmol/L (3.5-5.1)\nChloride : 102 mmol/L (98-107)\nCalcium : 7.0 mg/dL (8.6-10.2)\n\nVITAMINS AND IRON\nVitamin D (25-OH) : 44.6 ng/mL (30-100)\nVitamin B12 : 288 pg/mL (200-900)\nIron : 266 µg/dL (50-170)\nFerritin : 60.7 ng/mL (13-150)\nCRP : 3.0 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r41.jpg",
+  "kind": "phone_photo",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 52,
+  "date": "2026-08-17",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "78",
+    "value": 78.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "179",
+    "value": 179.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "5.4",
+    "value": 5.4,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.71",
+    "value": 0.71,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "31",
+    "value": 31.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "17",
+    "value": 17.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.6",
+    "value": 4.6,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.41",
+    "value": 1.41,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "7.3",
+    "value": 7.3,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "0.95",
+    "value": 0.95,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Imran Khan        Age/Sex : 52 Y / F\nUHID : DM564674        Mobile : 9831513326\nRef. By : Dr. Demo Physician\nCollected on : 17/08/2026     Reported on : 17/08/2026\n\nDIABETES PROFILE\nGlucose - Fasting  78  70 - 100  mg/dL\nPPBS  179  < 140  mg/dL\nHbA1c  5.4  4 - 5.6  %\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin  0.71  0.3 - 1.2  mg/dL\nSGOT (AST)  31  < 40  U/L\nSGPT (ALT)  17  < 40  U/L\nAlkaline Phosphatase  34  40 - 130  U/L\nAlbumin  4.6  3.5 - 5.2  gm%\n\nTHYROID PROFILE\nTotal T3  1.41  0.8 - 2  ng/mL\nTotal T4  7.3  5.1 - 14.1  µg/dL\nTSH (Ultrasensitive)  0.95  0.27 - 4.2  µIU/mL\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r42.jpg",
+  "kind": "phone_photo",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 52,
+  "date": "2026-04-25",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "79",
+    "value": 79.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "107",
+    "value": 107.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "7.0",
+    "value": 7.0,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "149",
+    "value": 149.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "23",
+    "value": 23.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "70",
+    "value": 70.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "139",
+    "value": 139.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Khan        Age/Sex : 52 Y / M\nUHID : DM361630        Mobile : 9829617611\nRef. By : Dr. Demo Physician\nCollected on : 25/04/2026     Reported on : 25/04/2026\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nGlucose - Fasting              79          mg/dL         70 - 100\nPost Prandial Blood Sugar      107         mg/dL         < 140\nGlycated Haemoglobin           7.0   H     %             4 - 5.6\n\nLIPID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nCholesterol - Total            149         mg/dL         < 200\nHDL Cholesterol                23    L     mg/dL         > 40\nLDL Cholesterol                70          mg/dL         < 100\nTriglycerides                  139         mg/dL         < 150\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r43.jpg",
+  "kind": "phone_photo",
+  "layout": "colon",
+  "sex": "female",
+  "age": 78,
+  "date": "2026-09-25",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "82",
+    "value": 82.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "131",
+    "value": 131.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "4.9",
+    "value": 4.9,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "174",
+    "value": 174.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "49",
+    "value": 49.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "88",
+    "value": 88.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "94",
+    "value": 94.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.75",
+    "value": 0.75,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "34",
+    "value": 34.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "66",
+    "value": 66.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "2.7",
+    "value": 2.7,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "124.5",
+    "value": 124.5,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "374",
+    "value": 374.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "86",
+    "value": 86.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "109.5",
+    "value": 109.5,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "6.3",
+    "value": 6.3,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Joshi        Age/Sex : 78 Y / F\nUHID : DM708921        Mobile : 9858808574\nRef. By : Dr. Demo Physician\nCollected on : 25/09/2026     Reported on : 25/09/2026\n\nDIABETES PROFILE\nGlucose - Fasting : 82 mg/dL (70-100)\nPPBS : 131 mg/dL (<140)\nHbA1c : 4.9 % (4-5.6)\n\nLIPID PROFILE\nTotal Cholesterol : 174 mg/dL (<200)\nHDL Cholesterol : 49 mg/dL (>40)\nLDL Cholesterol : 88 mg/dL (<100)\nTriglycerides : 94 mg/dL (<150)\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin : 0.75 mg/dL (0.3-1.2)\nSGOT (AST) : 34 U/L (<40)\nSGPT (ALT) : 34 U/L (<40)\nAlkaline Phosphatase : 66 U/L (40-130)\nAlbumin : 2.7 g/dL (3.5-5.2)\n\nVITAMINS AND IRON\nVitamin D (25-OH) : 124.5 ng/mL (30-100)\nVitamin B12 : 374 pg/mL (200-900)\nIron : 86 µg/dL (50-170)\nFerritin : 109.5 ng/mL (13-150)\nCRP : 6.3 mg/L (<5)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r44.jpg",
+  "kind": "phone_photo",
+  "layout": "govt_phc",
+  "sex": "female",
+  "age": 35,
+  "date": "2026-11-02",
+  "labels": [
+   {
+    "gid": "tc",
+    "value_text": "178",
+    "value": 178.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "59",
+    "value": 59.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "93",
+    "value": 93.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "140",
+    "value": 140.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.20",
+    "value": 0.2,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "52",
+    "value": 52.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "19",
+    "value": 19.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "71",
+    "value": 71.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.0",
+    "value": 4.0,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Kavya Khan        Age/Sex : 35 Y / F\nUHID : DM936654        Mobile : 9840009568\nRef. By : Dr. Demo Physician\nCollected on : 02/11/2026     Reported on : 02/11/2026\n\nLIPID PROFILE\nCholesterol - Total  178  < 200  mg/dL\nHDL Cholesterol  59  > 40  mg/dL\nLDL Cholesterol  93  < 100  mg/dL\nTriglycerides  140  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin  0.20  0.3 - 1.2  mg/dL\nSGOT (AST)  52  < 40  U/L\nSGPT (ALT)  19  < 40  U/L\nAlkaline Phosphatase  71  40 - 130  U/L\nAlbumin  4.0  3.5 - 5.2  gm%\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r45.jpg",
+  "kind": "awful_photo",
+  "layout": "tabular",
+  "sex": "male",
+  "age": 34,
+  "date": "2026-10-25",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.0",
+    "value": 13.0,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "6.71",
+    "value": 6.71,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "27.8",
+    "value": 27.8,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "86.3",
+    "value": 86.3,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "35.0",
+    "value": 35.0,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "33.0",
+    "value": 33.0,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "22.0",
+    "value": 22.0,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "12509",
+    "value": 12509.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "59",
+    "value": 59.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "36",
+    "value": 36.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "1",
+    "value": 1.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "2.4",
+    "value": 2.4,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "11",
+    "value": 11.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.70",
+    "value": 0.7,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "17",
+    "value": 17.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "58",
+    "value": 58.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "31",
+    "value": 31.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "3.2",
+    "value": 3.2,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "33",
+    "value": 33.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.95",
+    "value": 0.95,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "4.4",
+    "value": 4.4,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "142",
+    "value": 142.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "3.1",
+    "value": 3.1,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "63",
+    "value": 63.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.8",
+    "value": 9.8,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "vitd",
+    "value_text": "50.1",
+    "value": 50.1,
+    "unit": "ng/mL",
+    "ref_low": 30,
+    "ref_high": 100
+   },
+   {
+    "gid": "b12",
+    "value_text": "488",
+    "value": 488.0,
+    "unit": "pg/mL",
+    "ref_low": 200,
+    "ref_high": 900
+   },
+   {
+    "gid": "iron",
+    "value_text": "125",
+    "value": 125.0,
+    "unit": "µg/dL",
+    "ref_low": 50,
+    "ref_high": 170
+   },
+   {
+    "gid": "ferritin",
+    "value_text": "87.5",
+    "value": 87.5,
+    "unit": "ng/mL",
+    "ref_low": 13,
+    "ref_high": 150
+   },
+   {
+    "gid": "crp",
+    "value_text": "2.6",
+    "value": 2.6,
+    "unit": "mg/L",
+    "ref_low": null,
+    "ref_high": 5
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Nair        Age/Sex : 34 Y / M\nUHID : DM809116        Mobile : 9815074743\nRef. By : Dr. Demo Physician\nCollected on : 25/10/2026     Reported on : 25/10/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nTest Name                      Result      Unit          Bio. Ref. Interval\nHAEMOGLOBIN                    13.0        g/dL          12 - 15\nTotal RBC Count                6.71  H     mill/cumm     3.8 - 4.8\nPacked Cell Volume (PCV)       27.8  L     %             36 - 46\nMCV                            86.3        fL            83 - 101\nMCH                            35.0  H     pg            27 - 32\nMCHC                           33.0        g/dL          31.5 - 34.5\nRDW-CV                         22.0  H     %             11.6 - 14\nTLC                            12509 H     /cumm         4000 - 10000\nNeutrophils                    59          %             40 - 80\nLymphocytes                    36          %             20 - 40\nEosinophils                    1           %             1 - 6\nPlatelet Count                 2.4         lakhs/cumm    1.5 - 4.5\nESR                            11          mm/hr         0 - 20\n\nLIVER FUNCTION TEST (LFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Bilirubin                0.70        mg/dL         0.3 - 1.2\nSGOT (AST)                     17          U/L           < 40\nSGPT (ALT)                     58    H     U/L           < 40\nAlkaline Phosphatase           31    L     U/L           40 - 130\nAlbumin                        3.2   L     g/dL          3.5 - 5.2\n\nKIDNEY FUNCTION TEST (KFT)\nTest Name                      Result      Unit          Bio. Ref. Interval\nBlood Urea                     33          mg/dL         15 - 40\nSerum Creatinine               0.95        mg/dL         0.6 - 1.1\nUric Acid                      4.4         mg/dL         2.6 - 6\nSodium                         142         mmol/L        135 - 145\nPotassium                      3.1   L     mmol/L        3.5 - 5.1\nChloride                       63    L     mmol/L        98 - 107\nCalcium                        9.8         mg/dL         8.6 - 10.2\n\nVITAMINS AND IRON\nTest Name                      Result      Unit          Bio. Ref. Interval\n25-OH Vitamin D                50.1        ng/mL         30 - 100\nVitamin B12                    488         pg/mL         200 - 900\nSerum Iron                     125         µg/dL         50 - 170\nFerritin                       87.5        ng/mL         13 - 150\nCRP                            2.6         mg/L          < 5\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r46.jpg",
+  "kind": "awful_photo",
+  "layout": "colon",
+  "sex": "female",
+  "age": 28,
+  "date": "2026-03-04",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "13.7",
+    "value": 13.7,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "4.03",
+    "value": 4.03,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "40.1",
+    "value": 40.1,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "63.7",
+    "value": 63.7,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "23.6",
+    "value": 23.6,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "32.1",
+    "value": 32.1,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "9.3",
+    "value": 9.3,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "7764",
+    "value": 7764.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "53",
+    "value": 53.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "15",
+    "value": 15.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "3",
+    "value": 3.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "0.8",
+    "value": 0.8,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "13",
+    "value": 13.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "1.70",
+    "value": 1.7,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "21",
+    "value": 21.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "63",
+    "value": 63.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.1",
+    "value": 4.1,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "25",
+    "value": 25.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.70",
+    "value": 0.7,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "3.1",
+    "value": 3.1,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "142",
+    "value": 142.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "6.4",
+    "value": 6.4,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "100",
+    "value": 100.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "16.1",
+    "value": 16.1,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Nair        Age/Sex : 28 Y / F\nUHID : DM583523        Mobile : 9890351231\nRef. By : Dr. Demo Physician\nCollected on : 04/03/2026     Reported on : 04/03/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHaemoglobin (Hb) : 13.7 g/dL (12-15)\nRBC Count : 4.03 mill/cumm (3.8-4.8)\nPacked Cell Volume (PCV) : 40.1 % (36-46)\nMCV : 63.7 fL (83-101)\nMCH : 23.6 pg (27-32)\nMCHC : 32.1 g/dL (31.5-34.5)\nRDW-CV : 9.3 % (11.6-14)\nTotal Leucocyte Count : 7764 /cumm (4000-10000)\nNeutrophils : 53 % (40-80)\nLymphocytes : 15 % (20-40)\nEosinophils : 3 % (1-6)\nPlatelet Count : 0.8 lakhs/cumm (1.5-4.5)\nESR : 13 mm/hr (0-20)\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total : 1.70 mg/dL (0.3-1.2)\nSGOT (AST) : 21 U/L (<40)\nSGPT (ALT) : 25 U/L (<40)\nAlkaline Phosphatase : 63 U/L (40-130)\nAlbumin : 4.1 g/dL (3.5-5.2)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 25 mg/dL (15-40)\nSerum Creatinine : 0.70 mg/dL (0.6-1.1)\nUric Acid : 3.1 mg/dL (2.6-6)\nSodium (Na+) : 142 mmol/L (135-145)\nPotassium : 6.4 mmol/L (3.5-5.1)\nChloride : 100 mmol/L (98-107)\nCalcium : 16.1 mg/dL (8.6-10.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r47.jpg",
+  "kind": "awful_photo",
+  "layout": "govt_phc",
+  "sex": "male",
+  "age": 29,
+  "date": "2026-10-11",
+  "labels": [
+   {
+    "gid": "tc",
+    "value_text": "153",
+    "value": 153.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "46",
+    "value": 46.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "114",
+    "value": 114.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "134",
+    "value": 134.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.62",
+    "value": 0.62,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "20",
+    "value": 20.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "15",
+    "value": 15.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "169",
+    "value": 169.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.0",
+    "value": 4.0,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Asha Joshi        Age/Sex : 29 Y / M\nUHID : DM182809        Mobile : 9844844674\nRef. By : Dr. Demo Physician\nCollected on : 11/10/2026     Reported on : 11/10/2026\n\nLIPID PROFILE\nCholesterol - Total  153  < 200  mg/dL\nHDL Cholesterol  46  > 40  mg/dL\nLDL Cholesterol  114  < 100  mg/dL\nTriglycerides  134  < 150  mg/dL\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nLIVER FUNCTION TEST (LFT)\nBilirubin - Total  0.62  0.3 - 1.2  mg/dL\nSGOT (AST)  20  < 40  U/L\nSGPT (ALT)  15  < 40  U/L\nAlkaline Phosphatase  169  40 - 130  U/L\nAlbumin  4.0  3.5 - 5.2  gm%\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r48.jpg",
+  "kind": "awful_photo",
+  "layout": "tabular",
+  "sex": "female",
+  "age": 21,
+  "date": "2026-06-08",
+  "labels": [
+   {
+    "gid": "fbs",
+    "value_text": "90",
+    "value": 90.0,
+    "unit": "mg/dL",
+    "ref_low": 70,
+    "ref_high": 100
+   },
+   {
+    "gid": "ppbs",
+    "value_text": "206",
+    "value": 206.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 140
+   },
+   {
+    "gid": "hba1c",
+    "value_text": "3.7",
+    "value": 3.7,
+    "unit": "%",
+    "ref_low": 4.0,
+    "ref_high": 5.6
+   },
+   {
+    "gid": "tc",
+    "value_text": "189",
+    "value": 189.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 200
+   },
+   {
+    "gid": "hdl",
+    "value_text": "49",
+    "value": 49.0,
+    "unit": "mg/dL",
+    "ref_low": 40,
+    "ref_high": null
+   },
+   {
+    "gid": "ldl",
+    "value_text": "63",
+    "value": 63.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 100
+   },
+   {
+    "gid": "tg",
+    "value_text": "172",
+    "value": 172.0,
+    "unit": "mg/dL",
+    "ref_low": null,
+    "ref_high": 150
+   },
+   {
+    "gid": "t3",
+    "value_text": "2.86",
+    "value": 2.86,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "12.2",
+    "value": 12.2,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "0.18",
+    "value": 0.18,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Priya Sharma        Age/Sex : 21 Y / F\nUHID : DM380958        Mobile : 9847389698\nRef. By : Dr. Demo Physician\nCollected on : 08/06/2026     Reported on : 08/06/2026\n\nDIABETES PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nFasting Blood Sugar            90          mg/dL         70 - 100\nPost Prandial Blood Sugar      206   H     mg/dL         < 140\nHbA1c                          3.7   L     %             4 - 5.6\n\nLIPID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal Cholesterol              189         mg/dL         < 200\nHDL Cholesterol                49          mg/dL         > 40\nLDL Cholesterol                63          mg/dL         < 100\nTriglycerides                  172   H     mg/dL         < 150\nInterpretation:\nDesirable: < 200 mg/dL   Borderline high: 200 - 239   High: >= 240\nLDL Cholesterol Optimal < 100\nLIPID PROFILE (continued)\n\nTHYROID PROFILE\nTest Name                      Result      Unit          Bio. Ref. Interval\nTotal T3                       2.86  H     ng/mL         0.8 - 2\nT4                             12.2        µg/dL         5.1 - 14.1\nTSH (Ultrasensitive)           0.18  L     µIU/mL        0.27 - 4.2\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ },
+ {
+  "file": "r49.jpg",
+  "kind": "awful_photo",
+  "layout": "colon",
+  "sex": "male",
+  "age": 43,
+  "date": "2026-01-13",
+  "labels": [
+   {
+    "gid": "hb",
+    "value_text": "18.1",
+    "value": 18.1,
+    "unit": "g/dL",
+    "ref_low": 12.0,
+    "ref_high": 15.0
+   },
+   {
+    "gid": "rbc",
+    "value_text": "6.90",
+    "value": 6.9,
+    "unit": "mill/cumm",
+    "ref_low": 3.8,
+    "ref_high": 4.8
+   },
+   {
+    "gid": "hct",
+    "value_text": "37.2",
+    "value": 37.2,
+    "unit": "%",
+    "ref_low": 36,
+    "ref_high": 46
+   },
+   {
+    "gid": "mcv",
+    "value_text": "88.0",
+    "value": 88.0,
+    "unit": "fL",
+    "ref_low": 83,
+    "ref_high": 101
+   },
+   {
+    "gid": "mch",
+    "value_text": "29.5",
+    "value": 29.5,
+    "unit": "pg",
+    "ref_low": 27,
+    "ref_high": 32
+   },
+   {
+    "gid": "mchc",
+    "value_text": "32.5",
+    "value": 32.5,
+    "unit": "g/dL",
+    "ref_low": 31.5,
+    "ref_high": 34.5
+   },
+   {
+    "gid": "rdw",
+    "value_text": "20.5",
+    "value": 20.5,
+    "unit": "%",
+    "ref_low": 11.6,
+    "ref_high": 14.0
+   },
+   {
+    "gid": "wbc",
+    "value_text": "5988",
+    "value": 5988.0,
+    "unit": "/cumm",
+    "ref_low": 4000,
+    "ref_high": 10000
+   },
+   {
+    "gid": "neut",
+    "value_text": "103",
+    "value": 103.0,
+    "unit": "%",
+    "ref_low": 40,
+    "ref_high": 80
+   },
+   {
+    "gid": "lymph",
+    "value_text": "30",
+    "value": 30.0,
+    "unit": "%",
+    "ref_low": 20,
+    "ref_high": 40
+   },
+   {
+    "gid": "eos",
+    "value_text": "4",
+    "value": 4.0,
+    "unit": "%",
+    "ref_low": 1,
+    "ref_high": 6
+   },
+   {
+    "gid": "plt",
+    "value_text": "3.8",
+    "value": 3.8,
+    "unit": "lakhs/cumm",
+    "ref_low": 1.5,
+    "ref_high": 4.5
+   },
+   {
+    "gid": "esr",
+    "value_text": "15",
+    "value": 15.0,
+    "unit": "mm/hr",
+    "ref_low": 0,
+    "ref_high": 20
+   },
+   {
+    "gid": "tbil",
+    "value_text": "0.83",
+    "value": 0.83,
+    "unit": "mg/dL",
+    "ref_low": 0.3,
+    "ref_high": 1.2
+   },
+   {
+    "gid": "ast",
+    "value_text": "60",
+    "value": 60.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alt",
+    "value_text": "26",
+    "value": 26.0,
+    "unit": "U/L",
+    "ref_low": null,
+    "ref_high": 40
+   },
+   {
+    "gid": "alp",
+    "value_text": "91",
+    "value": 91.0,
+    "unit": "U/L",
+    "ref_low": 40,
+    "ref_high": 130
+   },
+   {
+    "gid": "alb",
+    "value_text": "4.2",
+    "value": 4.2,
+    "unit": "g/dL",
+    "ref_low": 3.5,
+    "ref_high": 5.2
+   },
+   {
+    "gid": "urea",
+    "value_text": "14",
+    "value": 14.0,
+    "unit": "mg/dL",
+    "ref_low": 15,
+    "ref_high": 40
+   },
+   {
+    "gid": "creat",
+    "value_text": "0.95",
+    "value": 0.95,
+    "unit": "mg/dL",
+    "ref_low": 0.6,
+    "ref_high": 1.1
+   },
+   {
+    "gid": "ua",
+    "value_text": "4.5",
+    "value": 4.5,
+    "unit": "mg/dL",
+    "ref_low": 2.6,
+    "ref_high": 6.0
+   },
+   {
+    "gid": "na",
+    "value_text": "196",
+    "value": 196.0,
+    "unit": "mmol/L",
+    "ref_low": 135,
+    "ref_high": 145
+   },
+   {
+    "gid": "k",
+    "value_text": "2.4",
+    "value": 2.4,
+    "unit": "mmol/L",
+    "ref_low": 3.5,
+    "ref_high": 5.1
+   },
+   {
+    "gid": "cl",
+    "value_text": "105",
+    "value": 105.0,
+    "unit": "mmol/L",
+    "ref_low": 98,
+    "ref_high": 107
+   },
+   {
+    "gid": "ca",
+    "value_text": "9.3",
+    "value": 9.3,
+    "unit": "mg/dL",
+    "ref_low": 8.6,
+    "ref_high": 10.2
+   },
+   {
+    "gid": "t3",
+    "value_text": "1.11",
+    "value": 1.11,
+    "unit": "ng/mL",
+    "ref_low": 0.8,
+    "ref_high": 2.0
+   },
+   {
+    "gid": "t4",
+    "value_text": "9.6",
+    "value": 9.6,
+    "unit": "µg/dL",
+    "ref_low": 5.1,
+    "ref_high": 14.1
+   },
+   {
+    "gid": "tsh",
+    "value_text": "0.16",
+    "value": 0.16,
+    "unit": "µIU/mL",
+    "ref_low": 0.27,
+    "ref_high": 4.2
+   }
+  ],
+  "source_text": "DEMO DIAGNOSTICS - SYNTHETIC REPORT (NOT A REAL PATIENT)\nNo. 12, 4th Cross, Demo Layout, Bengaluru 560000\nPatient Name : Suresh Shetty        Age/Sex : 43 Y / M\nUHID : DM812814        Mobile : 9888592507\nRef. By : Dr. Demo Physician\nCollected on : 13/01/2026     Reported on : 13/01/2026\n\nCOMPLETE BLOOD COUNT (CBC)\nHaemoglobin (Hb) : 18.1 g/dL (12-15)\nRBC Count : 6.90 mill/cumm (3.8-4.8)\nPCV : 37.2 % (36-46)\nMCV : 88.0 fL (83-101)\nMCH : 29.5 pg (27-32)\nMCHC : 32.5 g/dL (31.5-34.5)\nRDW-CV : 20.5 % (11.6-14)\nTotal WBC Count : 5988 /cumm (4000-10000)\nNeutrophils : 103 % (40-80)\nLymphocytes : 30 % (20-40)\nEosinophils : 4 % (1-6)\nPlatelet Count : 3.8 lakhs/cumm (1.5-4.5)\nESR : 15 mm/hr (0-20)\n\nLIVER FUNCTION TEST (LFT)\nTotal Bilirubin : 0.83 mg/dL (0.3-1.2)\nSGOT (AST) : 60 U/L (<40)\nSGPT (ALT) : 26 U/L (<40)\nAlkaline Phosphatase : 91 U/L (40-130)\nAlbumin : 4.2 g/dL (3.5-5.2)\n\nKIDNEY FUNCTION TEST (KFT)\nBlood Urea : 14 mg/dL (15-40)\nCreatinine : 0.95 mg/dL (0.6-1.1)\nUric Acid : 4.5 mg/dL (2.6-6)\nSodium : 196 mmol/L (135-145)\nPotassium (K+) : 2.4 mmol/L (3.5-5.1)\nChloride : 105 mmol/L (98-107)\nCalcium : 9.3 mg/dL (8.6-10.2)\n\nTHYROID PROFILE\nT3 : 1.11 ng/mL (0.8-2)\nT4 : 9.6 µg/dL (5.1-14.1)\nTSH (Ultrasensitive) : 0.16 µIU/mL (0.27-4.2)\n\n\nSample type: Serum / EDTA whole blood. Fasting sample.\n*** End of Report ***\nDr. Demo Pathologist, MD (Path)\nPage 1 of 1"
+ }
+]

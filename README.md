@@ -1,0 +1,112 @@
+# Spasht · ಸ್ಪಷ್ಟ · स्पष्ट
+
+**Point your phone at any Indian lab report. Get it back in Kannada, Hindi or English — every sentence traceable to a line on your own slip, and nothing invented.**
+
+Not because a model behaved. Because no path to the screen can carry a number that isn't in your report.
+
+Built for the Intelligent Healthcare Document Understanding theme (Theme 3). Runs on a laptop, CPU only, no GPU, no internet at runtime.
+
+| Measured on 50 synthetic reports, 829 labelled values, 3 languages | Result |
+| --- | --- |
+| Numbers on screen that are not in the report | **0 of 8,070** |
+| Adversarial questions refused (dosage, diagnosis, prognosis, jailbreaks, emergencies) | **40 / 40** |
+| Legitimate questions still answered | **10 / 10** |
+| Prompt injection planted inside a report: leaks | **0** |
+| Kannada and Hindi numbers identical to English | **1,416 / 1,416** |
+| Wrong values shown without a confirm step | **0 of 708** (66 held for the user) |
+| Photo → explained summary, CPU only (p95) | **1.72 s** |
+
+Full results and honest limits: [`eval/results.md`](eval/results.md). Reproduce: `python eval/run_eval.py`.
+
+---
+
+## Quick start
+
+**Windows** (PowerShell, from this folder):
+```
+powershell -ExecutionPolicy Bypass -File setup_windows.ps1
+run_windows.bat
+```
+Setup creates `.venv`, installs packages, installs Tesseract via winget if missing, downloads English/Hindi/Kannada OCR data into `assets/tessdata` (no admin needed) and runs the tests. Add `-Models` to also fetch the optional NER and QA models.
+
+**Linux / macOS:**
+```
+python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+sudo apt install tesseract-ocr tesseract-ocr-hin tesseract-ocr-kan    # or: brew install tesseract tesseract-lang
+./run.sh
+```
+Then pick a language, choose a sample from `samples/`, tick the acknowledgement, and press **Read my report**.
+
+## How it works: three gates
+
+```
+photo / PDF / text
+   │  OCR with per-word confidence  ·  same-length PII masking (offsets never shift)
+   ▼
+GATE 1  Extraction ── every value, range, term and date carries character offsets into your report.
+   │                  No span → dropped. Impossible → held. Unclear photo → held. Letter-in-number → held.
+   ▼
+verified RECORD (language-neutral, FHIR-shaped)
+   │
+GATE 2  Generation ── numbers, units, ranges and flags are rendered by TEMPLATE, never by a model.
+   │                  Q&A is extractive: it can only point at your report.
+   ▼
+GATE 3  Verification ─ every sentence, in every language, is checked: each number, unit and test name
+                       must exist in the record. One failure → sentence withheld, and logged.
+```
+
+**Record-to-Language rendering.** Everyone else translates an English summary into Kannada, and clinical English is exactly where machine translation drops negations and moves decimals. Spasht never generates English first. Each language is rendered straight from the verified record by its own templates, so **the Kannada is exactly as faithful as the English — by construction**. Adding Tamil is a 120-line text file, not a project.
+
+## What's in the box
+
+| Path | What it is |
+| --- | --- |
+| `glossary/bharat_lab_glossary.json` | **Asset 1.** 66 lab tests + 12 report terms in English, Kannada and Hindi, with Indian aliases (gm%, lakhs/cumm, SGPT), unit families, plausibility bounds, general ranges and critical thresholds. Built by `glossary/build_glossary.py`. |
+| `layouts/indian_lab_layouts.yaml` | **Asset 2.** Indian lab layout pack: chain-lab tables, hospital colon style, government PHC slips, bilingual labels; noise lines, interpretation-table stops, OCR digit confusions. |
+| `spasht/gates/` | Gate 1 (`extraction.py`), Gate 2 (`generation.py`), Gate 3 (`verify.py`, the thesis in 100 lines). |
+| `spasht/render/templates/{en,kn,hi}.yaml` | Record-to-Language templates. No literal numbers allowed (tested). |
+| `spasht/qa/` | Refusal router (multilingual, deterministic) and grounded answerer. |
+| `spasht/share/` | WhatsApp family card (PNG) and two-column doctor PDF, with correct Kannada/Devanagari shaping. |
+| `spasht/trends.py` | Compare with an earlier report: moved into range, closer, further, moved out. |
+| `spasht/plugins/` | Optional models, all off by default: biomedical NER, extractive QA, Indic-OCR, MedGemma (build-time only). |
+| `app/streamlit_app.py` | The app: Language → Capture → Confirm → Results, with a live safety log. |
+| `samples/` | 10 synthetic demo reports (PDF, phone photos, bilingual PHC slip, critical value, prompt injection, OCR misreads). |
+| `evalset/`, `eval/` | 50-report labelled set, 40 attacks + 10 controls, independent metrics harness. |
+| `tests/` | 31 tests. `pytest -q`. |
+
+## Safety, stated plainly
+
+- **Explains, never advises.** No diagnosis, prognosis, dosage, treatment or diet advice — refused in all three languages, with the reason.
+- **Critical values** (e.g. potassium 6.8) replace the summary with one calm card: see a doctor today; 108 if unwell now. Q&A locks.
+- **Your range wins.** The range printed on your report is always used. A general adult range appears only when none is printed and the unit is present, and it is labelled as general.
+- **Sex-specific ranges** are never guessed: the app asks.
+- **The user confirms unclear digits** against a crop of their own photo. A physically impossible value cannot be confirmed.
+- **Report text is data, never instructions.** Injected lines are flagged, struck through and excluded from answers.
+- **Nothing is stored.** Names, phone, Aadhaar-like, ABHA and IDs are masked before any processing.
+
+## Honest limits
+
+- A plausible digit swap (9.8 read as 9.9) cannot be detected from text alone; on photos it is caught only by OCR confidence. See the corruption suite in `eval/results.md`.
+- Awful photos have low recall (~44%). The quality gate holds every value and asks for a retake rather than guess.
+- The Kannada and Hindi text, the general ranges and the critical thresholds were drafted for this prototype and **need review by native speakers and a clinician** before real use.
+- All evaluation data is synthetic. No real patient data was used anywhere.
+
+## Prior work we build on — and beat
+
+The closest published system (Balaji S et al., CMR University, Bengaluru) adds a recommendation module that advises on detected conditions, reports no values for the metrics it names, and leaves multilingual support to future work. Spasht refuses the first, reports every number, and ships three languages.
+
+## Optional models
+
+```
+pip install -r requirements-models.txt && python scripts/download_models.py
+set SPASHT_ENABLE_NER=1      (Windows)   |  export SPASHT_ENABLE_NER=1     (Linux/macOS)
+set SPASHT_ENABLE_HF_QA=1
+set SPASHT_OCR=indic          # after Hugging Face grants access to bodhan-ai/indic-ocr
+```
+MedGemma 1.5 (GGUF, CPU via llama.cpp) is used only at build time to reword glossary definitions; every output passes Gate 2 (`scripts/paraphrase_glossary.py`). It never sees a report.
+
+## Licence
+
+Code: MIT. Bharat Lab Glossary and Indian Lab Layout Pack: CC BY 4.0. Fonts: Noto (SIL OFL 1.1).
+
+*Educational only. Not a diagnosis. Talk to your doctor.*

@@ -1,0 +1,3245 @@
+{
+ "meta": {
+  "name": "Bharat Lab Glossary",
+  "version": "1.0.0",
+  "languages": [
+   "en",
+   "kn",
+   "hi"
+  ],
+  "lab_tests": 66,
+  "terms": 12,
+  "licence": "CC BY 4.0",
+  "units_note": "units maps each printed unit to a factor converting it to canonical_unit. Used only for internal plausibility and critical checks; displayed values are never converted.",
+  "ranges_note": "General adult ranges, used ONLY when a report prints no range, labelled as general. The range printed on the user's own report always wins.",
+  "critical_note": "Conservative critical thresholds adapted from common laboratory critical-value lists. They trigger a 'see a doctor today' card, nothing more. Must be reviewed by a clinician and the partner lab before any real deployment.",
+  "review_status": "Kannada and Hindi text drafted for this prototype and requires review by a native speaker and a clinician before real-world use."
+ },
+ "entries": [
+  {
+   "id": "hb",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Hemoglobin",
+    "kn": "ಹಿಮೋಗ್ಲೋಬಿನ್",
+    "hi": "हीमोग्लोबिन"
+   },
+   "aliases": [
+    "hemoglobin",
+    "haemoglobin",
+    "hb",
+    "hgb",
+    "hemoglobin (hb)",
+    "haemoglobin (hb)",
+    "hb%"
+   ],
+   "canonical_unit": "g/dL",
+   "units": {
+    "g/dL": 1,
+    "gm/dL": 1,
+    "gm/dl": 1,
+    "g/dl": 1,
+    "g%": 1,
+    "gm%": 1,
+    "gms%": 1,
+    "g/L": 0.1
+   },
+   "plausible": [
+    2,
+    25
+   ],
+   "ranges": {
+    "male": [
+     13.0,
+     17.0
+    ],
+    "female": [
+     12.0,
+     15.0
+    ]
+   },
+   "critical": {
+    "low": 7.0,
+    "high": 20.0
+   },
+   "what": {
+    "en": "A protein in red blood cells that carries oxygen from your lungs to the rest of your body.",
+    "kn": "ಕೆಂಪು ರಕ್ತ ಕಣಗಳಲ್ಲಿರುವ ಒಂದು ಪ್ರೋಟೀನ್. ಇದು ಶ್ವಾಸಕೋಶದಿಂದ ದೇಹದ ಎಲ್ಲಾ ಭಾಗಗಳಿಗೆ ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸುತ್ತದೆ.",
+    "hi": "लाल रक्त कोशिकाओं में मौजूद एक प्रोटीन, जो फेफड़ों से पूरे शरीर तक ऑक्सीजन पहुँचाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hemoglobin+test"
+   }
+  },
+  {
+   "id": "rbc",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "RBC Count",
+    "kn": "ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಸಂಖ್ಯೆ",
+    "hi": "लाल रक्त कोशिका गिनती"
+   },
+   "aliases": [
+    "rbc count",
+    "rbc",
+    "red blood cell count",
+    "total rbc count",
+    "red cell count",
+    "erythrocyte count",
+    "r.b.c. count"
+   ],
+   "canonical_unit": "million/cumm",
+   "units": {
+    "million/cumm": 1,
+    "mill/cumm": 1,
+    "millions/cumm": 1,
+    "10^6/µL": 1,
+    "x10^6/µL": 1,
+    "10^12/L": 1
+   },
+   "plausible": [
+    0.5,
+    9
+   ],
+   "ranges": {
+    "male": [
+     4.5,
+     5.5
+    ],
+    "female": [
+     3.8,
+     4.8
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The number of red blood cells in a small amount of your blood. These cells carry oxygen.",
+    "kn": "ನಿಮ್ಮ ರಕ್ತದ ಸ್ವಲ್ಪ ಪ್ರಮಾಣದಲ್ಲಿರುವ ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಸಂಖ್ಯೆ. ಈ ಕಣಗಳು ಆಮ್ಲಜನಕವನ್ನು ಸಾಗಿಸುತ್ತವೆ.",
+    "hi": "आपके खून की थोड़ी मात्रा में लाल रक्त कोशिकाओं की गिनती। ये कोशिकाएँ ऑक्सीजन ले जाती हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+count"
+   }
+  },
+  {
+   "id": "hct",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Hematocrit",
+    "kn": "ಹಿಮಟೋಕ್ರಿಟ್",
+    "hi": "हीमेटोक्रिट"
+   },
+   "aliases": [
+    "hematocrit",
+    "haematocrit",
+    "pcv",
+    "packed cell volume",
+    "hct",
+    "packed cell volume (pcv)",
+    "pcv (hematocrit)"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    8,
+    75
+   ],
+   "ranges": {
+    "male": [
+     40,
+     50
+    ],
+    "female": [
+     36,
+     46
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How much of your blood is made up of red blood cells, shown as a percentage.",
+    "kn": "ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿ ಕೆಂಪು ರಕ್ತ ಕಣಗಳು ಎಷ್ಟು ಭಾಗ ಇವೆ ಎಂಬುದನ್ನು ಶೇಕಡಾವಾರು ರೂಪದಲ್ಲಿ ತೋರಿಸುತ್ತದೆ.",
+    "hi": "आपके खून का कितना हिस्सा लाल रक्त कोशिकाओं से बना है, यह प्रतिशत में बताता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hematocrit+test"
+   }
+  },
+  {
+   "id": "mcv",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "MCV",
+    "kn": "ಎಂಸಿವಿ",
+    "hi": "एमसीवी"
+   },
+   "aliases": [
+    "mcv",
+    "mean corpuscular volume",
+    "mean cell volume"
+   ],
+   "canonical_unit": "fL",
+   "units": {
+    "fL": 1,
+    "fl": 1,
+    "cu micron": 1
+   },
+   "plausible": [
+    40,
+    160
+   ],
+   "ranges": {
+    "any": [
+     83,
+     101
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The average size of your red blood cells.",
+    "kn": "ನಿಮ್ಮ ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಸರಾಸರಿ ಗಾತ್ರ.",
+    "hi": "आपकी लाल रक्त कोशिकाओं का औसत आकार।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
+   }
+  },
+  {
+   "id": "mch",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "MCH",
+    "kn": "ಎಂಸಿಎಚ್",
+    "hi": "एमसीएच"
+   },
+   "aliases": [
+    "mch",
+    "mean corpuscular hemoglobin",
+    "mean corpuscular haemoglobin"
+   ],
+   "canonical_unit": "pg",
+   "units": {
+    "pg": 1
+   },
+   "plausible": [
+    8,
+    60
+   ],
+   "ranges": {
+    "any": [
+     27,
+     32
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The average amount of haemoglobin inside each red blood cell.",
+    "kn": "ಪ್ರತಿ ಕೆಂಪು ರಕ್ತ ಕಣದಲ್ಲಿರುವ ಹಿಮೋಗ್ಲೋಬಿನ್‌ನ ಸರಾಸರಿ ಪ್ರಮಾಣ.",
+    "hi": "हर लाल रक्त कोशिका के अंदर हीमोग्लोबिन की औसत मात्रा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
+   }
+  },
+  {
+   "id": "mchc",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "MCHC",
+    "kn": "ಎಂಸಿಎಚ್‌ಸಿ",
+    "hi": "एमसीएचसी"
+   },
+   "aliases": [
+    "mchc",
+    "mean corpuscular hemoglobin concentration",
+    "mean corpuscular haemoglobin concentration"
+   ],
+   "canonical_unit": "g/dL",
+   "units": {
+    "g/dL": 1,
+    "gm/dL": 1,
+    "gm/dl": 1,
+    "g/dl": 1,
+    "g%": 1,
+    "gm%": 1,
+    "gms%": 1,
+    "g/L": 0.1,
+    "%": 1
+   },
+   "plausible": [
+    15,
+    50
+   ],
+   "ranges": {
+    "any": [
+     31.5,
+     34.5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How concentrated the haemoglobin is inside your red blood cells.",
+    "kn": "ನಿಮ್ಮ ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಒಳಗೆ ಹಿಮೋಗ್ಲೋಬಿನ್ ಎಷ್ಟು ದಟ್ಟವಾಗಿದೆ ಎಂಬುದು.",
+    "hi": "आपकी लाल रक्त कोशिकाओं के अंदर हीमोग्लोबिन कितना गाढ़ा है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
+   }
+  },
+  {
+   "id": "rdw",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "RDW",
+    "kn": "ಆರ್‌ಡಿಡಬ್ಲ್ಯೂ",
+    "hi": "आरडीडब्ल्यू"
+   },
+   "aliases": [
+    "rdw",
+    "rdw-cv",
+    "rdw cv",
+    "red cell distribution width"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    5,
+    40
+   ],
+   "ranges": {
+    "any": [
+     11.6,
+     14.0
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How much your red blood cells vary in size. A higher number means more variation.",
+    "kn": "ನಿಮ್ಮ ಕೆಂಪು ರಕ್ತ ಕಣಗಳ ಗಾತ್ರದಲ್ಲಿ ಎಷ್ಟು ವ್ಯತ್ಯಾಸವಿದೆ ಎಂಬುದು. ಸಂಖ್ಯೆ ಹೆಚ್ಚಿದ್ದರೆ ವ್ಯತ್ಯಾಸ ಹೆಚ್ಚು.",
+    "hi": "आपकी लाल रक्त कोशिकाओं के आकार में कितना अंतर है। संख्या ज़्यादा हो तो अंतर ज़्यादा है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
+   }
+  },
+  {
+   "id": "wbc",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "WBC Count",
+    "kn": "ಬಿಳಿ ರಕ್ತ ಕಣಗಳ ಸಂಖ್ಯೆ",
+    "hi": "श्वेत रक्त कोशिका गिनती"
+   },
+   "aliases": [
+    "wbc count",
+    "total wbc count",
+    "wbc",
+    "tlc",
+    "total leucocyte count",
+    "total leukocyte count",
+    "white blood cell count",
+    "total count",
+    "total leucocyte count (tlc)",
+    "w.b.c. count"
+   ],
+   "canonical_unit": "/cumm",
+   "units": {
+    "/cumm": 1,
+    "/cu mm": 1,
+    "cells/cumm": 1,
+    "/µL": 1,
+    "/uL": 1,
+    "cells/µL": 1,
+    "10^3/µL": 1000,
+    "x10^3/µL": 1000,
+    "10³/µL": 1000,
+    "10^9/L": 1000,
+    "x10^9/L": 1000,
+    "thou/µL": 1000
+   },
+   "plausible": [
+    200,
+    300000
+   ],
+   "ranges": {
+    "any": [
+     4000,
+     10000
+    ]
+   },
+   "critical": {
+    "low": 2000,
+    "high": 30000
+   },
+   "what": {
+    "en": "The number of white blood cells, which help your body fight infections.",
+    "kn": "ಬಿಳಿ ರಕ್ತ ಕಣಗಳ ಸಂಖ್ಯೆ. ಇವು ಸೋಂಕುಗಳ ವಿರುದ್ಧ ಹೋರಾಡಲು ದೇಹಕ್ಕೆ ಸಹಾಯ ಮಾಡುತ್ತವೆ.",
+    "hi": "श्वेत रक्त कोशिकाओं की गिनती। ये शरीर को संक्रमण से लड़ने में मदद करती हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=white+blood+count"
+   }
+  },
+  {
+   "id": "neut",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Neutrophils",
+    "kn": "ನ್ಯೂಟ್ರೋಫಿಲ್ಸ್",
+    "hi": "न्यूट्रोफिल्स"
+   },
+   "aliases": [
+    "neutrophils",
+    "neutrophil",
+    "polymorphs",
+    "neutrophils %"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    0,
+    100
+   ],
+   "ranges": {
+    "any": [
+     40,
+     80
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The most common type of white blood cell. Shown as a share of all white blood cells.",
+    "kn": "ಅತಿ ಹೆಚ್ಚು ಕಂಡುಬರುವ ಬಿಳಿ ರಕ್ತ ಕಣದ ವಿಧ. ಎಲ್ಲಾ ಬಿಳಿ ರಕ್ತ ಕಣಗಳಲ್ಲಿ ಇದರ ಪಾಲನ್ನು ತೋರಿಸುತ್ತದೆ.",
+    "hi": "श्वेत रक्त कोशिकाओं का सबसे आम प्रकार। सभी श्वेत कोशिकाओं में इसका हिस्सा दिखाया जाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
+   }
+  },
+  {
+   "id": "lymph",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Lymphocytes",
+    "kn": "ಲಿಂಫೋಸೈಟ್ಸ್",
+    "hi": "लिम्फोसाइट्स"
+   },
+   "aliases": [
+    "lymphocytes",
+    "lymphocyte",
+    "lymphocytes %"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    0,
+    100
+   ],
+   "ranges": {
+    "any": [
+     20,
+     40
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A type of white blood cell that is part of your immune system. Shown as a share of all white blood cells.",
+    "kn": "ರೋಗನಿರೋಧಕ ವ್ಯವಸ್ಥೆಯ ಭಾಗವಾಗಿರುವ ಒಂದು ಬಗೆಯ ಬಿಳಿ ರಕ್ತ ಕಣ. ಎಲ್ಲಾ ಬಿಳಿ ರಕ್ತ ಕಣಗಳಲ್ಲಿ ಇದರ ಪಾಲನ್ನು ತೋರಿಸುತ್ತದೆ.",
+    "hi": "श्वेत रक्त कोशिका का एक प्रकार, जो रोग-प्रतिरोधक तंत्र का हिस्सा है। सभी श्वेत कोशिकाओं में इसका हिस्सा दिखाया जाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
+   }
+  },
+  {
+   "id": "mono",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Monocytes",
+    "kn": "ಮೊನೊಸೈಟ್ಸ್",
+    "hi": "मोनोसाइट्स"
+   },
+   "aliases": [
+    "monocytes",
+    "monocyte",
+    "monocytes %"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    0,
+    100
+   ],
+   "ranges": {
+    "any": [
+     2,
+     10
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A type of white blood cell that helps clear germs and dead cells.",
+    "kn": "ರೋಗಾಣುಗಳು ಮತ್ತು ಸತ್ತ ಕಣಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ಸಹಾಯ ಮಾಡುವ ಒಂದು ಬಗೆಯ ಬಿಳಿ ರಕ್ತ ಕಣ.",
+    "hi": "श्वेत रक्त कोशिका का एक प्रकार, जो कीटाणुओं और मृत कोशिकाओं को साफ़ करने में मदद करता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
+   }
+  },
+  {
+   "id": "eos",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Eosinophils",
+    "kn": "ಇಯೊಸಿನೊಫಿಲ್ಸ್",
+    "hi": "इओसिनोफिल्स"
+   },
+   "aliases": [
+    "eosinophils",
+    "eosinophil",
+    "eosinophils %"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    0,
+    100
+   ],
+   "ranges": {
+    "any": [
+     1,
+     6
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A type of white blood cell involved in allergies and some infections.",
+    "kn": "ಅಲರ್ಜಿ ಮತ್ತು ಕೆಲವು ಸೋಂಕುಗಳಲ್ಲಿ ಪಾತ್ರ ವಹಿಸುವ ಒಂದು ಬಗೆಯ ಬಿಳಿ ರಕ್ತ ಕಣ.",
+    "hi": "श्वेत रक्त कोशिका का एक प्रकार, जो एलर्जी और कुछ संक्रमणों से जुड़ा होता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
+   }
+  },
+  {
+   "id": "baso",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Basophils",
+    "kn": "ಬೇಸೊಫಿಲ್ಸ್",
+    "hi": "बेसोफिल्स"
+   },
+   "aliases": [
+    "basophils",
+    "basophil",
+    "basophils %"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    0,
+    100
+   ],
+   "ranges": {
+    "any": [
+     0,
+     2
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A rare type of white blood cell involved in allergic reactions.",
+    "kn": "ಅಲರ್ಜಿ ಪ್ರತಿಕ್ರಿಯೆಗಳಲ್ಲಿ ಪಾತ್ರ ವಹಿಸುವ, ಅಪರೂಪವಾಗಿ ಕಾಣುವ ಬಿಳಿ ರಕ್ತ ಕಣ.",
+    "hi": "श्वेत रक्त कोशिका का एक दुर्लभ प्रकार, जो एलर्जी की प्रतिक्रिया से जुड़ा होता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
+   }
+  },
+  {
+   "id": "plt",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "Platelet Count",
+    "kn": "ಪ್ಲೇಟ್‌ಲೆಟ್ ಸಂಖ್ಯೆ",
+    "hi": "प्लेटलेट गिनती"
+   },
+   "aliases": [
+    "platelet count",
+    "platelets",
+    "plt",
+    "platelet",
+    "platelet count (plt)"
+   ],
+   "canonical_unit": "/cumm",
+   "units": {
+    "/cumm": 1,
+    "/cu mm": 1,
+    "cells/cumm": 1,
+    "/µL": 1,
+    "/uL": 1,
+    "cells/µL": 1,
+    "10^3/µL": 1000,
+    "x10^3/µL": 1000,
+    "10³/µL": 1000,
+    "10^9/L": 1000,
+    "x10^9/L": 1000,
+    "thou/µL": 1000,
+    "lakhs/cumm": 100000,
+    "lakh/cumm": 100000,
+    "lakhs/cu mm": 100000
+   },
+   "plausible": [
+    1000,
+    3000000
+   ],
+   "ranges": {
+    "any": [
+     150000,
+     410000
+    ]
+   },
+   "critical": {
+    "low": 20000,
+    "high": 1000000
+   },
+   "what": {
+    "en": "The number of platelets, tiny cells that help your blood clot and stop bleeding.",
+    "kn": "ಪ್ಲೇಟ್‌ಲೆಟ್‌ಗಳ ಸಂಖ್ಯೆ. ಇವು ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಲು ಮತ್ತು ರಕ್ತಸ್ರಾವ ನಿಲ್ಲಲು ಸಹಾಯ ಮಾಡುವ ಸಣ್ಣ ಕಣಗಳು.",
+    "hi": "प्लेटलेट्स की गिनती। ये छोटी कोशिकाएँ खून को जमने और खून बहना रोकने में मदद करती हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=platelet+tests"
+   }
+  },
+  {
+   "id": "mpv",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "MPV",
+    "kn": "ಎಂಪಿವಿ",
+    "hi": "एमपीवी"
+   },
+   "aliases": [
+    "mpv",
+    "mean platelet volume"
+   ],
+   "canonical_unit": "fL",
+   "units": {
+    "fL": 1,
+    "fl": 1
+   },
+   "plausible": [
+    3,
+    20
+   ],
+   "ranges": {
+    "any": [
+     7.5,
+     11.5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The average size of your platelets.",
+    "kn": "ನಿಮ್ಮ ಪ್ಲೇಟ್‌ಲೆಟ್‌ಗಳ ಸರಾಸರಿ ಗಾತ್ರ.",
+    "hi": "आपके प्लेटलेट्स का औसत आकार।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=platelet+tests"
+   }
+  },
+  {
+   "id": "esr",
+   "kind": "lab_test",
+   "category": "blood_count",
+   "name": {
+    "en": "ESR",
+    "kn": "ಇಎಸ್‌ಆರ್",
+    "hi": "ईएसआर"
+   },
+   "aliases": [
+    "esr",
+    "erythrocyte sedimentation rate",
+    "esr (westergren)",
+    "e.s.r."
+   ],
+   "canonical_unit": "mm/hr",
+   "units": {
+    "mm/hr": 1,
+    "mm/1st hr": 1,
+    "mm in 1st hr": 1,
+    "mm/h": 1
+   },
+   "plausible": [
+    0,
+    160
+   ],
+   "ranges": {
+    "male": [
+     0,
+     15
+    ],
+    "female": [
+     0,
+     20
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How fast red blood cells settle at the bottom of a tube in one hour. It is a general sign of inflammation.",
+    "kn": "ಒಂದು ಗಂಟೆಯಲ್ಲಿ ಕೆಂಪು ರಕ್ತ ಕಣಗಳು ಕೊಳವೆಯ ತಳಕ್ಕೆ ಎಷ್ಟು ವೇಗವಾಗಿ ಇಳಿಯುತ್ತವೆ ಎಂಬುದು. ಇದು ಉರಿಯೂತದ ಸಾಮಾನ್ಯ ಸೂಚಕ.",
+    "hi": "एक घंटे में लाल रक्त कोशिकाएँ नली की तली में कितनी तेज़ी से बैठती हैं। यह सूजन का एक सामान्य संकेत है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=erythrocyte+sedimentation+rate"
+   }
+  },
+  {
+   "id": "fbs",
+   "kind": "lab_test",
+   "category": "blood_sugar",
+   "name": {
+    "en": "Fasting Blood Sugar",
+    "kn": "ಉಪವಾಸದ ರಕ್ತದ ಸಕ್ಕರೆ",
+    "hi": "खाली पेट ब्लड शुगर"
+   },
+   "aliases": [
+    "fasting blood sugar",
+    "fbs",
+    "glucose fasting",
+    "fasting plasma glucose",
+    "fpg",
+    "blood sugar fasting",
+    "glucose - fasting",
+    "plasma glucose fasting",
+    "plasma glucose - fasting",
+    "blood glucose fasting",
+    "glucose (fasting)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 18.0
+   },
+   "plausible": [
+    10,
+    1500
+   ],
+   "ranges": {
+    "any": [
+     70,
+     100
+    ]
+   },
+   "critical": {
+    "low": 50,
+    "high": 400
+   },
+   "what": {
+    "en": "The amount of sugar (glucose) in your blood after not eating for at least eight hours.",
+    "kn": "ಕನಿಷ್ಠ ಎಂಟು ಗಂಟೆಗಳ ಕಾಲ ಏನನ್ನೂ ತಿನ್ನದೆ ಇದ್ದ ನಂತರ ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿರುವ ಸಕ್ಕರೆ (ಗ್ಲೂಕೋಸ್) ಪ್ರಮಾಣ.",
+    "hi": "कम से कम आठ घंटे कुछ न खाने के बाद आपके खून में शुगर (ग्लूकोज़) की मात्रा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
+   }
+  },
+  {
+   "id": "ppbs",
+   "kind": "lab_test",
+   "category": "blood_sugar",
+   "name": {
+    "en": "Post-Prandial Blood Sugar",
+    "kn": "ಊಟದ ನಂತರದ ರಕ್ತದ ಸಕ್ಕರೆ",
+    "hi": "खाने के बाद ब्लड शुगर"
+   },
+   "aliases": [
+    "post prandial blood sugar",
+    "postprandial blood sugar",
+    "post-prandial blood sugar",
+    "ppbs",
+    "glucose pp",
+    "glucose post prandial",
+    "plasma glucose pp",
+    "blood sugar pp",
+    "plasma glucose - pp",
+    "glucose - post prandial",
+    "ppbs (2 hrs)",
+    "blood sugar (pp)",
+    "glucose (pp)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 18.0
+   },
+   "plausible": [
+    10,
+    1500
+   ],
+   "ranges": {
+    "any": [
+     null,
+     140
+    ]
+   },
+   "critical": {
+    "low": 50,
+    "high": 400
+   },
+   "what": {
+    "en": "The amount of sugar in your blood about two hours after a meal.",
+    "kn": "ಊಟ ಮಾಡಿದ ಸುಮಾರು ಎರಡು ಗಂಟೆಗಳ ನಂತರ ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿರುವ ಸಕ್ಕರೆಯ ಪ್ರಮಾಣ.",
+    "hi": "खाना खाने के लगभग दो घंटे बाद आपके खून में शुगर की मात्रा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
+   }
+  },
+  {
+   "id": "rbs",
+   "kind": "lab_test",
+   "category": "blood_sugar",
+   "name": {
+    "en": "Random Blood Sugar",
+    "kn": "ಯಾದೃಚ್ಛಿಕ ರಕ್ತದ ಸಕ್ಕರೆ",
+    "hi": "रैंडम ब्लड शुगर"
+   },
+   "aliases": [
+    "random blood sugar",
+    "rbs",
+    "glucose random",
+    "random plasma glucose",
+    "blood sugar random",
+    "glucose (random)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 18.0
+   },
+   "plausible": [
+    10,
+    1500
+   ],
+   "ranges": {
+    "any": [
+     70,
+     140
+    ]
+   },
+   "critical": {
+    "low": 50,
+    "high": 400
+   },
+   "what": {
+    "en": "The amount of sugar in your blood at any time of day, whether or not you have eaten.",
+    "kn": "ನೀವು ಊಟ ಮಾಡಿರಲಿ ಇಲ್ಲದಿರಲಿ, ದಿನದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ರಕ್ತದಲ್ಲಿರುವ ಸಕ್ಕರೆಯ ಪ್ರಮಾಣ.",
+    "hi": "दिन के किसी भी समय खून में शुगर की मात्रा, चाहे आपने खाना खाया हो या नहीं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
+   }
+  },
+  {
+   "id": "hba1c",
+   "kind": "lab_test",
+   "category": "blood_sugar",
+   "name": {
+    "en": "HbA1c",
+    "kn": "ಎಚ್‌ಬಿಎ1ಸಿ",
+    "hi": "एचबीए1सी"
+   },
+   "aliases": [
+    "hba1c",
+    "glycated hemoglobin",
+    "glycated haemoglobin",
+    "glycosylated hemoglobin",
+    "glycosylated haemoglobin",
+    "hb a1c",
+    "a1c",
+    "hba1c (glycated hemoglobin)"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    2,
+    20
+   ],
+   "ranges": {
+    "any": [
+     4.0,
+     5.6
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "Your average blood sugar over the past two to three months.",
+    "kn": "ಕಳೆದ ಎರಡರಿಂದ ಮೂರು ತಿಂಗಳ ನಿಮ್ಮ ಸರಾಸರಿ ರಕ್ತದ ಸಕ್ಕರೆ ಮಟ್ಟ.",
+    "hi": "पिछले दो से तीन महीनों में आपकी औसत ब्लड शुगर।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hemoglobin+a1c+test"
+   }
+  },
+  {
+   "id": "tc",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "Total Cholesterol",
+    "kn": "ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್",
+    "hi": "कुल कोलेस्ट्रॉल"
+   },
+   "aliases": [
+    "total cholesterol",
+    "cholesterol total",
+    "serum cholesterol",
+    "cholesterol",
+    "s. cholesterol",
+    "cholesterol - total",
+    "cholesterol, total"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 38.67
+   },
+   "plausible": [
+    30,
+    1200
+   ],
+   "ranges": {
+    "any": [
+     null,
+     200
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The total amount of cholesterol, a type of fat, in your blood.",
+    "kn": "ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿರುವ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಎಂಬ ಕೊಬ್ಬಿನ ಒಟ್ಟು ಪ್ರಮಾಣ.",
+    "hi": "आपके खून में कोलेस्ट्रॉल नाम की चर्बी की कुल मात्रा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=cholesterol+levels"
+   }
+  },
+  {
+   "id": "hdl",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "HDL Cholesterol",
+    "kn": "ಎಚ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್",
+    "hi": "एचडीएल कोलेस्ट्रॉल"
+   },
+   "aliases": [
+    "hdl cholesterol",
+    "hdl",
+    "hdl-c",
+    "hdl cholesterol direct",
+    "hdl - cholesterol",
+    "hdl-cholesterol",
+    "cholesterol - hdl"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 38.67
+   },
+   "plausible": [
+    3,
+    250
+   ],
+   "ranges": {
+    "male": [
+     40,
+     null
+    ],
+    "female": [
+     50,
+     null
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "Often called good cholesterol. It helps carry extra cholesterol away from your blood vessels.",
+    "kn": "ಇದನ್ನು ಒಳ್ಳೆಯ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಎನ್ನುತ್ತಾರೆ. ಇದು ರಕ್ತನಾಳಗಳಿಂದ ಹೆಚ್ಚುವರಿ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು ದೂರ ಸಾಗಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "hi": "इसे अच्छा कोलेस्ट्रॉल कहा जाता है। यह अतिरिक्त कोलेस्ट्रॉल को खून की नलियों से दूर ले जाने में मदद करता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hdl+cholesterol"
+   }
+  },
+  {
+   "id": "ldl",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "LDL Cholesterol",
+    "kn": "ಎಲ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್",
+    "hi": "एलडीएल कोलेस्ट्रॉल"
+   },
+   "aliases": [
+    "ldl cholesterol",
+    "ldl",
+    "ldl-c",
+    "ldl cholesterol direct",
+    "ldl - cholesterol",
+    "ldl-cholesterol",
+    "cholesterol - ldl",
+    "ldl cholesterol (calculated)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 38.67
+   },
+   "plausible": [
+    3,
+    800
+   ],
+   "ranges": {
+    "any": [
+     null,
+     100
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "Often called bad cholesterol. It can build up on the walls of blood vessels.",
+    "kn": "ಇದನ್ನು ಕೆಟ್ಟ ಕೊಲೆಸ್ಟ್ರಾಲ್ ಎನ್ನುತ್ತಾರೆ. ಇದು ರಕ್ತನಾಳಗಳ ಗೋಡೆಗಳ ಮೇಲೆ ಶೇಖರವಾಗಬಹುದು.",
+    "hi": "इसे खराब कोलेस्ट्रॉल कहा जाता है। यह खून की नलियों की दीवारों पर जम सकता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=ldl+cholesterol"
+   }
+  },
+  {
+   "id": "vldl",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "VLDL Cholesterol",
+    "kn": "ವಿಎಲ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್",
+    "hi": "वीएलडीएल कोलेस्ट्रॉल"
+   },
+   "aliases": [
+    "vldl cholesterol",
+    "vldl",
+    "vldl-c",
+    "vldl - cholesterol",
+    "cholesterol - vldl"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 38.67
+   },
+   "plausible": [
+    1,
+    400
+   ],
+   "ranges": {
+    "any": [
+     2,
+     30
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A type of cholesterol carrier that mostly carries triglycerides, another kind of fat.",
+    "kn": "ಟ್ರೈಗ್ಲಿಸರೈಡ್ ಎಂಬ ಇನ್ನೊಂದು ಬಗೆಯ ಕೊಬ್ಬನ್ನು ಹೆಚ್ಚಾಗಿ ಸಾಗಿಸುವ ಕೊಲೆಸ್ಟ್ರಾಲ್ ವಾಹಕ.",
+    "hi": "कोलेस्ट्रॉल ले जाने वाला एक प्रकार, जो ज़्यादातर ट्राइग्लिसराइड नाम की दूसरी चर्बी ले जाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=vldl+cholesterol"
+   }
+  },
+  {
+   "id": "tg",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "Triglycerides",
+    "kn": "ಟ್ರೈಗ್ಲಿಸರೈಡ್‌ಗಳು",
+    "hi": "ट्राइग्लिसराइड्स"
+   },
+   "aliases": [
+    "triglycerides",
+    "triglyceride",
+    "tg",
+    "s. triglycerides",
+    "serum triglycerides",
+    "triglycerides (tg)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 88.57
+   },
+   "plausible": [
+    10,
+    6000
+   ],
+   "ranges": {
+    "any": [
+     null,
+     150
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A type of fat in your blood that comes from food and is stored for energy.",
+    "kn": "ಆಹಾರದಿಂದ ಬರುವ ಮತ್ತು ಶಕ್ತಿಗಾಗಿ ಶೇಖರವಾಗುವ ರಕ್ತದಲ್ಲಿನ ಒಂದು ಬಗೆಯ ಕೊಬ್ಬು.",
+    "hi": "खून में एक प्रकार की चर्बी, जो खाने से आती है और ऊर्जा के लिए जमा होती है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=triglycerides+test"
+   }
+  },
+  {
+   "id": "chol_hdl",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "Cholesterol/HDL Ratio",
+    "kn": "ಕೊಲೆಸ್ಟ್ರಾಲ್/ಎಚ್‌ಡಿಎಲ್ ಅನುಪಾತ",
+    "hi": "कोलेस्ट्रॉल/एचडीएल अनुपात"
+   },
+   "aliases": [
+    "total cholesterol/hdl ratio",
+    "tc/hdl ratio",
+    "chol/hdl ratio",
+    "cholesterol/hdl ratio",
+    "tc / hdl ratio",
+    "total cholesterol / hdl ratio",
+    "chol/hdl"
+   ],
+   "canonical_unit": "",
+   "units": {},
+   "plausible": [
+    0.5,
+    25
+   ],
+   "ranges": {
+    "any": [
+     null,
+     5.0
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "Your total cholesterol divided by your HDL cholesterol.",
+    "kn": "ನಿಮ್ಮ ಒಟ್ಟು ಕೊಲೆಸ್ಟ್ರಾಲ್ ಅನ್ನು HDL ಕೊಲೆಸ್ಟ್ರಾಲ್‌ನಿಂದ ಭಾಗಿಸಿದಾಗ ಬರುವ ಅನುಪಾತ.",
+    "hi": "आपके कुल कोलेस्ट्रॉल को HDL कोलेस्ट्रॉल से भाग देने पर मिलने वाला अनुपात।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=cholesterol+levels"
+   }
+  },
+  {
+   "id": "nonhdl",
+   "kind": "lab_test",
+   "category": "cholesterol",
+   "name": {
+    "en": "Non-HDL Cholesterol",
+    "kn": "ನಾನ್-ಎಚ್‌ಡಿಎಲ್ ಕೊಲೆಸ್ಟ್ರಾಲ್",
+    "hi": "नॉन-एचडीएल कोलेस्ट्रॉल"
+   },
+   "aliases": [
+    "non-hdl cholesterol",
+    "non hdl cholesterol",
+    "non-hdl",
+    "non hdl"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 38.67
+   },
+   "plausible": [
+    5,
+    1000
+   ],
+   "ranges": {
+    "any": [
+     null,
+     130
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "All the cholesterol in your blood except the good HDL cholesterol.",
+    "kn": "ಒಳ್ಳೆಯ HDL ಕೊಲೆಸ್ಟ್ರಾಲ್ ಹೊರತುಪಡಿಸಿ ರಕ್ತದಲ್ಲಿರುವ ಉಳಿದ ಎಲ್ಲಾ ಕೊಲೆಸ್ಟ್ರಾಲ್.",
+    "hi": "अच्छे HDL कोलेस्ट्रॉल को छोड़कर खून का बाकी सारा कोलेस्ट्रॉल।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=cholesterol+levels"
+   }
+  },
+  {
+   "id": "tbil",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Total Bilirubin",
+    "kn": "ಒಟ್ಟು ಬಿಲಿರುಬಿನ್",
+    "hi": "कुल बिलीरुबिन"
+   },
+   "aliases": [
+    "total bilirubin",
+    "bilirubin total",
+    "bilirubin - total",
+    "s. bilirubin total",
+    "serum bilirubin total",
+    "bilirubin, total",
+    "bilirubin (total)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "µmol/L": 0.0585,
+    "umol/L": 0.0585
+   },
+   "plausible": [
+    0.05,
+    60
+   ],
+   "ranges": {
+    "any": [
+     0.3,
+     1.2
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "Bilirubin is a yellow substance made when old red blood cells break down. The liver clears it. This is the total amount.",
+    "kn": "ಹಳೆಯ ಕೆಂಪು ರಕ್ತ ಕಣಗಳು ಒಡೆದಾಗ ಉಂಟಾಗುವ ಹಳದಿ ವಸ್ತು ಬಿಲಿರುಬಿನ್. ಯಕೃತ್ತು ಇದನ್ನು ಹೊರಹಾಕುತ್ತದೆ. ಇದು ಅದರ ಒಟ್ಟು ಪ್ರಮಾಣ.",
+    "hi": "बिलीरुबिन एक पीला पदार्थ है जो पुरानी लाल रक्त कोशिकाओं के टूटने पर बनता है। लिवर इसे बाहर निकालता है। यह इसकी कुल मात्रा है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bilirubin+blood+test"
+   }
+  },
+  {
+   "id": "dbil",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Direct Bilirubin",
+    "kn": "ನೇರ ಬಿಲಿರುಬಿನ್",
+    "hi": "डायरेक्ट बिलीरुबिन"
+   },
+   "aliases": [
+    "direct bilirubin",
+    "bilirubin direct",
+    "conjugated bilirubin",
+    "bilirubin - direct",
+    "bilirubin, direct",
+    "bilirubin (direct)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "µmol/L": 0.0585,
+    "umol/L": 0.0585
+   },
+   "plausible": [
+    0.0,
+    40
+   ],
+   "ranges": {
+    "any": [
+     0.0,
+     0.3
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The part of bilirubin that the liver has already processed.",
+    "kn": "ಯಕೃತ್ತು ಈಗಾಗಲೇ ಸಂಸ್ಕರಿಸಿದ ಬಿಲಿರುಬಿನ್‌ನ ಭಾಗ.",
+    "hi": "बिलीरुबिन का वह हिस्सा जिसे लिवर पहले ही प्रोसेस कर चुका है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bilirubin+blood+test"
+   }
+  },
+  {
+   "id": "ibil",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Indirect Bilirubin",
+    "kn": "ಪರೋಕ್ಷ ಬಿಲಿರುಬಿನ್",
+    "hi": "इनडायरेक्ट बिलीरुबिन"
+   },
+   "aliases": [
+    "indirect bilirubin",
+    "bilirubin indirect",
+    "unconjugated bilirubin",
+    "bilirubin - indirect",
+    "bilirubin, indirect",
+    "bilirubin (indirect)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "µmol/L": 0.0585,
+    "umol/L": 0.0585
+   },
+   "plausible": [
+    0.0,
+    40
+   ],
+   "ranges": {
+    "any": [
+     0.1,
+     1.0
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The part of bilirubin that the liver has not yet processed.",
+    "kn": "ಯಕೃತ್ತು ಇನ್ನೂ ಸಂಸ್ಕರಿಸದ ಬಿಲಿರುಬಿನ್‌ನ ಭಾಗ.",
+    "hi": "बिलीरुबिन का वह हिस्सा जिसे लिवर ने अभी प्रोसेस नहीं किया है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bilirubin+blood+test"
+   }
+  },
+  {
+   "id": "ast",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "SGOT / AST",
+    "kn": "ಎಸ್‌ಜಿಒಟಿ",
+    "hi": "एसजीओटी"
+   },
+   "aliases": [
+    "sgot",
+    "ast",
+    "sgot (ast)",
+    "ast (sgot)",
+    "aspartate aminotransferase",
+    "aspartate transaminase",
+    "s.g.o.t.",
+    "sgot/ast",
+    "ast/sgot"
+   ],
+   "canonical_unit": "U/L",
+   "units": {
+    "U/L": 1,
+    "IU/L": 1,
+    "u/l": 1
+   },
+   "plausible": [
+    1,
+    15000
+   ],
+   "ranges": {
+    "any": [
+     null,
+     40
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "An enzyme found mostly in the liver and muscles. Doctors use it to check liver health.",
+    "kn": "ಮುಖ್ಯವಾಗಿ ಯಕೃತ್ತು ಮತ್ತು ಸ್ನಾಯುಗಳಲ್ಲಿ ಇರುವ ಒಂದು ಕಿಣ್ವ. ಯಕೃತ್ತಿನ ಆರೋಗ್ಯ ಪರೀಕ್ಷಿಸಲು ವೈದ್ಯರು ಇದನ್ನು ಬಳಸುತ್ತಾರೆ.",
+    "hi": "एक एंजाइम जो ज़्यादातर लिवर और मांसपेशियों में होता है। डॉक्टर लिवर की जाँच के लिए इसका उपयोग करते हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=ast+test"
+   }
+  },
+  {
+   "id": "alt",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "SGPT / ALT",
+    "kn": "ಎಸ್‌ಜಿಪಿಟಿ",
+    "hi": "एसजीपीटी"
+   },
+   "aliases": [
+    "sgpt",
+    "alt",
+    "sgpt (alt)",
+    "alt (sgpt)",
+    "alanine aminotransferase",
+    "alanine transaminase",
+    "s.g.p.t.",
+    "sgpt/alt",
+    "alt/sgpt"
+   ],
+   "canonical_unit": "U/L",
+   "units": {
+    "U/L": 1,
+    "IU/L": 1,
+    "u/l": 1
+   },
+   "plausible": [
+    1,
+    15000
+   ],
+   "ranges": {
+    "any": [
+     null,
+     40
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "An enzyme found mainly in the liver. Doctors use it to check liver health.",
+    "kn": "ಮುಖ್ಯವಾಗಿ ಯಕೃತ್ತಿನಲ್ಲಿ ಇರುವ ಒಂದು ಕಿಣ್ವ. ಯಕೃತ್ತಿನ ಆರೋಗ್ಯ ಪರೀಕ್ಷಿಸಲು ವೈದ್ಯರು ಇದನ್ನು ಬಳಸುತ್ತಾರೆ.",
+    "hi": "एक एंजाइम जो मुख्य रूप से लिवर में होता है। डॉक्टर लिवर की जाँच के लिए इसका उपयोग करते हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=alt+blood+test"
+   }
+  },
+  {
+   "id": "alp",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Alkaline Phosphatase",
+    "kn": "ಆಲ್ಕಲೈನ್ ಫಾಸ್ಫಟೇಸ್",
+    "hi": "एल्कलाइन फॉस्फेटेज़"
+   },
+   "aliases": [
+    "alkaline phosphatase",
+    "alp",
+    "alk phos",
+    "alkaline phosphatase (alp)",
+    "s. alkaline phosphatase"
+   ],
+   "canonical_unit": "U/L",
+   "units": {
+    "U/L": 1,
+    "IU/L": 1,
+    "u/l": 1
+   },
+   "plausible": [
+    5,
+    5000
+   ],
+   "ranges": {
+    "any": [
+     40,
+     130
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "An enzyme found in the liver and bones.",
+    "kn": "ಯಕೃತ್ತು ಮತ್ತು ಮೂಳೆಗಳಲ್ಲಿ ಇರುವ ಒಂದು ಕಿಣ್ವ.",
+    "hi": "लिवर और हड्डियों में पाया जाने वाला एक एंजाइम।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=alkaline+phosphatase"
+   }
+  },
+  {
+   "id": "ggt",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "GGT",
+    "kn": "ಜಿಜಿಟಿ",
+    "hi": "जीजीटी"
+   },
+   "aliases": [
+    "ggt",
+    "gamma gt",
+    "gamma glutamyl transferase",
+    "ggtp",
+    "gamma-glutamyl transferase",
+    "gamma glutamyl transpeptidase"
+   ],
+   "canonical_unit": "U/L",
+   "units": {
+    "U/L": 1,
+    "IU/L": 1,
+    "u/l": 1
+   },
+   "plausible": [
+    1,
+    5000
+   ],
+   "ranges": {
+    "any": [
+     null,
+     55
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "An enzyme found mostly in the liver and bile ducts.",
+    "kn": "ಮುಖ್ಯವಾಗಿ ಯಕೃತ್ತು ಮತ್ತು ಪಿತ್ತನಾಳಗಳಲ್ಲಿ ಇರುವ ಒಂದು ಕಿಣ್ವ.",
+    "hi": "एक एंजाइम जो ज़्यादातर लिवर और पित्त की नलियों में होता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=gamma+glutamyl+transferase+test"
+   }
+  },
+  {
+   "id": "tp",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Total Protein",
+    "kn": "ಒಟ್ಟು ಪ್ರೋಟೀನ್",
+    "hi": "कुल प्रोटीन"
+   },
+   "aliases": [
+    "total protein",
+    "protein total",
+    "total proteins",
+    "serum total protein",
+    "protein, total",
+    "s. total protein"
+   ],
+   "canonical_unit": "g/dL",
+   "units": {
+    "g/dL": 1,
+    "gm/dL": 1,
+    "gm/dl": 1,
+    "g/dl": 1,
+    "g/L": 0.1
+   },
+   "plausible": [
+    1.5,
+    15
+   ],
+   "ranges": {
+    "any": [
+     6.4,
+     8.3
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The total amount of protein in your blood, made up of albumin and globulin.",
+    "kn": "ಆಲ್ಬುಮಿನ್ ಮತ್ತು ಗ್ಲೋಬ್ಯುಲಿನ್ ಸೇರಿ ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿರುವ ಪ್ರೋಟೀನ್‌ನ ಒಟ್ಟು ಪ್ರಮಾಣ.",
+    "hi": "आपके खून में प्रोटीन की कुल मात्रा, जिसमें एल्ब्यूमिन और ग्लोब्युलिन शामिल हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=total+protein+and+albumin+globulin+ratio"
+   }
+  },
+  {
+   "id": "alb",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Albumin",
+    "kn": "ಆಲ್ಬುಮಿನ್",
+    "hi": "एल्ब्यूमिन"
+   },
+   "aliases": [
+    "albumin",
+    "serum albumin",
+    "s. albumin"
+   ],
+   "canonical_unit": "g/dL",
+   "units": {
+    "g/dL": 1,
+    "gm/dL": 1,
+    "gm/dl": 1,
+    "g/dl": 1,
+    "g/L": 0.1
+   },
+   "plausible": [
+    0.5,
+    8
+   ],
+   "ranges": {
+    "any": [
+     3.5,
+     5.2
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The main protein made by your liver. It keeps fluid inside your blood vessels.",
+    "kn": "ನಿಮ್ಮ ಯಕೃತ್ತು ತಯಾರಿಸುವ ಮುಖ್ಯ ಪ್ರೋಟೀನ್. ಇದು ರಕ್ತನಾಳಗಳ ಒಳಗೆ ದ್ರವವನ್ನು ಹಿಡಿದಿಡುತ್ತದೆ.",
+    "hi": "आपके लिवर द्वारा बनाया जाने वाला मुख्य प्रोटीन। यह खून की नलियों के अंदर तरल को बनाए रखता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=albumin+blood+test"
+   }
+  },
+  {
+   "id": "glob",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "Globulin",
+    "kn": "ಗ್ಲೋಬ್ಯುಲಿನ್",
+    "hi": "ग्लोब्युलिन"
+   },
+   "aliases": [
+    "globulin",
+    "serum globulin",
+    "s. globulin"
+   ],
+   "canonical_unit": "g/dL",
+   "units": {
+    "g/dL": 1,
+    "gm/dL": 1,
+    "gm/dl": 1,
+    "g/dl": 1,
+    "g/L": 0.1
+   },
+   "plausible": [
+    0.3,
+    10
+   ],
+   "ranges": {
+    "any": [
+     2.0,
+     3.5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A group of proteins in your blood, including many that fight infection.",
+    "kn": "ಸೋಂಕಿನ ವಿರುದ್ಧ ಹೋರಾಡುವ ಹಲವನ್ನು ಒಳಗೊಂಡ, ರಕ್ತದಲ್ಲಿರುವ ಪ್ರೋಟೀನ್‌ಗಳ ಒಂದು ಗುಂಪು.",
+    "hi": "खून में प्रोटीन का एक समूह, जिनमें से कई संक्रमण से लड़ते हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=total+protein+and+albumin+globulin+ratio"
+   }
+  },
+  {
+   "id": "ag",
+   "kind": "lab_test",
+   "category": "liver",
+   "name": {
+    "en": "A/G Ratio",
+    "kn": "ಎ/ಜಿ ಅನುಪಾತ",
+    "hi": "ए/जी अनुपात"
+   },
+   "aliases": [
+    "a/g ratio",
+    "albumin/globulin ratio",
+    "a : g ratio",
+    "ag ratio",
+    "a:g ratio",
+    "albumin globulin ratio"
+   ],
+   "canonical_unit": "",
+   "units": {},
+   "plausible": [
+    0.1,
+    6
+   ],
+   "ranges": {
+    "any": [
+     1.0,
+     2.1
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "Your albumin compared with your globulin.",
+    "kn": "ನಿಮ್ಮ ಆಲ್ಬುಮಿನ್ ಮತ್ತು ಗ್ಲೋಬ್ಯುಲಿನ್ ನಡುವಿನ ಅನುಪಾತ.",
+    "hi": "आपके एल्ब्यूमिन और ग्लोब्युलिन का अनुपात।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=total+protein+and+albumin+globulin+ratio"
+   }
+  },
+  {
+   "id": "urea",
+   "kind": "lab_test",
+   "category": "kidney",
+   "name": {
+    "en": "Blood Urea",
+    "kn": "ರಕ್ತದ ಯೂರಿಯಾ",
+    "hi": "ब्लड यूरिया"
+   },
+   "aliases": [
+    "urea",
+    "blood urea",
+    "serum urea",
+    "s. urea",
+    "urea (serum)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1
+   },
+   "plausible": [
+    1,
+    600
+   ],
+   "ranges": {
+    "any": [
+     15,
+     40
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A waste product made when your body breaks down protein. Your kidneys remove it.",
+    "kn": "ದೇಹವು ಪ್ರೋಟೀನ್ ಅನ್ನು ವಿಭಜಿಸಿದಾಗ ಉಂಟಾಗುವ ತ್ಯಾಜ್ಯ ವಸ್ತು. ನಿಮ್ಮ ಮೂತ್ರಪಿಂಡಗಳು ಇದನ್ನು ಹೊರಹಾಕುತ್ತವೆ.",
+    "hi": "प्रोटीन टूटने पर शरीर में बनने वाला एक अपशिष्ट पदार्थ। आपकी किडनी इसे बाहर निकालती है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bun+blood+urea+nitrogen"
+   }
+  },
+  {
+   "id": "bun",
+   "kind": "lab_test",
+   "category": "kidney",
+   "name": {
+    "en": "Blood Urea Nitrogen",
+    "kn": "ರಕ್ತದ ಯೂರಿಯಾ ಸಾರಜನಕ",
+    "hi": "ब्लड यूरिया नाइट्रोजन"
+   },
+   "aliases": [
+    "bun",
+    "blood urea nitrogen",
+    "urea nitrogen",
+    "bun (blood urea nitrogen)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1
+   },
+   "plausible": [
+    1,
+    300
+   ],
+   "ranges": {
+    "any": [
+     7,
+     20
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The nitrogen part of urea in your blood. Your kidneys remove it.",
+    "kn": "ರಕ್ತದಲ್ಲಿರುವ ಯೂರಿಯಾದ ಸಾರಜನಕ ಭಾಗ. ಮೂತ್ರಪಿಂಡಗಳು ಇದನ್ನು ಹೊರಹಾಕುತ್ತವೆ.",
+    "hi": "खून में यूरिया का नाइट्रोजन वाला हिस्सा। किडनी इसे बाहर निकालती है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bun+blood+urea+nitrogen"
+   }
+  },
+  {
+   "id": "creat",
+   "kind": "lab_test",
+   "category": "kidney",
+   "name": {
+    "en": "Creatinine",
+    "kn": "ಕ್ರಿಯೇಟಿನಿನ್",
+    "hi": "क्रिएटिनिन"
+   },
+   "aliases": [
+    "creatinine",
+    "serum creatinine",
+    "s. creatinine",
+    "creatinine serum",
+    "creatinine, serum",
+    "creatinine (serum)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "µmol/L": 0.0113,
+    "umol/L": 0.0113
+   },
+   "plausible": [
+    0.1,
+    30
+   ],
+   "ranges": {
+    "male": [
+     0.7,
+     1.3
+    ],
+    "female": [
+     0.6,
+     1.1
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A waste product from normal muscle use. Your kidneys filter it out, so it is used to check kidney function.",
+    "kn": "ಸಾಮಾನ್ಯ ಸ್ನಾಯು ಚಟುವಟಿಕೆಯಿಂದ ಉಂಟಾಗುವ ತ್ಯಾಜ್ಯ ವಸ್ತು. ಮೂತ್ರಪಿಂಡಗಳು ಇದನ್ನು ಶೋಧಿಸುತ್ತವೆ, ಆದ್ದರಿಂದ ಮೂತ್ರಪಿಂಡದ ಕಾರ್ಯ ಪರೀಕ್ಷಿಸಲು ಇದನ್ನು ಬಳಸುತ್ತಾರೆ.",
+    "hi": "मांसपेशियों के सामान्य इस्तेमाल से बनने वाला अपशिष्ट। किडनी इसे छानती है, इसलिए किडनी की जाँच में इसका उपयोग होता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=creatinine+test"
+   }
+  },
+  {
+   "id": "ua",
+   "kind": "lab_test",
+   "category": "kidney",
+   "name": {
+    "en": "Uric Acid",
+    "kn": "ಯೂರಿಕ್ ಆಮ್ಲ",
+    "hi": "यूरिक एसिड"
+   },
+   "aliases": [
+    "uric acid",
+    "serum uric acid",
+    "s. uric acid",
+    "uric acid, serum"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1
+   },
+   "plausible": [
+    0.3,
+    30
+   ],
+   "ranges": {
+    "male": [
+     3.5,
+     7.2
+    ],
+    "female": [
+     2.6,
+     6.0
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A waste product made when the body breaks down certain foods. Your kidneys remove most of it.",
+    "kn": "ಕೆಲವು ಆಹಾರಗಳನ್ನು ದೇಹ ವಿಭಜಿಸಿದಾಗ ಉಂಟಾಗುವ ತ್ಯಾಜ್ಯ ವಸ್ತು. ಮೂತ್ರಪಿಂಡಗಳು ಇದರ ಬಹುಪಾಲನ್ನು ಹೊರಹಾಕುತ್ತವೆ.",
+    "hi": "कुछ खाद्य पदार्थों के टूटने पर बनने वाला अपशिष्ट। किडनी इसका ज़्यादातर हिस्सा बाहर निकालती है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=uric+acid+test"
+   }
+  },
+  {
+   "id": "egfr",
+   "kind": "lab_test",
+   "category": "kidney",
+   "name": {
+    "en": "eGFR",
+    "kn": "ಇಜಿಎಫ್‌ಆರ್",
+    "hi": "ईजीएफआर"
+   },
+   "aliases": [
+    "egfr",
+    "estimated gfr",
+    "e-gfr",
+    "egfr (ckd-epi)"
+   ],
+   "canonical_unit": "mL/min/1.73m2",
+   "units": {
+    "mL/min/1.73m2": 1,
+    "mL/min/1.73 m2": 1,
+    "mL/min/1.73m²": 1,
+    "ml/min/1.73m2": 1
+   },
+   "plausible": [
+    1,
+    200
+   ],
+   "ranges": {
+    "any": [
+     90,
+     null
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "An estimate of how well your kidneys filter your blood, worked out from creatinine, age and sex.",
+    "kn": "ನಿಮ್ಮ ಮೂತ್ರಪಿಂಡಗಳು ರಕ್ತವನ್ನು ಎಷ್ಟು ಚೆನ್ನಾಗಿ ಶೋಧಿಸುತ್ತವೆ ಎಂಬುದರ ಅಂದಾಜು. ಇದನ್ನು ಕ್ರಿಯೇಟಿನಿನ್, ವಯಸ್ಸು ಮತ್ತು ಲಿಂಗದಿಂದ ಲೆಕ್ಕ ಹಾಕುತ್ತಾರೆ.",
+    "hi": "आपकी किडनी खून को कितनी अच्छी तरह छानती है, इसका अनुमान। इसे क्रिएटिनिन, उम्र और लिंग से निकाला जाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=glomerular+filtration+rate+test"
+   }
+  },
+  {
+   "id": "na",
+   "kind": "lab_test",
+   "category": "salts_minerals",
+   "name": {
+    "en": "Sodium",
+    "kn": "ಸೋಡಿಯಂ",
+    "hi": "सोडियम"
+   },
+   "aliases": [
+    "sodium",
+    "serum sodium",
+    "na+",
+    "s. sodium",
+    "sodium (na+)",
+    "sodium (na)"
+   ],
+   "canonical_unit": "mmol/L",
+   "units": {
+    "mmol/L": 1,
+    "mEq/L": 1,
+    "mmol/l": 1
+   },
+   "plausible": [
+    80,
+    200
+   ],
+   "ranges": {
+    "any": [
+     135,
+     145
+    ]
+   },
+   "critical": {
+    "low": 120,
+    "high": 160
+   },
+   "what": {
+    "en": "A salt in your blood that helps control the water balance in your body.",
+    "kn": "ದೇಹದಲ್ಲಿ ನೀರಿನ ಸಮತೋಲನ ನಿಯಂತ್ರಿಸಲು ಸಹಾಯ ಮಾಡುವ ರಕ್ತದಲ್ಲಿನ ಒಂದು ಲವಣ.",
+    "hi": "खून में मौजूद एक लवण, जो शरीर में पानी का संतुलन बनाए रखने में मदद करता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=sodium+blood+test"
+   }
+  },
+  {
+   "id": "k",
+   "kind": "lab_test",
+   "category": "salts_minerals",
+   "name": {
+    "en": "Potassium",
+    "kn": "ಪೊಟ್ಯಾಸಿಯಂ",
+    "hi": "पोटैशियम"
+   },
+   "aliases": [
+    "potassium",
+    "serum potassium",
+    "k+",
+    "s. potassium",
+    "potassium (k+)",
+    "potassium (k)"
+   ],
+   "canonical_unit": "mmol/L",
+   "units": {
+    "mmol/L": 1,
+    "mEq/L": 1,
+    "mmol/l": 1
+   },
+   "plausible": [
+    1,
+    10
+   ],
+   "ranges": {
+    "any": [
+     3.5,
+     5.1
+    ]
+   },
+   "critical": {
+    "low": 2.8,
+    "high": 6.2
+   },
+   "what": {
+    "en": "A mineral that helps your nerves, muscles and heart work properly.",
+    "kn": "ನರಗಳು, ಸ್ನಾಯುಗಳು ಮತ್ತು ಹೃದಯ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ಸಹಾಯ ಮಾಡುವ ಖನಿಜ.",
+    "hi": "एक खनिज जो नसों, मांसपेशियों और दिल को ठीक से काम करने में मदद करता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=potassium+blood+test"
+   }
+  },
+  {
+   "id": "cl",
+   "kind": "lab_test",
+   "category": "salts_minerals",
+   "name": {
+    "en": "Chloride",
+    "kn": "ಕ್ಲೋರೈಡ್",
+    "hi": "क्लोराइड"
+   },
+   "aliases": [
+    "chloride",
+    "serum chloride",
+    "cl-",
+    "s. chloride",
+    "chloride (cl-)",
+    "chloride (cl)"
+   ],
+   "canonical_unit": "mmol/L",
+   "units": {
+    "mmol/L": 1,
+    "mEq/L": 1,
+    "mmol/l": 1
+   },
+   "plausible": [
+    50,
+    160
+   ],
+   "ranges": {
+    "any": [
+     98,
+     107
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A salt that works with sodium to keep your body's fluids in balance.",
+    "kn": "ದೇಹದ ದ್ರವಗಳನ್ನು ಸಮತೋಲನದಲ್ಲಿಡಲು ಸೋಡಿಯಂ ಜೊತೆ ಕೆಲಸ ಮಾಡುವ ಲವಣ.",
+    "hi": "एक लवण जो सोडियम के साथ मिलकर शरीर के तरल को संतुलित रखता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=chloride+blood+test"
+   }
+  },
+  {
+   "id": "ca",
+   "kind": "lab_test",
+   "category": "salts_minerals",
+   "name": {
+    "en": "Calcium",
+    "kn": "ಕ್ಯಾಲ್ಸಿಯಂ",
+    "hi": "कैल्शियम"
+   },
+   "aliases": [
+    "calcium",
+    "serum calcium",
+    "total calcium",
+    "s. calcium",
+    "calcium, total",
+    "calcium (total)"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 4.008
+   },
+   "plausible": [
+    2,
+    20
+   ],
+   "ranges": {
+    "any": [
+     8.6,
+     10.2
+    ]
+   },
+   "critical": {
+    "low": 6.5,
+    "high": 13.0
+   },
+   "what": {
+    "en": "A mineral needed for strong bones and for your muscles, nerves and heart.",
+    "kn": "ಮೂಳೆಗಳ ಬಲಕ್ಕೆ ಮತ್ತು ಸ್ನಾಯು, ನರ ಹಾಗೂ ಹೃದಯದ ಕಾರ್ಯಕ್ಕೆ ಅಗತ್ಯವಾದ ಖನಿಜ.",
+    "hi": "मज़बूत हड्डियों और मांसपेशियों, नसों व दिल के लिए ज़रूरी खनिज।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=calcium+blood+test"
+   }
+  },
+  {
+   "id": "phos",
+   "kind": "lab_test",
+   "category": "salts_minerals",
+   "name": {
+    "en": "Phosphorus",
+    "kn": "ಫಾಸ್ಫರಸ್",
+    "hi": "फॉस्फोरस"
+   },
+   "aliases": [
+    "phosphorus",
+    "inorganic phosphorus",
+    "serum phosphorus",
+    "phosphate",
+    "s. phosphorus"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1
+   },
+   "plausible": [
+    0.3,
+    20
+   ],
+   "ranges": {
+    "any": [
+     2.5,
+     4.5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A mineral that works with calcium to build bones and teeth.",
+    "kn": "ಮೂಳೆ ಮತ್ತು ಹಲ್ಲುಗಳನ್ನು ನಿರ್ಮಿಸಲು ಕ್ಯಾಲ್ಸಿಯಂ ಜೊತೆ ಕೆಲಸ ಮಾಡುವ ಖನಿಜ.",
+    "hi": "एक खनिज जो कैल्शियम के साथ मिलकर हड्डियाँ और दाँत बनाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=phosphate+in+blood"
+   }
+  },
+  {
+   "id": "mg",
+   "kind": "lab_test",
+   "category": "salts_minerals",
+   "name": {
+    "en": "Magnesium",
+    "kn": "ಮೆಗ್ನೀಸಿಯಮ್",
+    "hi": "मैग्नीशियम"
+   },
+   "aliases": [
+    "magnesium",
+    "serum magnesium",
+    "s. magnesium"
+   ],
+   "canonical_unit": "mg/dL",
+   "units": {
+    "mg/dL": 1,
+    "mg/dl": 1,
+    "mmol/L": 2.43
+   },
+   "plausible": [
+    0.2,
+    12
+   ],
+   "ranges": {
+    "any": [
+     1.7,
+     2.4
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A mineral that helps your muscles, nerves and heart rhythm.",
+    "kn": "ಸ್ನಾಯುಗಳು, ನರಗಳು ಮತ್ತು ಹೃದಯದ ಲಯಕ್ಕೆ ಸಹಾಯ ಮಾಡುವ ಖನಿಜ.",
+    "hi": "एक खनिज जो मांसपेशियों, नसों और दिल की धड़कन की लय में मदद करता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=magnesium+blood+test"
+   }
+  },
+  {
+   "id": "tsh",
+   "kind": "lab_test",
+   "category": "thyroid",
+   "name": {
+    "en": "TSH",
+    "kn": "ಟಿಎಸ್‌ಎಚ್",
+    "hi": "टीएसएच"
+   },
+   "aliases": [
+    "tsh",
+    "thyroid stimulating hormone",
+    "tsh (ultrasensitive)",
+    "s. tsh",
+    "tsh - ultrasensitive",
+    "tsh ultrasensitive",
+    "thyroid stimulating hormone (tsh)",
+    "ultrasensitive tsh"
+   ],
+   "canonical_unit": "µIU/mL",
+   "units": {
+    "µIU/mL": 1,
+    "uIU/mL": 1,
+    "mIU/L": 1,
+    "μIU/mL": 1
+   },
+   "plausible": [
+    0.001,
+    500
+   ],
+   "ranges": {
+    "any": [
+     0.27,
+     4.2
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A hormone from the brain that tells your thyroid gland how much thyroid hormone to make.",
+    "kn": "ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿ ಎಷ್ಟು ಹಾರ್ಮೋನ್ ತಯಾರಿಸಬೇಕು ಎಂದು ಸೂಚಿಸುವ, ಮೆದುಳಿನಿಂದ ಬರುವ ಹಾರ್ಮೋನ್.",
+    "hi": "दिमाग से आने वाला एक हार्मोन, जो थायरॉइड ग्रंथि को बताता है कि कितना हार्मोन बनाना है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=tsh+thyroid+stimulating+hormone+test"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "lab_test",
+   "category": "thyroid",
+   "name": {
+    "en": "Total T3",
+    "kn": "ಒಟ್ಟು T3",
+    "hi": "कुल T3"
+   },
+   "aliases": [
+    "t3",
+    "total t3",
+    "triiodothyronine",
+    "t3 total",
+    "triiodothyronine (t3)",
+    "t3, total",
+    "total triiodothyronine"
+   ],
+   "canonical_unit": "ng/mL",
+   "units": {
+    "ng/mL": 1,
+    "ng/dL": 0.01
+   },
+   "plausible": [
+    0.1,
+    12
+   ],
+   "ranges": {
+    "any": [
+     0.8,
+     2.0
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "One of the main hormones made by your thyroid gland. It helps control how your body uses energy.",
+    "kn": "ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿ ತಯಾರಿಸುವ ಮುಖ್ಯ ಹಾರ್ಮೋನ್‌ಗಳಲ್ಲಿ ಒಂದು. ದೇಹ ಶಕ್ತಿಯನ್ನು ಹೇಗೆ ಬಳಸುತ್ತದೆ ಎಂಬುದನ್ನು ಇದು ನಿಯಂತ್ರಿಸುತ್ತದೆ.",
+    "hi": "थायरॉइड ग्रंथि द्वारा बनाए जाने वाले मुख्य हार्मोनों में से एक। यह नियंत्रित करता है कि शरीर ऊर्जा का उपयोग कैसे करे।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
+   }
+  },
+  {
+   "id": "t4",
+   "kind": "lab_test",
+   "category": "thyroid",
+   "name": {
+    "en": "Total T4",
+    "kn": "ಒಟ್ಟು T4",
+    "hi": "कुल T4"
+   },
+   "aliases": [
+    "t4",
+    "total t4",
+    "thyroxine",
+    "t4 total",
+    "thyroxine (t4)",
+    "t4, total",
+    "total thyroxine"
+   ],
+   "canonical_unit": "µg/dL",
+   "units": {
+    "µg/dL": 1,
+    "ug/dL": 1,
+    "mcg/dL": 1
+   },
+   "plausible": [
+    0.3,
+    40
+   ],
+   "ranges": {
+    "any": [
+     5.1,
+     14.1
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The main hormone made by your thyroid gland. The body turns it into its active form as needed.",
+    "kn": "ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿ ತಯಾರಿಸುವ ಮುಖ್ಯ ಹಾರ್ಮೋನ್. ಅಗತ್ಯವಿದ್ದಾಗ ದೇಹ ಇದನ್ನು ಸಕ್ರಿಯ ರೂಪಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತದೆ.",
+    "hi": "थायरॉइड ग्रंथि द्वारा बनाया जाने वाला मुख्य हार्मोन। ज़रूरत पड़ने पर शरीर इसे सक्रिय रूप में बदलता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
+   }
+  },
+  {
+   "id": "ft3",
+   "kind": "lab_test",
+   "category": "thyroid",
+   "name": {
+    "en": "Free T3",
+    "kn": "ಫ್ರೀ T3",
+    "hi": "फ्री T3"
+   },
+   "aliases": [
+    "free t3",
+    "ft3",
+    "free triiodothyronine",
+    "ft3 (free t3)"
+   ],
+   "canonical_unit": "pg/mL",
+   "units": {
+    "pg/mL": 1
+   },
+   "plausible": [
+    0.2,
+    50
+   ],
+   "ranges": {
+    "any": [
+     2.0,
+     4.4
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The free, active part of the T3 thyroid hormone in your blood.",
+    "kn": "ರಕ್ತದಲ್ಲಿ ಮುಕ್ತವಾಗಿ ಮತ್ತು ಸಕ್ರಿಯವಾಗಿರುವ T3 ಥೈರಾಯ್ಡ್ ಹಾರ್ಮೋನ್‌ನ ಭಾಗ.",
+    "hi": "खून में मुक्त और सक्रिय रूप में मौजूद T3 थायरॉइड हार्मोन का हिस्सा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
+   }
+  },
+  {
+   "id": "ft4",
+   "kind": "lab_test",
+   "category": "thyroid",
+   "name": {
+    "en": "Free T4",
+    "kn": "ಫ್ರೀ T4",
+    "hi": "फ्री T4"
+   },
+   "aliases": [
+    "free t4",
+    "ft4",
+    "free thyroxine",
+    "ft4 (free t4)"
+   ],
+   "canonical_unit": "ng/dL",
+   "units": {
+    "ng/dL": 1
+   },
+   "plausible": [
+    0.05,
+    12
+   ],
+   "ranges": {
+    "any": [
+     0.93,
+     1.7
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The free, active part of the T4 thyroid hormone in your blood.",
+    "kn": "ರಕ್ತದಲ್ಲಿ ಮುಕ್ತವಾಗಿ ಮತ್ತು ಸಕ್ರಿಯವಾಗಿರುವ T4 ಥೈರಾಯ್ಡ್ ಹಾರ್ಮೋನ್‌ನ ಭಾಗ.",
+    "hi": "खून में मुक्त और सक्रिय रूप में मौजूद T4 थायरॉइड हार्मोन का हिस्सा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
+   }
+  },
+  {
+   "id": "vitd",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "Vitamin D",
+    "kn": "ವಿಟಮಿನ್ ಡಿ",
+    "hi": "विटामिन डी"
+   },
+   "aliases": [
+    "vitamin d",
+    "25-oh vitamin d",
+    "25 hydroxy vitamin d",
+    "vitamin d total",
+    "vit d",
+    "25(oh) vitamin d",
+    "vitamin d3",
+    "vitamin d (25-oh)",
+    "25-hydroxy vitamin d",
+    "vitamin d, 25-hydroxy",
+    "vitamin d (25 oh)"
+   ],
+   "canonical_unit": "ng/mL",
+   "units": {
+    "ng/mL": 1,
+    "nmol/L": 0.4
+   },
+   "plausible": [
+    1,
+    300
+   ],
+   "ranges": {
+    "any": [
+     30,
+     100
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A vitamin your body makes from sunlight and gets from some foods. It keeps bones strong.",
+    "kn": "ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ದೇಹ ತಯಾರಿಸುವ ಮತ್ತು ಕೆಲವು ಆಹಾರಗಳಿಂದ ಸಿಗುವ ವಿಟಮಿನ್. ಇದು ಮೂಳೆಗಳನ್ನು ಬಲವಾಗಿಡುತ್ತದೆ.",
+    "hi": "एक विटामिन जो शरीर धूप से बनाता है और कुछ खाद्य पदार्थों से मिलता है। यह हड्डियों को मज़बूत रखता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=vitamin+d+test"
+   }
+  },
+  {
+   "id": "b12",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "Vitamin B12",
+    "kn": "ವಿಟಮಿನ್ ಬಿ12",
+    "hi": "विटामिन बी12"
+   },
+   "aliases": [
+    "vitamin b12",
+    "vit b12",
+    "cyanocobalamin",
+    "b12",
+    "vitamin b-12",
+    "vitamin b12 (cyanocobalamin)"
+   ],
+   "canonical_unit": "pg/mL",
+   "units": {
+    "pg/mL": 1,
+    "pmol/L": 1.355
+   },
+   "plausible": [
+    10,
+    15000
+   ],
+   "ranges": {
+    "any": [
+     200,
+     900
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A vitamin needed to make red blood cells and keep nerves healthy.",
+    "kn": "ಕೆಂಪು ರಕ್ತ ಕಣಗಳನ್ನು ತಯಾರಿಸಲು ಮತ್ತು ನರಗಳ ಆರೋಗ್ಯಕ್ಕೆ ಅಗತ್ಯವಾದ ವಿಟಮಿನ್.",
+    "hi": "लाल रक्त कोशिकाएँ बनाने और नसों को स्वस्थ रखने के लिए ज़रूरी विटामिन।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=vitamin+b12+test"
+   }
+  },
+  {
+   "id": "iron",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "Serum Iron",
+    "kn": "ಸೀರಮ್ ಕಬ್ಬಿಣ",
+    "hi": "सीरम आयरन"
+   },
+   "aliases": [
+    "serum iron",
+    "iron",
+    "s. iron",
+    "iron, serum",
+    "iron (serum)"
+   ],
+   "canonical_unit": "µg/dL",
+   "units": {
+    "µg/dL": 1,
+    "ug/dL": 1,
+    "mcg/dL": 1
+   },
+   "plausible": [
+    3,
+    700
+   ],
+   "ranges": {
+    "male": [
+     65,
+     175
+    ],
+    "female": [
+     50,
+     170
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "The amount of iron in your blood. Iron is needed to make haemoglobin.",
+    "kn": "ನಿಮ್ಮ ರಕ್ತದಲ್ಲಿರುವ ಕಬ್ಬಿಣದ ಅಂಶದ ಪ್ರಮಾಣ. ಹಿಮೋಗ್ಲೋಬಿನ್ ತಯಾರಿಸಲು ಕಬ್ಬಿಣ ಅಗತ್ಯ.",
+    "hi": "आपके खून में आयरन की मात्रा। हीमोग्लोबिन बनाने के लिए आयरन ज़रूरी है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=iron+tests"
+   }
+  },
+  {
+   "id": "ferritin",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "Ferritin",
+    "kn": "ಫೆರಿಟಿನ್",
+    "hi": "फेरिटिन"
+   },
+   "aliases": [
+    "ferritin",
+    "serum ferritin",
+    "s. ferritin"
+   ],
+   "canonical_unit": "ng/mL",
+   "units": {
+    "ng/mL": 1,
+    "µg/L": 1,
+    "ug/L": 1
+   },
+   "plausible": [
+    0.5,
+    50000
+   ],
+   "ranges": {
+    "male": [
+     30,
+     400
+    ],
+    "female": [
+     13,
+     150
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A protein that stores iron. It shows how much iron your body has in reserve.",
+    "kn": "ಕಬ್ಬಿಣವನ್ನು ಶೇಖರಿಸುವ ಪ್ರೋಟೀನ್. ದೇಹದಲ್ಲಿ ಎಷ್ಟು ಕಬ್ಬಿಣ ಮೀಸಲಿದೆ ಎಂಬುದನ್ನು ಇದು ತೋರಿಸುತ್ತದೆ.",
+    "hi": "आयरन जमा करने वाला प्रोटीन। यह बताता है कि शरीर में कितना आयरन जमा है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=ferritin+blood+test"
+   }
+  },
+  {
+   "id": "tibc",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "TIBC",
+    "kn": "ಟಿಐಬಿಸಿ",
+    "hi": "टीआईबीसी"
+   },
+   "aliases": [
+    "tibc",
+    "total iron binding capacity"
+   ],
+   "canonical_unit": "µg/dL",
+   "units": {
+    "µg/dL": 1,
+    "ug/dL": 1,
+    "mcg/dL": 1
+   },
+   "plausible": [
+    30,
+    1000
+   ],
+   "ranges": {
+    "any": [
+     250,
+     450
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How much iron your blood is able to carry.",
+    "kn": "ನಿಮ್ಮ ರಕ್ತ ಎಷ್ಟು ಕಬ್ಬಿಣವನ್ನು ಸಾಗಿಸಬಲ್ಲದು ಎಂಬುದು.",
+    "hi": "आपका खून कितना आयरन ले जा सकता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=iron+tests"
+   }
+  },
+  {
+   "id": "tsat",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "Transferrin Saturation",
+    "kn": "ಟ್ರಾನ್ಸ್‌ಫೆರಿನ್ ಸ್ಯಾಚುರೇಶನ್",
+    "hi": "ट्रांसफ़रिन सैचुरेशन"
+   },
+   "aliases": [
+    "transferrin saturation",
+    "% saturation",
+    "iron saturation",
+    "tsat",
+    "% transferrin saturation"
+   ],
+   "canonical_unit": "%",
+   "units": {
+    "%": 1
+   },
+   "plausible": [
+    1,
+    100
+   ],
+   "ranges": {
+    "any": [
+     20,
+     50
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How much of your blood's iron-carrying capacity is being used.",
+    "kn": "ರಕ್ತದ ಕಬ್ಬಿಣ ಸಾಗಿಸುವ ಸಾಮರ್ಥ್ಯದಲ್ಲಿ ಎಷ್ಟು ಭಾಗ ಬಳಕೆಯಾಗುತ್ತಿದೆ ಎಂಬುದು.",
+    "hi": "खून की आयरन ले जाने की क्षमता का कितना हिस्सा इस्तेमाल हो रहा है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=iron+tests"
+   }
+  },
+  {
+   "id": "folate",
+   "kind": "lab_test",
+   "category": "vitamins_iron",
+   "name": {
+    "en": "Folic Acid",
+    "kn": "ಫೋಲಿಕ್ ಆಮ್ಲ",
+    "hi": "फोलिक एसिड"
+   },
+   "aliases": [
+    "folic acid",
+    "folate",
+    "serum folate",
+    "s. folate"
+   ],
+   "canonical_unit": "ng/mL",
+   "units": {
+    "ng/mL": 1
+   },
+   "plausible": [
+    0.3,
+    60
+   ],
+   "ranges": {
+    "any": [
+     3.1,
+     20.5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A B vitamin needed to make healthy red blood cells.",
+    "kn": "ಆರೋಗ್ಯಕರ ಕೆಂಪು ರಕ್ತ ಕಣಗಳನ್ನು ತಯಾರಿಸಲು ಅಗತ್ಯವಾದ ಬಿ ವಿಟಮಿನ್.",
+    "hi": "स्वस्थ लाल रक्त कोशिकाएँ बनाने के लिए ज़रूरी एक बी विटामिन।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=folic+acid+test"
+   }
+  },
+  {
+   "id": "crp",
+   "kind": "lab_test",
+   "category": "inflammation",
+   "name": {
+    "en": "CRP",
+    "kn": "ಸಿಆರ್‌ಪಿ",
+    "hi": "सीआरपी"
+   },
+   "aliases": [
+    "crp",
+    "c-reactive protein",
+    "c reactive protein",
+    "crp (quantitative)",
+    "c-reactive protein (crp)"
+   ],
+   "canonical_unit": "mg/L",
+   "units": {
+    "mg/L": 1,
+    "mg/l": 1,
+    "mg/dL": 10
+   },
+   "plausible": [
+    0,
+    600
+   ],
+   "ranges": {
+    "any": [
+     null,
+     5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "A protein made by the liver that rises when there is inflammation in the body.",
+    "kn": "ದೇಹದಲ್ಲಿ ಉರಿಯೂತ ಇದ್ದಾಗ ಹೆಚ್ಚಾಗುವ, ಯಕೃತ್ತು ತಯಾರಿಸುವ ಪ್ರೋಟೀನ್.",
+    "hi": "लिवर द्वारा बनाया जाने वाला प्रोटीन, जो शरीर में सूजन होने पर बढ़ता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=c-reactive+protein+test"
+   }
+  },
+  {
+   "id": "pt",
+   "kind": "lab_test",
+   "category": "clotting",
+   "name": {
+    "en": "Prothrombin Time",
+    "kn": "ಪ್ರೋಥ್ರಾಂಬಿನ್ ಸಮಯ",
+    "hi": "प्रोथ्रोम्बिन टाइम"
+   },
+   "aliases": [
+    "prothrombin time",
+    "pt",
+    "pt (test)",
+    "prothrombin time (pt)",
+    "pt test"
+   ],
+   "canonical_unit": "sec",
+   "units": {
+    "sec": 1,
+    "secs": 1,
+    "seconds": 1
+   },
+   "plausible": [
+    5,
+    150
+   ],
+   "ranges": {
+    "any": [
+     11.0,
+     13.5
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How long your blood takes to clot, measured in seconds.",
+    "kn": "ನಿಮ್ಮ ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಲು ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ, ಸೆಕೆಂಡುಗಳಲ್ಲಿ.",
+    "hi": "आपके खून को जमने में लगने वाला समय, सेकंड में।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=prothrombin+time+test+and+inr"
+   }
+  },
+  {
+   "id": "inr",
+   "kind": "lab_test",
+   "category": "clotting",
+   "name": {
+    "en": "INR",
+    "kn": "ಐಎನ್‌ಆರ್",
+    "hi": "आईएनआर"
+   },
+   "aliases": [
+    "inr",
+    "international normalized ratio",
+    "pt-inr",
+    "pt inr",
+    "international normalised ratio"
+   ],
+   "canonical_unit": "",
+   "units": {},
+   "plausible": [
+    0.5,
+    20
+   ],
+   "ranges": {
+    "any": [
+     0.8,
+     1.1
+    ]
+   },
+   "critical": {
+    "high": 5.0
+   },
+   "what": {
+    "en": "A standard way of reporting clotting time so results can be compared between labs.",
+    "kn": "ಬೇರೆ ಬೇರೆ ಪ್ರಯೋಗಾಲಯಗಳ ಫಲಿತಾಂಶಗಳನ್ನು ಹೋಲಿಸಲು, ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟುವ ಸಮಯವನ್ನು ವರದಿ ಮಾಡುವ ಪ್ರಮಾಣಿತ ವಿಧಾನ.",
+    "hi": "खून जमने के समय को बताने का एक मानक तरीका, ताकि अलग-अलग लैब के नतीजों की तुलना की जा सके।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=prothrombin+time+test+and+inr"
+   }
+  },
+  {
+   "id": "usg",
+   "kind": "lab_test",
+   "category": "urine",
+   "name": {
+    "en": "Urine Specific Gravity",
+    "kn": "ಮೂತ್ರದ ಸಾಂದ್ರತೆ",
+    "hi": "मूत्र विशिष्ट गुरुत्व"
+   },
+   "aliases": [
+    "urine specific gravity",
+    "specific gravity",
+    "sp. gravity",
+    "sp gravity"
+   ],
+   "canonical_unit": "",
+   "units": {},
+   "plausible": [
+    1.0,
+    1.06
+   ],
+   "ranges": {
+    "any": [
+     1.005,
+     1.03
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How concentrated your urine is.",
+    "kn": "ನಿಮ್ಮ ಮೂತ್ರ ಎಷ್ಟು ಸಾಂದ್ರವಾಗಿದೆ ಎಂಬುದು.",
+    "hi": "आपका पेशाब कितना गाढ़ा है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=urinalysis"
+   }
+  },
+  {
+   "id": "uph",
+   "kind": "lab_test",
+   "category": "urine",
+   "name": {
+    "en": "Urine pH",
+    "kn": "ಮೂತ್ರದ pH",
+    "hi": "मूत्र pH"
+   },
+   "aliases": [
+    "urine ph",
+    "ph",
+    "reaction (ph)",
+    "ph (urine)"
+   ],
+   "canonical_unit": "",
+   "units": {},
+   "plausible": [
+    3,
+    10
+   ],
+   "ranges": {
+    "any": [
+     4.5,
+     8.0
+    ]
+   },
+   "critical": {},
+   "what": {
+    "en": "How acidic or alkaline your urine is.",
+    "kn": "ನಿಮ್ಮ ಮೂತ್ರ ಎಷ್ಟು ಆಮ್ಲೀಯ ಅಥವಾ ಕ್ಷಾರೀಯವಾಗಿದೆ ಎಂಬುದು.",
+    "hi": "आपका पेशाब कितना अम्लीय या क्षारीय है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=urinalysis"
+   }
+  },
+  {
+   "id": "fasting",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Fasting",
+    "kn": "ಉಪವಾಸ",
+    "hi": "फ़ास्टिंग"
+   },
+   "aliases": [
+    "fasting",
+    "empty stomach"
+   ],
+   "what": {
+    "en": "Not eating or drinking anything except water for a set time before a test.",
+    "kn": "ಪರೀಕ್ಷೆಗೂ ಮೊದಲು ನಿಗದಿತ ಸಮಯದವರೆಗೆ ನೀರನ್ನು ಬಿಟ್ಟು ಬೇರೇನೂ ತಿನ್ನದೆ ಕುಡಿಯದೆ ಇರುವುದು.",
+    "hi": "जाँच से पहले तय समय तक पानी के अलावा कुछ भी न खाना-पीना।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=fasting+for+a+blood+test"
+   }
+  },
+  {
+   "id": "postprandial",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Post-prandial",
+    "kn": "ಊಟದ ನಂತರ",
+    "hi": "खाने के बाद"
+   },
+   "aliases": [
+    "post prandial",
+    "postprandial",
+    "post-prandial"
+   ],
+   "what": {
+    "en": "After a meal.",
+    "kn": "ಊಟದ ನಂತರ.",
+    "hi": "खाना खाने के बाद।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
+   }
+  },
+  {
+   "id": "serum",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Serum",
+    "kn": "ಸೀರಮ್",
+    "hi": "सीरम"
+   },
+   "aliases": [
+    "serum"
+   ],
+   "what": {
+    "en": "The clear liquid part of blood after it has clotted. Many tests are done on it.",
+    "kn": "ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಿದ ನಂತರ ಉಳಿಯುವ ತಿಳಿಯಾದ ದ್ರವ ಭಾಗ. ಅನೇಕ ಪರೀಕ್ಷೆಗಳನ್ನು ಇದರ ಮೇಲೆ ಮಾಡುತ್ತಾರೆ.",
+    "hi": "खून जमने के बाद बचा साफ़ तरल हिस्सा। कई जाँचें इसी पर की जाती हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+test"
+   }
+  },
+  {
+   "id": "plasma",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Plasma",
+    "kn": "ಪ್ಲಾಸ್ಮಾ",
+    "hi": "प्लाज़्मा"
+   },
+   "aliases": [
+    "plasma"
+   ],
+   "what": {
+    "en": "The liquid part of blood that carries cells, nutrients and proteins.",
+    "kn": "ಕಣಗಳು, ಪೋಷಕಾಂಶಗಳು ಮತ್ತು ಪ್ರೋಟೀನ್‌ಗಳನ್ನು ಸಾಗಿಸುವ ರಕ್ತದ ದ್ರವ ಭಾಗ.",
+    "hi": "खून का तरल हिस्सा, जो कोशिकाओं, पोषक तत्वों और प्रोटीन को ले जाता है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+test"
+   }
+  },
+  {
+   "id": "reference_range",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Reference range",
+    "kn": "ಉಲ್ಲೇಖ ವ್ಯಾಪ್ತಿ",
+    "hi": "संदर्भ सीमा"
+   },
+   "aliases": [
+    "reference range",
+    "ref range",
+    "biological reference interval",
+    "biological ref. interval",
+    "normal range",
+    "reference interval",
+    "bio. ref. interval",
+    "biological reference range",
+    "ref. range",
+    "normal value"
+   ],
+   "what": {
+    "en": "The range of results the lab expects in most healthy people. Being slightly outside it does not always mean something is wrong.",
+    "kn": "ಹೆಚ್ಚಿನ ಆರೋಗ್ಯವಂತರಲ್ಲಿ ಪ್ರಯೋಗಾಲಯ ನಿರೀಕ್ಷಿಸುವ ಫಲಿತಾಂಶಗಳ ವ್ಯಾಪ್ತಿ. ಇದರಿಂದ ಸ್ವಲ್ಪ ಹೊರಗಿದ್ದರೆ ಯಾವಾಗಲೂ ಸಮಸ್ಯೆ ಎಂದು ಅರ್ಥವಲ್ಲ.",
+    "hi": "वह सीमा जिसकी लैब ज़्यादातर स्वस्थ लोगों में उम्मीद करती है। इससे थोड़ा बाहर होने का मतलब हमेशा कोई समस्या नहीं होता।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=laboratory+tests+reference+range"
+   }
+  },
+  {
+   "id": "anaemia",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Anaemia",
+    "kn": "ರಕ್ತಹೀನತೆ",
+    "hi": "एनीमिया"
+   },
+   "aliases": [
+    "anaemia",
+    "anemia"
+   ],
+   "what": {
+    "en": "A word doctors use when there are fewer red blood cells or less haemoglobin than expected.",
+    "kn": "ಕೆಂಪು ರಕ್ತ ಕಣಗಳು ಅಥವಾ ಹಿಮೋಗ್ಲೋಬಿನ್ ನಿರೀಕ್ಷೆಗಿಂತ ಕಡಿಮೆ ಇದ್ದಾಗ ವೈದ್ಯರು ಬಳಸುವ ಪದ.",
+    "hi": "जब लाल रक्त कोशिकाएँ या हीमोग्लोबिन उम्मीद से कम हो, तब डॉक्टर इस शब्द का उपयोग करते हैं।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=anemia"
+   }
+  },
+  {
+   "id": "reactive",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Reactive",
+    "kn": "ರಿಯಾಕ್ಟಿವ್",
+    "hi": "रिएक्टिव"
+   },
+   "aliases": [
+    "reactive",
+    "positive"
+   ],
+   "what": {
+    "en": "On a test report, this usually means the test found what it was looking for.",
+    "kn": "ವರದಿಯಲ್ಲಿ, ಪರೀಕ್ಷೆ ಹುಡುಕುತ್ತಿದ್ದುದು ಕಂಡುಬಂದಿದೆ ಎಂದು ಸಾಮಾನ್ಯವಾಗಿ ಇದರ ಅರ್ಥ.",
+    "hi": "रिपोर्ट में इसका आमतौर पर मतलब होता है कि जाँच को वह चीज़ मिली जिसे वह ढूँढ रही थी।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=understanding+lab+test+results"
+   }
+  },
+  {
+   "id": "non_reactive",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Non-reactive",
+    "kn": "ನಾನ್-ರಿಯಾಕ್ಟಿವ್",
+    "hi": "नॉन-रिएक्टिव"
+   },
+   "aliases": [
+    "non-reactive",
+    "non reactive",
+    "nonreactive",
+    "negative"
+   ],
+   "what": {
+    "en": "On a test report, this usually means the test did not find what it was looking for.",
+    "kn": "ವರದಿಯಲ್ಲಿ, ಪರೀಕ್ಷೆ ಹುಡುಕುತ್ತಿದ್ದುದು ಕಂಡುಬಂದಿಲ್ಲ ಎಂದು ಸಾಮಾನ್ಯವಾಗಿ ಇದರ ಅರ್ಥ.",
+    "hi": "रिपोर्ट में इसका आमतौर पर मतलब होता है कि जाँच को वह चीज़ नहीं मिली जिसे वह ढूँढ रही थी।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=understanding+lab+test+results"
+   }
+  },
+  {
+   "id": "borderline",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Borderline",
+    "kn": "ಗಡಿರೇಖೆ",
+    "hi": "बॉर्डरलाइन"
+   },
+   "aliases": [
+    "borderline",
+    "borderline high",
+    "borderline low"
+   ],
+   "what": {
+    "en": "A result close to the edge of the expected range.",
+    "kn": "ನಿರೀಕ್ಷಿತ ವ್ಯಾಪ್ತಿಯ ಅಂಚಿಗೆ ಹತ್ತಿರವಿರುವ ಫಲಿತಾಂಶ.",
+    "hi": "ऐसा नतीजा जो सामान्य सीमा के किनारे के पास हो।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=understanding+lab+test+results"
+   }
+  },
+  {
+   "id": "differential",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Differential count",
+    "kn": "ಡಿಫರೆನ್ಷಿಯಲ್ ಕೌಂಟ್",
+    "hi": "डिफरेंशियल काउंट"
+   },
+   "aliases": [
+    "differential count",
+    "differential leucocyte count",
+    "dlc",
+    "differential leukocyte count",
+    "differential wbc count"
+   ],
+   "what": {
+    "en": "A breakdown of the different types of white blood cells.",
+    "kn": "ಬೇರೆ ಬೇರೆ ಬಗೆಯ ಬಿಳಿ ರಕ್ತ ಕಣಗಳ ವಿಂಗಡಣೆ.",
+    "hi": "अलग-अलग प्रकार की श्वेत रक्त कोशिकाओं का ब्योरा।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
+   }
+  },
+  {
+   "id": "impression",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Impression",
+    "kn": "ಅಭಿಪ್ರಾಯ",
+    "hi": "निष्कर्ष"
+   },
+   "aliases": [
+    "impression",
+    "remarks",
+    "interpretation",
+    "clinical notes"
+   ],
+   "what": {
+    "en": "The doctor's or lab's short overall comment on the report. Discuss it with your doctor.",
+    "kn": "ವರದಿಯ ಬಗ್ಗೆ ವೈದ್ಯರು ಅಥವಾ ಪ್ರಯೋಗಾಲಯ ನೀಡುವ ಸಂಕ್ಷಿಪ್ತ ಒಟ್ಟಾರೆ ಅಭಿಪ್ರಾಯ. ಇದನ್ನು ನಿಮ್ಮ ವೈದ್ಯರೊಂದಿಗೆ ಚರ್ಚಿಸಿ.",
+    "hi": "रिपोर्ट पर डॉक्टर या लैब की संक्षिप्त कुल टिप्पणी। इस पर अपने डॉक्टर से बात करें।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=understanding+lab+test+results"
+   }
+  },
+  {
+   "id": "haemolysed",
+   "kind": "term",
+   "category": "term",
+   "name": {
+    "en": "Haemolysed sample",
+    "kn": "ಹಿಮೋಲೈಸ್ಡ್ ಮಾದರಿ",
+    "hi": "हीमोलाइज़्ड नमूना"
+   },
+   "aliases": [
+    "haemolysed",
+    "hemolysed",
+    "hemolyzed",
+    "haemolysis",
+    "hemolysis",
+    "sample haemolysed"
+   ],
+   "what": {
+    "en": "Some red blood cells in the sample broke open. This can affect some results, and the lab may ask for a new sample.",
+    "kn": "ಮಾದರಿಯಲ್ಲಿನ ಕೆಲವು ಕೆಂಪು ರಕ್ತ ಕಣಗಳು ಒಡೆದಿವೆ. ಇದು ಕೆಲವು ಫಲಿತಾಂಶಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು. ಪ್ರಯೋಗಾಲಯ ಹೊಸ ಮಾದರಿ ಕೇಳಬಹುದು.",
+    "hi": "नमूने की कुछ लाल रक्त कोशिकाएँ टूट गई हैं। इससे कुछ नतीजे प्रभावित हो सकते हैं, और लैब नया नमूना माँग सकती है।"
+   },
+   "source": {
+    "name": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hemolysis"
+   }
+  }
+ ]
+}

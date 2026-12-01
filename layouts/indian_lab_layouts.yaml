@@ -1,0 +1,64 @@
+# Indian Lab Layout Pack v1.0
+# Rules for reading the printed lab slips Indian patients actually carry.
+# Consumed by spasht/extract/labs.py. Licence: CC BY 4.0.
+#
+# The parser is deliberately tolerant: a result row is "a known test name, then a
+# value, then optionally a flag, a unit and a reference range, in any of the
+# orders below". These rules say which lines to ignore and when to stop reading.
+
+layouts:
+  - id: tabular
+    description: 'Chain-lab style. Columns Test | Result | Unit | Biological Ref. Interval.'
+    example: "Hemoglobin                9.8   L    g/dL       12.0 - 15.0"
+  - id: colon
+    description: 'Hospital in-house style. Test : value unit (range) or [range].'
+    example: "Haemoglobin (Hb) : 9.8 g/dL (12.0-15.0)"
+  - id: govt_phc
+    description: 'Government / PHC single-page slip. Old units like gm% and lakhs/cumm, range before unit.'
+    example: "Hb 9.8 12-15 gm%"
+  - id: bilingual
+    description: 'Hindi or Kannada label before the English test name, values in ASCII digits.'
+    example: "हीमोग्लोबिन / Hemoglobin 9.8 g/dL 12.0 - 15.0"
+
+# Lines matching any of these are page furniture, never results.
+noise_patterns:
+  - '(?i)^\s*page\s*\d+\s*(of|/)\s*\d+'
+  - '(?i)electronically\s+(verified|authenticated|signed)'
+  - '(?i)^\s*(\*+\s*)?end\s+of\s+report'
+  - '(?i)^\s*(sample|specimen)\s+(collected|received|type)'
+  - '(?i)^\s*(registered|reported|printed|collected|received)\s*(on|at|date)?\s*[:\-]'
+  - '(?i)^\s*(lab|reg|registration|sample|patient|visit|bill|uhid|mrn|ip|op)\s*(no|id|number)\.?\s*[:\-]'
+  - '(?i)^\s*(ref\.?|referred)\s*(by|doctor)'
+  - '(?i)^\s*test\s*(name|description)?\s+(result|value|observed)'
+  - '(?i)^\s*(barcode|accession|nabl|cap accredited|iso\s*\d+)'
+  - '(?i)^\s*(dr\.|doctor|pathologist|consultant|signature|m\.?d\.?\s*\(path)'
+  # one-line notes and interpretation rows: skip the line, keep reading
+  - '(?i)^\s*(interpretation|comments?|notes?|method(ology)?|remarks?)\s*[:\-]'
+  - '(?i)^\s*(desirable|optimal|near\s+optimal|borderline|risk\s+category|ada\s+guidelines|as\s+per\s+(ada|ncep|atp)|normal\s*[:\-]|prediabetes|diabetes\s*[:\-])'
+
+# After one of these headings, rows are explanatory text (interpretation tables,
+# methods, risk categories) and are NOT results, until a resume heading appears.
+stop_headings:
+  - '(?i)^\s*(interpretation|clinical\s+significance|comments?|notes?|remarks?|method(ology)?|test\s+method|limitations?|disclaimer|references?)\s*[:\-]?\s*$'
+  - '(?i)^\s*terms\s+(and|&)\s+conditions'
+
+# Panel headings that resume result parsing.
+resume_headings:
+  - '(?i)(complete\s+blood\s+count|haemogram|hemogram|\bcbc\b)'
+  - '(?i)(lipid\s+profile|lipid\s+panel)'
+  - '(?i)(liver\s+function|\blft\b)'
+  - '(?i)(kidney\s+function|renal\s+function|\bkft\b|\brft\b)'
+  - '(?i)(thyroid\s+(profile|function|panel)|\btft\b)'
+  - '(?i)(electrolytes?|serum\s+electrolytes)'
+  - '(?i)(diabetes|blood\s+sugar|glucose|glycated|hba1c)\s*(profile|panel|test)?\s*$'
+  - '(?i)(vitamin|iron\s+(studies|profile)|anaemia\s+profile|anemia\s+profile)'
+  - '(?i)(urine\s+(routine|analysis|examination)|urinalysis)'
+  - '(?i)(coagulation|prothrombin)'
+  - '(?i)^\s*test\s*(name|description)?\s+(result|value|observed)'
+
+# Printed abnormal-value markers that may follow a value.
+flag_markers: ['H', 'L', 'HIGH', 'LOW', 'High', 'Low', '*', '↑', '↓', '(H)', '(L)']
+
+# OCR confusions inside numeric tokens on phone photos of printed slips.
+# Any substitution forces the value to the Confirm screen.
+ocr_digit_confusions: {O: '0', o: '0', D: '0', l: '1', I: '1', '|': '1', S: '5', B: '8', Z: '2'}

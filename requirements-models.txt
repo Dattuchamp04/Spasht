@@ -1,0 +1,7 @@
+# Optional model plug-ins (see spasht/plugins/__init__.py). CPU builds are fine.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.3
+transformers>=4.44
+huggingface_hub>=0.24
+# presidio-analyzer>=2.2      # SPASHT_PRESIDIO=1 (also needs a spaCy English model)
+# llama-cpp-python>=0.3       # SPASHT_MEDGEMMA_GGUF, build-time glossary rewording only

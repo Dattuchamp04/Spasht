@@ -1,0 +1,5 @@
+DEMO LAB (SYNTHETIC)
+Reported on : 01/12/2026
+Serum Creatinine   1.2   mg/dL   Male: 0.7-1.3  Female: 0.6-1.1
+Uric Acid          6.4   mg/dL   Male: 3.5-7.2  Female: 2.6-6.0
+Hemoglobin         12.8  g/dL    Male: 13.0-17.0  Female: 12.0-15.0
