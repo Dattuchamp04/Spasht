@@ -677,16 +677,23 @@ def tab_next(r, rd):
 
 
 def tab_ask(r):
-    q = st.chat_input(U["ask_placeholder"])
+    from spasht.qa.chat import chat, suggestions
+    C = T["chat"]
+    sug = st.pills("sug", suggestions(r, ss.lang), key=f"sug_{id(r)}_{len(ss.qa)}", label_visibility="collapsed")
+    q = st.chat_input(U["ask_placeholder"]) or sug
     if q:
-        a = answer(q, r, ss.lang)
+        with st.spinner("…"):
+            a = chat(q, r, ss.lang)
         ss.qa.insert(0, (q, a))
         ss.highlight = a.highlights
-    for q_, a in ss.qa[:6]:
+    for q_, a in ss.qa[:8]:
         with st.chat_message("user"):
             st.write(q_)
         with st.chat_message("assistant", avatar="🩺"):
-            st.write(a.text)
+            if a.text:
+                st.write(a.text)
+            for btxt in a.bullets:
+                st.markdown(f"- {html.escape(btxt)}")
             if a.quote:
                 st.markdown(f"<div class='quote'>{html.escape(a.quote)}</div>", unsafe_allow_html=True)
             if a.definition:
@@ -694,7 +701,11 @@ def tab_ask(r):
                 st.markdown(f"<div class='card2'><b>{html.escape(dd['title'])}</b><br>{html.escape(dd['text'])}"
                             f"<br><span class='muted'>{U['source']}: <a href='{dd['source_url']}' target='_blank'>"
                             f"{html.escape(dd['source_name'])}</a></span></div>", unsafe_allow_html=True)
-            st.caption(f"gate: {a.gate}")
+            if a.explanation:
+                st.markdown(f"<div class='card2' style='margin-top:8px;border-color:#2E7D58'><b>✨ {html.escape(C['ai_label'])}"
+                            f"</b><br>{html.escape(a.explanation)}<br><span class='muted'>{html.escape(C['ai_note'])}</span>"
+                            f"</div>", unsafe_allow_html=True)
+            st.caption(f"gate: {a.gate}" + (f" · {a.explained_by}" if a.explained_by else ""))
 
 
 def tab_scan(r, rd):
