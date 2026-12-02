@@ -1,1 +1,1 @@
-from .renderer import render, Rendered, Sentence, templates, fmt_date  # noqa: F401
+from .renderer import render, Rendered, Sentence, templates, fmt_date, LANGUAGES  # noqa: F401

@@ -25,9 +25,29 @@ ARROWS = {"low": "↓", "high": "↑", "normal": "✓", "critical_low": "⇊", "
 
 
 @lru_cache(maxsize=4)
-def templates(lang: str) -> dict:
+def _load_yaml(lang: str) -> dict:
     with open(TPL_DIR / f"{lang}.yaml", encoding="utf-8") as f:
         return yaml.safe_load(f)
+
+
+def _merge(base: dict, over: dict) -> dict:
+    out = dict(base)
+    for k, v in over.items():
+        out[k] = _merge(base[k], v) if isinstance(v, dict) and isinstance(base.get(k), dict) else v
+    return out
+
+
+def templates(lang: str) -> dict:
+    """A language's templates. Newer languages may leave keys out; those fall back to English."""
+    if lang == "en":
+        return _load_yaml("en")
+    return _merge(_load_yaml("en"), _load_yaml(lang))
+
+
+# Every language Spasht renders. EN, KN, HI are complete; the others are drafted (patient sentences in full,
+# screen labels partly) and need native-speaker review.
+LANGUAGES = {"en": "English", "hi": "हिन्दी", "kn": "ಕನ್ನಡ", "ta": "தமிழ்", "te": "తెలుగు",
+             "ml": "മലയാളം", "bn": "বাংলা", "gu": "ગુજરાતી"}
 
 
 @lru_cache(maxsize=1)

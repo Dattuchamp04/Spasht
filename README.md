@@ -83,6 +83,12 @@ numbers and IDs **painted over first**. They are voters, never authors: their di
 reading. A model that misreads or invents a value can at most send that row to the Confirm screen.
 Override the models with `SPASHT_GEMINI_MODEL` / `SPASHT_GROQ_MODEL`.
 
+**Eight Indian languages.** English, Hindi and Kannada are complete. Tamil, Telugu, Malayalam, Bengali and Gujarati
+(beta) render every patient sentence from the same verified record through their own templates, and the verifier
+passes 233/233 sentences across the samples in every language. Screen labels missing in a language fall back to
+English, test names stay in English as printed on Indian reports, and the beta languages need native-speaker review.
+One tap shares the plain-language summary on **WhatsApp** in the chosen language.
+
 **Record-to-Language rendering.** Everyone else translates an English summary into Kannada, and clinical English is exactly where machine translation drops negations and moves decimals. Spasht never generates English first. Each language is rendered straight from the verified record by its own templates, so **the Kannada is exactly as faithful as the English — by construction**. Adding Tamil is a 120-line text file, not a project.
 
 ## What's in the box

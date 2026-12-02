@@ -87,3 +87,18 @@ def test_photo_without_tesseract_uses_fallback_or_explains(monkeypatch):
     import pytest
     with pytest.raises(ocr.OCRUnavailable):
         analyze_bytes(data, "x.jpg")
+
+
+def test_every_language_renders_with_zero_withheld_sentences_and_falls_back_cleanly():
+    from spasht.render import LANGUAGES, templates
+    from spasht.pipeline import analyze_bytes
+    r = analyze_bytes((ROOT / "samples/01_anaemia_cbc_july.pdf").read_bytes(), "x.pdf")
+    en_nums = None
+    for lang in LANGUAGES:
+        t = templates(lang)
+        assert set(templates("en")["ui"]) <= set(t["ui"])            # missing keys fall back to English
+        rd = render(r, lang)
+        assert rd.rejected == 0 and rd.checked > 0, lang
+        nums = sorted(x for s in rd.stands_out for x in __import__("re").findall(r"\d+(?:\.\d+)?", s.text))
+        en_nums = en_nums or nums
+        assert nums == en_nums, lang                                    # same numbers in every language

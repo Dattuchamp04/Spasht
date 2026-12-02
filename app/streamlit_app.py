@@ -26,7 +26,7 @@ from spasht.glossary import load as load_glossary  # noqa: E402
 from spasht.pipeline import analyze_bytes, analyze_text, reassess  # noqa: E402
 from spasht.qa.answer import answer  # noqa: E402
 from spasht.record import Subject, OUT_OF_RANGE, CRITICAL_FLAGS, FLAG_NORMAL  # noqa: E402
-from spasht.render import render, templates, fmt_date  # noqa: E402
+from spasht.render import render, templates, fmt_date, LANGUAGES  # noqa: E402
 from spasht.share.card import make_card  # noqa: E402
 from spasht.share.onepager import make_onepager  # noqa: E402
 from spasht.trends import compare  # noqa: E402
@@ -34,9 +34,10 @@ from spasht.ingest.ocr import OCRUnavailable  # noqa: E402
 from spasht.ingest import ocrspace, vision_llm  # noqa: E402
 
 SAMPLES = ROOT / "samples"
-LANGS = {"en": "EN", "hi": "हिंदी", "kn": "ಕನ್ನಡ"}
-LANG_NAMES = {"en": "English", "hi": "हिन्दी", "kn": "ಕನ್ನಡ"}
-SPEECH = {"en": "en-IN", "kn": "kn-IN", "hi": "hi-IN"}
+LANG_NAMES = LANGUAGES                                   # en, hi, kn complete; ta, te, ml, bn, gu drafted
+DRAFT_LANGS = {"ta", "te", "ml", "bn", "gu"}
+SPEECH = {"en": "en-IN", "kn": "kn-IN", "hi": "hi-IN", "ta": "ta-IN", "te": "te-IN", "ml": "ml-IN",
+          "bn": "bn-IN", "gu": "gu-IN"}
 SAMPLE_CHIPS = {"Phone photo": "04_thyroid_phone_photo.jpg", "CBC with flags": "01_anaemia_cbc_july.pdf",
                 "Bilingual slip": "07_bilingual_phc_slip.jpg", "Blurry digits": "08_ocr_misreads_photo.jpg",
                 "Critical value": "05_critical_potassium.pdf", "Diabetes panel": "03_diabetes_lipid_kidney.pdf"}
@@ -307,13 +308,15 @@ def accept(r, name, kind, preview):
 
 # ------------------------------------------------------------------ header
 def header():
-    c1, c2, c3, c4 = st.columns([5, 2.2, 1.1, 0.9], vertical_alignment="center")
+    c1, c2, c3, c4 = st.columns([5, 1.8, 1.1, 0.9], vertical_alignment="center")
     with c1:
         st.markdown(f'<p class="sp-brand">Spasht<span class="dot">.</span></p>'
                     f'<p class="sp-tag"><b>स्पष्ट · ಸ್ಪಷ್ಟ</b>{html.escape(U["tagline"])}</p>', unsafe_allow_html=True)
     with c2:
-        pick = st.segmented_control("lang", list(LANGS), format_func=LANGS.get, default=ss.lang,
-                                    label_visibility="collapsed", key="lang_pick")
+        codes = list(LANG_NAMES)
+        pick = st.selectbox("🌐 Language", codes, index=codes.index(ss.lang),
+                            format_func=lambda c: f"🌐 {LANG_NAMES[c]}" + (" · beta" if c in DRAFT_LANGS else ""),
+                            label_visibility="collapsed", key="lang_pick")
         if pick and pick != ss.lang:
             ss.lang = pick
             st.rerun()
@@ -565,7 +568,8 @@ def report_html(r, highlights):
     for e in r.entities:
         for i in range(e.span[0], min(e.span[1], n)):
             cls[i].add(f"t-{e.type}")
-        labels[e.span[1] - 1] = lbl.get(e.type, lbl["term"])[ss.lang]
+        names = lbl.get(e.type, lbl["term"])
+        labels[e.span[1] - 1] = names.get(ss.lang, names["en"])
     for l in r.labs:
         for i in range(l.value_span[0], min(l.value_span[1], n)):
             cls[i].add("val")
@@ -657,6 +661,10 @@ def tab_next(r, rd):
         for s in rd.ask_doctor:
             st.markdown(f"- {html.escape(s.text)}")
     st.markdown(f"#### {U['tab_share']}")
+    from urllib.parse import quote
+    msg = rd.plain_summary() + "\n\n" + U["disclaimer"] + " · Spasht"
+    st.link_button("💬 WhatsApp", f"https://wa.me/?text={quote(msg[:3500])}", width="stretch")
+    st.caption("Opens WhatsApp with the plain-language summary, in this language, ready to send to family.")
     card = make_card(r, rd)
     c1, c2 = st.columns([1, 1])
     with c1:
@@ -721,6 +729,9 @@ def panel_results(r, rd):
         return
     b = buckets(r)
     results_header(r)
+    if ss.lang in DRAFT_LANGS:
+        st.caption(f"🧪 {LANG_NAMES[ss.lang]} is in beta: drafted for this prototype, not yet reviewed by a native "
+                   "speaker. Every number is still checked by Spasht's verifier. Test names stay in English.")
     labels = [U["tab_report"] + (f" ({len(b['pending'])})" if b["pending"] else ""),
               U["tab_insights"], U["tab_next"], U["tab_ask"], U["tab_scan"]]
     tabs = st.tabs(labels)

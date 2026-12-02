@@ -9,7 +9,10 @@ from pathlib import Path
 from PIL import ImageFont
 
 FONT_DIR = Path(__file__).resolve().parents[2] / "assets" / "fonts"
-_FILES = {"en": "NotoSans", "kn": "NotoSansKannada", "hi": "NotoSansDevanagari"}
+_FILES = {"en": "NotoSans", "kn": "NotoSansKannada", "hi": "NotoSansDevanagari", "ta": "NotoSansTamil",
+          "te": "NotoSansTelugu", "ml": "NotoSansMalayalam", "bn": "NotoSansBengali", "gu": "NotoSansGujarati"}
+_RANGES = [(0x0C80, 0x0CFF, "kn"), (0x0900, 0x097F, "hi"), (0xA8E0, 0xA8FF, "hi"), (0x0B80, 0x0BFF, "ta"),
+           (0x0C00, 0x0C7F, "te"), (0x0D00, 0x0D7F, "ml"), (0x0980, 0x09FF, "bn"), (0x0A80, 0x0AFF, "gu")]
 _NEUTRAL = {" ", "‌", "‍"}
 
 
@@ -21,10 +24,9 @@ def font(script: str, size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
 
 def _script(ch: str) -> str:
     o = ord(ch)
-    if 0x0C80 <= o <= 0x0CFF:
-        return "kn"
-    if 0x0900 <= o <= 0x097F or 0xA8E0 <= o <= 0xA8FF:
-        return "hi"
+    for a, b, sc in _RANGES:
+        if a <= o <= b:
+            return sc
     return "en"
 
 

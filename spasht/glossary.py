@@ -105,9 +105,10 @@ class Glossary:
     def display_name(self, gid: str, lang: str) -> str:
         """Native name with the English name in brackets so it can be matched to the slip."""
         e = self.by_id[gid]
-        if lang == "en":
+        native = e["name"].get(lang)
+        if lang == "en" or not native:          # no native name yet: the English name, as printed on slips
             return e["name"]["en"]
-        return f"{e['name'].get(lang) or e['name']['en']} ({e['name']['en']})"
+        return f"{native} ({e['name']['en']})"
 
     def what(self, gid: str, lang: str) -> str:
         e = self.by_id[gid]
