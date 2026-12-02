@@ -517,8 +517,9 @@ def summary_cards(r, rd, b):
         st.markdown(f'<div class="card2"><h4>👤 {html.escape(U["patient_summary"])}</h4><div class="kv">{kv}</div></div>',
                     unsafe_allow_html=True)
     with c2:
-        items = []
-        for l in b["out"][:4]:
+        from spasht.insights import related
+        items = [("#A78BFA", "∞", ins.text) for ins in related(r, ss.lang)[:2]]
+        for l in b["out"][:4 - min(2, len(items))]:
             sents = rd.lab_sentences.get(r.labs.index(l), [])
             if sents:
                 items.append(("#FB923C", "!", sents[0].text))
@@ -548,7 +549,9 @@ def lab_table(r, rd):
         else:
             state, word = "ok", row.flag_word
         star = f' <span class="muted">* {html.escape(U["general_range_note"])}</span>' if row.general_range else ""
-        rows.append(f"<tr><td>{html.escape(row.name)}</td><td class='v'>{html.escape(row.value_text)} "
+        loinc = g.by_id[lab.glossary_id].get("loinc")
+        code = f"<br><span class='muted' title='LOINC code'>LOINC {loinc}</span>" if loinc else ""
+        rows.append(f"<tr><td>{html.escape(row.name)}{code}</td><td class='v'>{html.escape(row.value_text)} "
                     f"<span class='muted'>{html.escape(row.unit)}</span></td>"
                     f"<td style='width:30%'>{range_bar(lab, state)}</td>"
                     f"<td class='muted'>{html.escape(row.range_display)}{star}</td>"
@@ -617,6 +620,13 @@ def tab_insights(r, rd):
                 st.markdown(html.escape(s.text))
     for s in rd.pending:
         st.warning(s.text)
+    from spasht.insights import related
+    rel = related(r, ss.lang)
+    if rel:
+        st.markdown(f"#### {T['insights']['title']}")
+        for ins in rel:
+            st.markdown(f"<div class='card2' style='margin-bottom:8px;border-color:#6D5BD0'>∞ {html.escape(ins.text)}</div>",
+                        unsafe_allow_html=True)
     speak_button(rd.plain_summary())
     cards = {c.title: c for c in rd.term_cards}
     if cards:
@@ -679,11 +689,16 @@ def tab_next(r, rd):
 def tab_ask(r):
     from spasht.qa.chat import chat, suggestions
     C = T["chat"]
+    from spasht import llm
+    use_ai = False
+    if llm.available():
+        use_ai = st.toggle("✨ " + C["ai_toggle"], key="ai_on",
+                           help=C["ai_toggle_help"])
     sug = st.pills("sug", suggestions(r, ss.lang), key=f"sug_{id(r)}_{len(ss.qa)}", label_visibility="collapsed")
     q = st.chat_input(U["ask_placeholder"]) or sug
     if q:
         with st.spinner("…"):
-            a = chat(q, r, ss.lang)
+            a = chat(q, r, ss.lang, explain=use_ai)
         ss.qa.insert(0, (q, a))
         ss.highlight = a.highlights
     for q_, a in ss.qa[:8]:

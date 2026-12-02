@@ -67,3 +67,21 @@ def test_the_model_is_given_status_words_not_numbers(rec, monkeypatch):
     facts = seen[0].split("FACTS:")[1].split("QUESTION:")[0]
     assert "below" in facts.lower() or "low" in facts.lower()
     assert "6.2" not in facts and "13" not in facts
+
+
+def test_related_tests_are_grouped_without_naming_a_condition(rec):
+    from spasht.insights import related
+    from spasht.render import LANGUAGES
+    ins = related(rec, "en")
+    assert ins and ins[0].group == "iron_rbc" and "Ferritin" in ins[0].text
+    assert "anaemia" not in ins[0].text.lower() and "anemia" not in ins[0].text.lower()
+    for lang in LANGUAGES:
+        assert related(rec, lang), lang
+
+
+def test_every_lab_test_but_egfr_has_a_loinc_code():
+    from spasht.glossary import load
+    g = load()
+    missing = [e["id"] for e in g.tests if not e.get("loinc")]
+    assert missing == ["egfr"]
+    assert g.by_id["hb"]["loinc"] == "718-7"

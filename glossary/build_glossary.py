@@ -518,6 +518,27 @@ for e in entries:
             for v in (a, b):
                 assert v is None or lo <= v <= hi, (e["id"], "range outside plausible bounds")
 
+# LOINC codes (https://loinc.org) for interoperability: exports, FHIR, matching across labs. Filled from the
+# author's knowledge of the common codes; eGFR is left out because labs use several formula-specific codes.
+# Check every code at loinc.org before any clinical integration. LOINC is (c) Regenstrief Institute, used under
+# the LOINC licence, which allows free use with attribution.
+LOINC = {
+    "hb": "718-7", "rbc": "789-8", "hct": "4544-3", "mcv": "787-2", "mch": "785-6", "mchc": "786-4",
+    "rdw": "788-0", "wbc": "6690-2", "neut": "770-8", "lymph": "736-9", "mono": "5905-5", "eos": "713-8",
+    "baso": "706-2", "plt": "777-3", "mpv": "32623-1", "esr": "30341-2", "fbs": "1558-6", "ppbs": "1521-4",
+    "rbs": "2345-7", "hba1c": "4548-4", "tc": "2093-3", "hdl": "2085-9", "ldl": "13457-7", "vldl": "13458-5",
+    "tg": "2571-8", "chol_hdl": "9830-1", "nonhdl": "43396-1", "tbil": "1975-2", "dbil": "1968-7",
+    "ibil": "1971-1", "ast": "1920-8", "alt": "1742-6", "alp": "6768-6", "ggt": "2324-2", "tp": "2885-2",
+    "alb": "1751-7", "glob": "10834-0", "ag": "1759-0", "urea": "3091-6", "bun": "3094-0", "creat": "2160-0",
+    "ua": "3084-1", "na": "2951-2", "k": "2823-3", "cl": "2075-0", "ca": "17861-6", "phos": "2777-1",
+    "mg": "19123-9", "tsh": "3016-3", "t3": "3053-6", "t4": "3026-2", "ft3": "3051-0", "ft4": "3024-7",
+    "vitd": "62292-8", "b12": "2132-9", "iron": "2498-4", "ferritin": "2276-4", "tibc": "2500-7",
+    "tsat": "2502-3", "folate": "2284-8", "crp": "1988-5", "pt": "5902-2", "inr": "6301-6", "usg": "5811-5",
+    "uph": "5803-2",
+}
+for e in T:
+    e["loinc"] = LOINC.get(e["id"])
+
 data = {
     "meta": {
         "name": "Bharat Lab Glossary",
@@ -532,6 +553,8 @@ data = {
         "critical_note": "Conservative critical thresholds adapted from common laboratory critical-value lists. "
                          "They trigger a 'see a doctor today' card, nothing more. Must be reviewed by a "
                          "clinician and the partner lab before any real deployment.",
+        "loinc_note": "LOINC codes for 65 of 66 tests (eGFR left out: formula-specific). LOINC (c) Regenstrief "
+                      "Institute, free to use with attribution. Verify at loinc.org before clinical integration.",
         "review_status": "Kannada and Hindi text drafted for this prototype and requires review by a native "
                          "speaker and a clinician before real-world use.",
     },

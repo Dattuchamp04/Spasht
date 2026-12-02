@@ -13,6 +13,7 @@
   "units_note": "units maps each printed unit to a factor converting it to canonical_unit. Used only for internal plausibility and critical checks; displayed values are never converted.",
   "ranges_note": "General adult ranges, used ONLY when a report prints no range, labelled as general. The range printed on the user's own report always wins.",
   "critical_note": "Conservative critical thresholds adapted from common laboratory critical-value lists. They trigger a 'see a doctor today' card, nothing more. Must be reviewed by a clinician and the partner lab before any real deployment.",
+  "loinc_note": "LOINC codes for 65 of 66 tests (eGFR left out: formula-specific). LOINC (c) Regenstrief Institute, free to use with attribution. Verify at loinc.org before clinical integration.",
   "review_status": "Kannada and Hindi text drafted for this prototype and requires review by a native speaker and a clinician before real-world use."
  },
  "entries": [
@@ -71,7 +72,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hemoglobin+test"
-   }
+   },
+   "loinc": "718-7"
   },
   {
    "id": "rbc",
@@ -126,7 +128,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+count"
-   }
+   },
+   "loinc": "789-8"
   },
   {
    "id": "hct",
@@ -173,7 +176,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hematocrit+test"
-   }
+   },
+   "loinc": "4544-3"
   },
   {
    "id": "mcv",
@@ -214,7 +218,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
-   }
+   },
+   "loinc": "787-2"
   },
   {
    "id": "mch",
@@ -253,7 +258,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
-   }
+   },
+   "loinc": "785-6"
   },
   {
    "id": "mchc",
@@ -300,7 +306,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
-   }
+   },
+   "loinc": "786-4"
   },
   {
    "id": "rdw",
@@ -340,7 +347,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=red+blood+cell+indices"
-   }
+   },
+   "loinc": "788-0"
   },
   {
    "id": "wbc",
@@ -400,7 +408,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=white+blood+count"
-   }
+   },
+   "loinc": "6690-2"
   },
   {
    "id": "neut",
@@ -440,7 +449,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
-   }
+   },
+   "loinc": "770-8"
   },
   {
    "id": "lymph",
@@ -479,7 +489,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
-   }
+   },
+   "loinc": "736-9"
   },
   {
    "id": "mono",
@@ -518,7 +529,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
-   }
+   },
+   "loinc": "5905-5"
   },
   {
    "id": "eos",
@@ -558,7 +570,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
-   }
+   },
+   "loinc": "713-8"
   },
   {
    "id": "baso",
@@ -598,7 +611,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+differential"
-   }
+   },
+   "loinc": "706-2"
   },
   {
    "id": "plt",
@@ -656,7 +670,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=platelet+tests"
-   }
+   },
+   "loinc": "777-3"
   },
   {
    "id": "mpv",
@@ -695,7 +710,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=platelet+tests"
-   }
+   },
+   "loinc": "32623-1"
   },
   {
    "id": "esr",
@@ -742,7 +758,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=erythrocyte+sedimentation+rate"
-   }
+   },
+   "loinc": "30341-2"
   },
   {
    "id": "fbs",
@@ -794,7 +811,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
-   }
+   },
+   "loinc": "1558-6"
   },
   {
    "id": "ppbs",
@@ -848,7 +866,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
-   }
+   },
+   "loinc": "1521-4"
   },
   {
    "id": "rbs",
@@ -895,7 +914,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=blood+glucose+test"
-   }
+   },
+   "loinc": "2345-7"
   },
   {
    "id": "hba1c",
@@ -939,7 +959,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hemoglobin+a1c+test"
-   }
+   },
+   "loinc": "4548-4"
   },
   {
    "id": "tc",
@@ -984,7 +1005,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=cholesterol+levels"
-   }
+   },
+   "loinc": "2093-3"
   },
   {
    "id": "hdl",
@@ -1033,7 +1055,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=hdl+cholesterol"
-   }
+   },
+   "loinc": "2085-9"
   },
   {
    "id": "ldl",
@@ -1079,7 +1102,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=ldl+cholesterol"
-   }
+   },
+   "loinc": "13457-7"
   },
   {
    "id": "vldl",
@@ -1122,7 +1146,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=vldl+cholesterol"
-   }
+   },
+   "loinc": "13458-5"
   },
   {
    "id": "tg",
@@ -1166,7 +1191,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=triglycerides+test"
-   }
+   },
+   "loinc": "2571-8"
   },
   {
    "id": "chol_hdl",
@@ -1207,7 +1233,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=cholesterol+levels"
-   }
+   },
+   "loinc": "9830-1"
   },
   {
    "id": "nonhdl",
@@ -1249,7 +1276,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=cholesterol+levels"
-   }
+   },
+   "loinc": "43396-1"
   },
   {
    "id": "tbil",
@@ -1295,7 +1323,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bilirubin+blood+test"
-   }
+   },
+   "loinc": "1975-2"
   },
   {
    "id": "dbil",
@@ -1340,7 +1369,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bilirubin+blood+test"
-   }
+   },
+   "loinc": "1968-7"
   },
   {
    "id": "ibil",
@@ -1385,7 +1415,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bilirubin+blood+test"
-   }
+   },
+   "loinc": "1971-1"
   },
   {
    "id": "ast",
@@ -1432,7 +1463,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=ast+test"
-   }
+   },
+   "loinc": "1920-8"
   },
   {
    "id": "alt",
@@ -1479,7 +1511,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=alt+blood+test"
-   }
+   },
+   "loinc": "1742-6"
   },
   {
    "id": "alp",
@@ -1522,7 +1555,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=alkaline+phosphatase"
-   }
+   },
+   "loinc": "6768-6"
   },
   {
    "id": "ggt",
@@ -1566,7 +1600,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=gamma+glutamyl+transferase+test"
-   }
+   },
+   "loinc": "2324-2"
   },
   {
    "id": "tp",
@@ -1612,7 +1647,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=total+protein+and+albumin+globulin+ratio"
-   }
+   },
+   "loinc": "2885-2"
   },
   {
    "id": "alb",
@@ -1655,7 +1691,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=albumin+blood+test"
-   }
+   },
+   "loinc": "1751-7"
   },
   {
    "id": "glob",
@@ -1698,7 +1735,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=total+protein+and+albumin+globulin+ratio"
-   }
+   },
+   "loinc": "10834-0"
   },
   {
    "id": "ag",
@@ -1738,7 +1776,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=total+protein+and+albumin+globulin+ratio"
-   }
+   },
+   "loinc": "1759-0"
   },
   {
    "id": "urea",
@@ -1780,7 +1819,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bun+blood+urea+nitrogen"
-   }
+   },
+   "loinc": "3091-6"
   },
   {
    "id": "bun",
@@ -1821,7 +1861,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=bun+blood+urea+nitrogen"
-   }
+   },
+   "loinc": "3094-0"
   },
   {
    "id": "creat",
@@ -1870,7 +1911,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=creatinine+test"
-   }
+   },
+   "loinc": "2160-0"
   },
   {
    "id": "ua",
@@ -1915,7 +1957,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=uric+acid+test"
-   }
+   },
+   "loinc": "3084-1"
   },
   {
    "id": "egfr",
@@ -1958,7 +2001,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=glomerular+filtration+rate+test"
-   }
+   },
+   "loinc": null
   },
   {
    "id": "na",
@@ -2005,7 +2049,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=sodium+blood+test"
-   }
+   },
+   "loinc": "2951-2"
   },
   {
    "id": "k",
@@ -2052,7 +2097,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=potassium+blood+test"
-   }
+   },
+   "loinc": "2823-3"
   },
   {
    "id": "cl",
@@ -2096,7 +2142,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=chloride+blood+test"
-   }
+   },
+   "loinc": "2075-0"
   },
   {
    "id": "ca",
@@ -2143,7 +2190,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=calcium+blood+test"
-   }
+   },
+   "loinc": "17861-6"
   },
   {
    "id": "phos",
@@ -2185,7 +2233,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=phosphate+in+blood"
-   }
+   },
+   "loinc": "2777-1"
   },
   {
    "id": "mg",
@@ -2226,7 +2275,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=magnesium+blood+test"
-   }
+   },
+   "loinc": "19123-9"
   },
   {
    "id": "tsh",
@@ -2273,7 +2323,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=tsh+thyroid+stimulating+hormone+test"
-   }
+   },
+   "loinc": "3016-3"
   },
   {
    "id": "t3",
@@ -2317,7 +2368,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
-   }
+   },
+   "loinc": "3053-6"
   },
   {
    "id": "t4",
@@ -2362,7 +2414,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
-   }
+   },
+   "loinc": "3026-2"
   },
   {
    "id": "ft3",
@@ -2402,7 +2455,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
-   }
+   },
+   "loinc": "3051-0"
   },
   {
    "id": "ft4",
@@ -2442,7 +2496,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=thyroid+function+tests"
-   }
+   },
+   "loinc": "3024-7"
   },
   {
    "id": "vitd",
@@ -2490,7 +2545,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=vitamin+d+test"
-   }
+   },
+   "loinc": "62292-8"
   },
   {
    "id": "b12",
@@ -2533,7 +2589,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=vitamin+b12+test"
-   }
+   },
+   "loinc": "2132-9"
   },
   {
    "id": "iron",
@@ -2580,7 +2637,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=iron+tests"
-   }
+   },
+   "loinc": "2498-4"
   },
   {
    "id": "ferritin",
@@ -2625,7 +2683,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=ferritin+blood+test"
-   }
+   },
+   "loinc": "2276-4"
   },
   {
    "id": "tibc",
@@ -2665,7 +2724,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=iron+tests"
-   }
+   },
+   "loinc": "2500-7"
   },
   {
    "id": "tsat",
@@ -2706,7 +2766,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=iron+tests"
-   }
+   },
+   "loinc": "2502-3"
   },
   {
    "id": "folate",
@@ -2746,7 +2807,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=folic+acid+test"
-   }
+   },
+   "loinc": "2284-8"
   },
   {
    "id": "crp",
@@ -2789,7 +2851,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=c-reactive+protein+test"
-   }
+   },
+   "loinc": "1988-5"
   },
   {
    "id": "pt",
@@ -2832,7 +2895,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=prothrombin+time+test+and+inr"
-   }
+   },
+   "loinc": "5902-2"
   },
   {
    "id": "inr",
@@ -2873,7 +2937,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=prothrombin+time+test+and+inr"
-   }
+   },
+   "loinc": "6301-6"
   },
   {
    "id": "usg",
@@ -2911,7 +2976,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=urinalysis"
-   }
+   },
+   "loinc": "5811-5"
   },
   {
    "id": "uph",
@@ -2949,7 +3015,8 @@
    "source": {
     "name": "MedlinePlus (U.S. National Library of Medicine)",
     "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=urinalysis"
-   }
+   },
+   "loinc": "5803-2"
   },
   {
    "id": "fasting",

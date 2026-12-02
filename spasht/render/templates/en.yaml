@@ -196,6 +196,8 @@ ui:
   patient_column: "Patient summary"
   generated_by: "Made with Spasht. Every number comes from the patient's own report."
 chat:
+  ai_toggle: "AI explanations (Gemini)"
+  ai_toggle_help: "Sends only test names and whether each is in range to Google Gemini. Never your name, photo or numbers. The AI may not write numbers, diagnose or advise."
   greet: "Hi! I can explain any value on this report in plain words. Try one of the questions below, or ask about a test by name."
   thanks: "You're welcome. Take this report and your questions to your doctor."
   about: "Spasht explains your lab report in plain words, in your language. It reads every number from your report, checks it twice, and never makes up a value. It does not diagnose: your doctor does."
@@ -207,3 +209,15 @@ chat:
   sug_doctor: "What should I ask my doctor?"
   ai_label: "In simple words"
   ai_note: "Written by AI from your report's checked facts. It is not allowed to write numbers, diagnose or advise."
+insights:
+  related: "{names} are all outside the range together. These are related tests ({group}), so doctors usually read them as a group."
+  title: "Related tests"
+  groups:
+    iron_rbc: "red blood cells and iron"
+    sugar: "blood sugar"
+    lipids: "cholesterol and fats"
+    liver: "liver"
+    kidney: "kidney"
+    thyroid: "thyroid"
+    salts: "salts and minerals"
+    inflammation: "infection and inflammation"
