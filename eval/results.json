@@ -49,12 +49,12 @@
     "p95_s": 0.1
    },
    "phone_photo": {
-    "p50_s": 5.2,
-    "p95_s": 6.76
+    "p50_s": 5.38,
+    "p95_s": 7.27
    },
    "awful_photo": {
-    "p50_s": 6.18,
-    "p95_s": 6.92
+    "p50_s": 6.2,
+    "p95_s": 6.41
    }
   },
   "examples_of_failures": []
@@ -87,5 +87,5 @@
    "held_for_confirmation": 8
   }
  },
- "runtime_s": 114.5
+ "runtime_s": 119.1
 }

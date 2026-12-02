@@ -39,7 +39,8 @@ def layout_pack() -> dict:
 NUM = _NUM_GRAMMAR
 _SKIP_SEP = re.compile(r"[\s:=\-–.)\]]*")   # ")" closes an alias matched inside "(RBC)"
 _SKIP_PAREN = re.compile(r"\s*[\(\[][^)\]\d]*[A-Za-z][^)\]]*[\)\]]\s*[:\-]?\s*")
-_FLAG = re.compile(r"\s*(\(?(?:HIGH|LOW|High|Low|H|L)\)?|\*|↑|↓)(?=\s|$|[A-Za-z/%µ])")
+# a printed flag stands alone ("9.8 L g/dL"); "L" glued to letters is a unit ("Lakhs/cu"), not Low
+_FLAG = re.compile(r"\s*(\(?(?:HIGH|LOW|High|Low|H|L)\)?|\*|↑|↓)(?=\s|$)")
 _RANGE_BOTH = re.compile(rf"(?P<lo>{NUM})\s*(?:-|–|—|~|to|TO|=(?=\d))\s*(?P<hi>{NUM})")   # "1=6": OCR read "-" as "="
 _RANGE_UP = re.compile(rf"(?i)(?:<=|<|≤|up\s*to|upto|less\s+than|below)\s*(?P<hi>{NUM})")
 _RANGE_LO = re.compile(rf"(?i)(?:>=|>|≥|more\s+than|greater\s+than|above)\s*(?P<lo>{NUM})")
