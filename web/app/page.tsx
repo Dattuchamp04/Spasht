@@ -129,7 +129,7 @@ export default function Home() {
           <button className="ghost" onClick={() => run(() => analyzeSample("04_thyroid_phone_photo.jpg", lang))}>● {U("demo")}</button>
         </div>
       </header>
-      <p className="disc">⚕️ {U("disclaimer")} · {U("vault_note")}</p>
+      <p className="disc">⚕️ {U("disclaimer")} · {U("privacy_note")}</p>
       {err && <p className="err" role="alert">⚠ {err}</p>}
 
       <div className="grid">

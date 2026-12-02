@@ -68,6 +68,7 @@ ui:
   urgency_routine: "Nothing outside the printed ranges. Keep it for your next routine check-up."
   vault: "Health vault"
   vault_note: "Saved only on this device. Nothing is sent to a server."
+  privacy_note: "Reports are read on our server, kept in memory only, and erased 30 minutes after your last use. Never stored."
   save_vault: "Save to my vault"
   profile: "Whose report?"
   timeline: "Over time"
