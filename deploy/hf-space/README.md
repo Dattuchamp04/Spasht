@@ -4,11 +4,12 @@ emoji: 🩺
 colorFrom: green
 colorTo: gray
 sdk: gradio
-python_version: "3.11"
+sdk_version: 6.33.0
+python_version: "3.12"
 app_file: app.py
 pinned: false
 license: mit
-short_description: Lab reports explained in Indian languages. No AI writes a number.
+short_description: Lab reports explained in 8 Indian languages
 ---
 
 # Spasht API

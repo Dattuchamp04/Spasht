@@ -1,7 +1,7 @@
 """Spasht API on a free Hugging Face Space.
 
-The Space uses the Gradio SDK only because it is the free one: it runs `python app.py` on CPU Basic
-(2 vCPU, 16 GB RAM). Gradio itself is not used. On start this file fetches the latest Spasht code
+The Space uses the Gradio SDK only because it is the free one: it simply runs `python app.py`.
+Gradio itself is not used. On start this file fetches the latest Spasht code
 from GitHub and serves its FastAPI app on port 7860, so "Restart Space" ships the newest version.
 """
 import os

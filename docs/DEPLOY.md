@@ -3,11 +3,11 @@
 Two pieces: the **API** (Python, FastAPI, does the reading and checking) and the **web app** (Next.js).
 The Streamlit app in `app/` still works on its own and is kept as the quick demo.
 
-## 1. API on Hugging Face Spaces (free: CPU Basic, 2 vCPU, 16 GB RAM)
+## 1. API on Hugging Face Spaces (free)
 
 Docker Spaces now need billing, so the free route uses the **Gradio** SDK, which simply runs `python app.py`.
 
-1. https://huggingface.co/new-space → name `spasht-api`, SDK **Gradio**, template **Blank**, hardware **CPU Basic (free)**, **Public**.
+1. https://huggingface.co/new-space → name `spasht-api`, SDK **Gradio**, template **Blank**, hardware **ZeroGPU (free)**; the API itself runs on the CPU, **Public**.
 2. In the Space's **Files** tab, replace or add the four files from `deploy/hf-space/`:
    `README.md`, `app.py`, `requirements.txt`, `packages.txt`.
    `app.py` clones this GitHub repo each time the Space starts, so no token is needed and
