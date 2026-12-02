@@ -50,9 +50,9 @@ CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap');
 html, body, [class*="css"], .stMarkdown, p, li, label, button, input, textarea {
   font-family: "Inter", "Noto Sans Kannada", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif !important; }
-.block-container { padding-top: 1.2rem; padding-bottom: 2rem; max-width: 1560px; }
+.block-container { padding-top: 3.6rem; padding-bottom: 2rem; max-width: 1560px; }
 header[data-testid="stHeader"] { background: transparent; }
-.sp-brand { font-family: "Space Grotesk", sans-serif !important; font-size: 30px; font-weight: 700; margin: 0; line-height: 1.1; }
+.sp-brand { font-family: "Space Grotesk", sans-serif !important; font-size: 34px !important; font-weight: 700; margin: 0; line-height: 1.1; }
 .sp-brand .dot { color: #22C55E; }
 .sp-tag { color: #9FB5AA; font-size: 15px; margin-top: 2px; }
 .sp-tag b { color: #E6EEE9; font-weight: 600; margin-right: 6px; }
