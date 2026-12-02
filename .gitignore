@@ -8,3 +8,7 @@ glossary/paraphrase_cache.json
 # Streamlit agent skills (local symlinks)
 .agents/
 .claude/
+
+# Local API keys (Gemini, Groq, OCR.space) - never commit
+.streamlit/secrets.toml
+.env
