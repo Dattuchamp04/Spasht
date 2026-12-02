@@ -34,13 +34,19 @@ def upscale_if_needed(img, min_width: int = 1600):
     return img
 
 
-def remove_shadows(gray):
+def lighting_map(gray):
+    """The page's lighting with the text removed: a 15x15 elliptical closing wipes out dark strokes,
+    then a 51x51 blur smooths what is left into an illumination map."""
     import cv2
-    # closing wipes out the dark text but keeps the lighting; dividing by it flattens shadows
     kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (15, 15))
     closed = cv2.morphologyEx(gray, cv2.MORPH_CLOSE, kernel)
-    bg = cv2.GaussianBlur(closed, (51, 51), 0)
-    return cv2.divide(gray, bg, scale=255)
+    return cv2.GaussianBlur(closed, (51, 51), 0)
+
+
+def remove_shadows(gray):
+    """out = gray / lighting * 255: paper goes white everywhere, ink stays dark even inside a shadow."""
+    import cv2
+    return cv2.divide(gray, lighting_map(gray), scale=255)
 
 
 def deskew(gray):

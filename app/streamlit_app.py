@@ -721,6 +721,148 @@ def tab_scan(r, rd):
                     f"<span class='muted'>{html.escape(ev.detail)}</span>", unsafe_allow_html=True)
 
 
+STATE_COLOURS = {"ok": "#22C55E", "near": "#FBBF24", "out": "#FB923C", "crit": "#F87171", "wait": "#94A3B8"}
+
+
+def lab_state(lab) -> str:
+    if lab.needs_user_confirm:
+        return "wait"
+    if lab.flag in CRITICAL_FLAGS:
+        return "crit"
+    if lab.flag in OUT_OF_RANGE:
+        return "out"
+    return "near" if is_near(lab) else "ok"
+
+
+def tab_visualizer(r, rd, b):
+    """Lab Results Visualizer: status donut, position-in-range chart, gauges by test group.
+    Only values and ranges printed on the report are drawn; the chart axis is labelled in words, not numbers."""
+    import altair as alt
+    import pandas as pd
+    labels = {"ok": U["chip_in"], "near": U["chip_near"], "out": U["chip_out"], "crit": U["chip_out"],
+              "wait": U["chip_confirm"]}
+    c1, c2 = st.columns([1, 1.8])
+    with c1:
+        st.markdown(f"#### {U['viz_status']}")
+        counts = {}
+        for l in r.labs:
+            k = labels[lab_state(l)]
+            counts[k] = counts.get(k, 0) + 1
+        order = [labels[x] for x in ("ok", "near", "out", "wait") if labels[x] in counts]
+        df = pd.DataFrame({"status": order, "n": [counts[k] for k in order]})
+        dom_col = {labels["ok"]: "#22C55E", labels["near"]: "#FBBF24", labels["out"]: "#FB923C",
+                   labels["wait"]: "#94A3B8"}
+        donut = alt.Chart(df).mark_arc(innerRadius=62, outerRadius=105, stroke="#0A1310", strokeWidth=3).encode(
+            theta="n:Q",
+            color=alt.Color("status:N", sort=order, scale=alt.Scale(domain=order, range=[dom_col[k] for k in order]),
+                            legend=alt.Legend(orient="bottom", title=None, labelFontSize=13, columns=2)),
+            tooltip=["status:N", "n:Q"]).properties(height=280)
+        st.altair_chart(donut, width="stretch")
+    with c2:
+        st.markdown(f"#### {U['viz_position']}")
+        rows = []
+        for l in r.labs:
+            if l.needs_user_confirm or l.ref_low is None or l.ref_high is None or l.ref_high <= l.ref_low:
+                continue
+            pos = (l.value - l.ref_low) / (l.ref_high - l.ref_low) * 100
+            rows.append({"test": name_of(l), "pos": max(-60.0, min(160.0, pos)), "state": lab_state(l),
+                         "value": f"{l.value_text} {l.unit}".strip(),
+                         "range": f"{l.ref_low_text} – {l.ref_high_text}"})
+        if rows:
+            df = pd.DataFrame(rows)
+            band = alt.Chart(pd.DataFrame({"a": [0], "b": [100]})).mark_rect(color="#22C55E", opacity=0.18).encode(
+                x=alt.X("a:Q", scale=alt.Scale(domain=[-60, 160])), x2="b:Q")
+            limits = alt.Chart(pd.DataFrame({"x": [0, 100]})).mark_rule(color="#22C55E", strokeDash=[4, 4]).encode(x="x:Q")
+            pts = alt.Chart(df).mark_circle(size=230, opacity=1, stroke="#0A1310", strokeWidth=2).encode(
+                x=alt.X("pos:Q", scale=alt.Scale(domain=[-60, 160]),
+                        axis=alt.Axis(values=[0, 100], title=None, grid=False, labelFontSize=12,
+                                      labelExpr=f"datum.value == 0 ? '{U['viz_lower']}' : '{U['viz_upper']}'")),
+                y=alt.Y("test:N", sort=None, title=None, axis=alt.Axis(labelFontSize=13, labelLimit=260)),
+                color=alt.Color("state:N", legend=None,
+                                scale=alt.Scale(domain=list(STATE_COLOURS), range=list(STATE_COLOURS.values()))),
+                tooltip=[alt.Tooltip("test:N"), alt.Tooltip("value:N"), alt.Tooltip("range:N")])
+            st.altair_chart((band + limits + pts).properties(height=max(180, 34 * len(rows))), width="stretch")
+    st.markdown(f"#### {U['viz_by_group']}")
+    groups: dict = {}
+    for l in r.labs:
+        groups.setdefault(T["categories"].get(g.by_id[l.glossary_id]["category"], ""), []).append(l)
+    cols = st.columns(2)
+    for k, (cat, labs) in enumerate(groups.items()):
+        body = []
+        for l in labs:
+            stt = lab_state(l)
+            val = "—" if l.needs_user_confirm else f"{display_num_safe(l.value_text)} {l.unit}"
+            rng = "" if l.ref_low is None and l.ref_high is None else \
+                f"{l.ref_low_text or ''} – {l.ref_high_text or ''}".strip(" –")
+            body.append(f"<div style='margin:10px 0 4px;display:flex;justify-content:space-between;gap:10px'>"
+                        f"<span>{html.escape(name_of(l))}</span><span style='color:{STATE_COLOURS[stt]};font-weight:700'>"
+                        f"{html.escape(val)}</span></div>{range_bar(l, stt)}"
+                        f"<div class='muted' style='margin-top:6px'>{html.escape(rng)} · {html.escape(labels[stt])}</div>")
+        with cols[k % 2]:
+            st.markdown(f"<div class='card2' style='margin-bottom:12px'><h4>{html.escape(cat)}</h4>{''.join(body)}</div>",
+                        unsafe_allow_html=True)
+
+
+def display_num_safe(s: str) -> str:
+    from spasht.textutil import display_num
+    return display_num(s)
+
+
+def tab_shadow(r):
+    """Illumination-aware shadow removal, shown on the user's own photo, with an optional re-read."""
+    import numpy as np
+    from spasht.ingest import enhance as enh
+    st.markdown(f"#### {U['shadow_title']}")
+    st.caption(U["shadow_intro"])
+    if ss.src_kind != "bytes" or ss.preview is None or r.source_kind not in ("photo", "scan") or not enh.available():
+        st.info(U["shadow_photo_only"])
+        return
+    src = ss.preview.convert("L")
+    if src.width > 1400:
+        src = src.resize((1400, int(src.height * 1400 / src.width)))
+    gray = np.asarray(src)
+    bg = enh.lighting_map(gray)
+    flat = enh.remove_shadows(gray)
+    c1, c2, c3 = st.columns(3)
+    c1.image(src, caption=U["shadow_before"], width="stretch")
+    c2.image(Image.fromarray(bg), caption=U["shadow_map"], width="stretch")
+    c3.image(Image.fromarray(flat), caption=U["shadow_after"], width="stretch")
+    steps = [("1", "15×15 elliptical kernel", "Rounded mask that erases text strokes without square corners."),
+             ("2", "Morphological closing", "Removes the dark text and keeps only the page's lighting."),
+             ("3", "51×51 Gaussian blur", "Smooths what is left into a clean illumination map."),
+             ("4", "Divide by the lighting", "out = gray ÷ lighting × 255: paper white, ink still dark.")]
+    cols = st.columns(4)
+    for col, (n, t, d) in zip(cols, steps):
+        col.markdown(f"<div class='card2'><span class='chip' style='background:#16A34A'>STEP {n}</span>"
+                     f"<h4 style='margin-top:10px !important'>{t}</h4><p class='muted' style='font-size:13.5px'>{d}</p></div>",
+                     unsafe_allow_html=True)
+    if st.button("🔁 " + U["shadow_reread"], key=f"reread_{id(r)}"):
+        from spasht.ingest import ocr
+        from spasht.extract.labs import parse_labs
+        with st.spinner(U["step_reading"] + "…"):
+            t, sp, _ = ocr._rapidocr(enh.enhance(ss.preview))
+            alt_labs = {l.glossary_id: l for l in parse_labs(t, g, sp)}
+        main = {l.glossary_id: l for l in r.labs}
+        rows = []
+        for gid in list(main) + [x for x in alt_labs if x not in main]:
+            a, m = alt_labs.get(gid), main.get(gid)
+            if a is None:
+                continue
+            if m is None:
+                verdict = U["shadow_new"]
+            elif round(a.value, 4) == round(m.value, 4):
+                verdict = "✓ " + U["shadow_agree"]
+            else:
+                verdict = "≠ " + U["shadow_differs"]
+            rows.append(f"<tr><td>{html.escape(g.display_name(gid, ss.lang))}</td>"
+                        f"<td class='v'>{html.escape(m.value_text if m else '—')}</td>"
+                        f"<td class='v'>{html.escape(a.value_text)}</td><td>{html.escape(verdict)}</td></tr>")
+        st.markdown(f"<table class='labs2'><tr><th>{U['col_test']}</th><th>{U['col_value']}</th>"
+                    f"<th>{U['shadow_after']}</th><th></th></tr>{''.join(rows)}</table>", unsafe_allow_html=True)
+        st.caption("Shadow-removed reading is shown for comparison only. The values on your report tab do not change.")
+
+
+
 def panel_results(r, rd):
     if r is None:
         st.markdown(f'<div class="card2" style="padding:40px 32px"><h4 style="font-size:24px !important">'
@@ -733,17 +875,21 @@ def panel_results(r, rd):
         st.caption(f"🧪 {LANG_NAMES[ss.lang]} is in beta: drafted for this prototype, not yet reviewed by a native "
                    "speaker. Every number is still checked by Spasht's verifier. Test names stay in English.")
     labels = [U["tab_report"] + (f" ({len(b['pending'])})" if b["pending"] else ""),
-              U["tab_insights"], U["tab_next"], U["tab_ask"], U["tab_scan"]]
+              U["tab_visualizer"], U["tab_insights"], U["tab_next"], U["tab_ask"], U["tab_shadow"], U["tab_scan"]]
     tabs = st.tabs(labels)
     with tabs[0]:
         tab_report(r, rd, b)
     with tabs[1]:
-        tab_insights(r, rd)
+        tab_visualizer(r, rd, b)
     with tabs[2]:
-        tab_next(r, rd)
+        tab_insights(r, rd)
     with tabs[3]:
-        tab_ask(r)
+        tab_next(r, rd)
     with tabs[4]:
+        tab_ask(r)
+    with tabs[5]:
+        tab_shadow(r)
+    with tabs[6]:
         tab_scan(r, rd)
 
 
