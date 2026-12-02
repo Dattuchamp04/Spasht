@@ -26,6 +26,7 @@ from spasht.share.card import make_card  # noqa: E402
 from spasht.share.onepager import make_onepager  # noqa: E402
 from spasht.trends import compare  # noqa: E402
 from spasht.ingest.ocr import OCRUnavailable  # noqa: E402
+from spasht.ingest import ocrspace  # noqa: E402
 
 SAMPLES = ROOT / "samples"
 LANGS = {"kn": "ಕನ್ನಡ", "hi": "हिन्दी", "en": "English"}
@@ -187,11 +188,25 @@ def screen_lang():
 
 
 # ------------------------------------------------------------------ screen 1: capture
+def _load_ocrspace_key():
+    """OCR.space key from env or Streamlit secrets (SPASHT_OCRSPACE_KEY). Never shown in the UI."""
+    import os
+    if not os.environ.get("SPASHT_OCRSPACE_KEY"):
+        try:
+            os.environ["SPASHT_OCRSPACE_KEY"] = str(st.secrets.get("SPASHT_OCRSPACE_KEY", ""))
+        except Exception:
+            pass
+
+
+_load_ocrspace_key()
+
+
 def run_analysis(kind, payload, name=""):
     with st.status(U["step_reading"], expanded=True) as status:
         t0 = time.perf_counter()
         try:
-            r = analyze_text(payload) if kind == "text" else analyze_bytes(payload, name)
+            r = analyze_text(payload) if kind == "text" else \
+                analyze_bytes(payload, name, cloud_ocr=bool(ss.get("cloud_ocr")))
         except OCRUnavailable:
             status.update(label=U["ocr_missing"], state="error")
             st.error(U["ocr_missing"])
@@ -242,6 +257,8 @@ def screen_capture():
         payload = ("text", txt, "")
     elif pick != "—":
         payload = ("bytes", (SAMPLES / pick).read_bytes(), pick)
+    if ocrspace.available():            # opt-in: only offered when a key is configured
+        st.checkbox("☁ " + U["cloud_ocr_label"], key="cloud_ocr")
     ack = st.checkbox(U["ack"])
     if st.button(U["analyze"], type="primary", disabled=not (payload and ack), width="stretch"):
         r = run_analysis(*payload)
@@ -261,6 +278,9 @@ def screen_confirm():
     if r.low_quality:
         st.warning("📷 " + U["retake_photo"])
     st.markdown(U["confirm_intro"])
+    n_ok = sum(1 for l in r.labs if l.cross_checked and not l.needs_user_confirm)
+    if r.ocr_readers and n_ok:
+        st.success("✓ " + U["cross_checked_note"].format(n=n_ok) + "  \n" + " · ".join(r.ocr_readers))
     corrections = {}
     for i, lab in enumerate(r.labs):
         if not lab.needs_user_confirm:
@@ -270,7 +290,12 @@ def screen_confirm():
             with c1:
                 st.markdown(f"**{html.escape(g.display_name(lab.glossary_id, ss.lang))}**")
                 for reason in lab.confirm_reasons:
-                    st.markdown(f"<span class='flag-out'>⚠ {html.escape(U['reason_' + reason])}</span>",
+                    if reason == "low_image_quality" and r.low_quality:
+                        continue        # the photo banner above already says this once
+                    msg = U["reason_" + reason]
+                    if reason == "readers_disagree":
+                        msg = msg.format(other=" / ".join(lab.other_readings))
+                    st.markdown(f"<span class='flag-out'>⚠ {html.escape(msg)}</span>",
                                 unsafe_allow_html=True)
                 corrections[i] = st.text_input(f"{lab.unit or ' '}", value=lab.value_text, key=f"fix_{i}")
             with c2:

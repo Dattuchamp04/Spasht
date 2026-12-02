@@ -41,7 +41,7 @@ Then pick a language, choose a sample from `samples/`, tick the acknowledgement,
 
 ```
 photo / PDF / text
-   │  OCR with per-word confidence  ·  same-length PII masking (offsets never shift)
+   │  up to 3 OCR readers, cross-checked  ·  same-length PII masking (offsets never shift)
    ▼
 GATE 1  Extraction ── every value, range, term and date carries character offsets into your report.
    │                  No span → dropped. Impossible → held. Unclear photo → held. Letter-in-number → held.
@@ -54,6 +54,24 @@ GATE 2  Generation ── numbers, units, ranges and flags are rendered by TEMPL
 GATE 3  Verification ─ every sentence, in every language, is checked: each number, unit and test name
                        must exist in the record. One failure → sentence withheld, and logged.
 ```
+
+**Several OCR readers that must agree.** A phone photo is read in parallel by Tesseract, by RapidOCR on a
+shadow-proof clean-up of the photo (contributed by Sridatta Khoday, `spasht/ingest/enhance.py`), and optionally
+by OCR.space. A number goes on screen without asking only when two *different* engines read exactly the same
+digits (two passes of one engine repeat the same mistakes). If they disagree, the user sees both readings next to
+a crop of the photo. Values the main reader missed are filled in from the others. On the evalset's worst photos
+this lifted correct values from 45 to 85 of 102, with still zero wrong values shown.
+
+| Photos (20, evalset) | Tesseract alone | All readers |
+| --- | --- | --- |
+| Phone photos: values read correctly | 220 / 232 | 225 / 232 |
+| Awful photos: values read correctly | 45 / 102 | 85 / 102 |
+| Awful photos: shown without asking | 0 | 29 (all correct) |
+| Wrong values shown without asking | 0 | 0 |
+
+OCR.space is off unless you set `SPASHT_OCRSPACE_KEY` (environment variable or Streamlit secret; free key at
+ocr.space/ocrapi) **and** tick the box for that upload, because it sends the photo to OCR.space's servers. Its
+digits never appear on their own (it gives no confidence score): they only confirm another engine's reading.
 
 **Record-to-Language rendering.** Everyone else translates an English summary into Kannada, and clinical English is exactly where machine translation drops negations and moves decimals. Spasht never generates English first. Each language is rendered straight from the verified record by its own templates, so **the Kannada is exactly as faithful as the English — by construction**. Adding Tamil is a 120-line text file, not a project.
 
@@ -87,7 +105,7 @@ GATE 3  Verification ─ every sentence, in every language, is checked: each num
 ## Honest limits
 
 - A plausible digit swap (9.8 read as 9.9) cannot be detected from text alone; on photos it is caught only by OCR confidence. See the corruption suite in `eval/results.md`.
-- Awful photos have low recall (~44%). The quality gate holds every value and asks for a retake rather than guess.
+- Awful photos: 83% recall with all readers (44% with Tesseract alone). Values the engines do not agree on still go to the Confirm screen, with a retake suggestion.
 - The Kannada and Hindi text, the general ranges and the critical thresholds were drafted for this prototype and **need review by native speakers and a clinician** before real use.
 - All evaluation data is synthetic. No real patient data was used anywhere.
 
@@ -102,6 +120,8 @@ pip install -r requirements-models.txt && python scripts/download_models.py
 set SPASHT_ENABLE_NER=1      (Windows)   |  export SPASHT_ENABLE_NER=1     (Linux/macOS)
 set SPASHT_ENABLE_HF_QA=1
 set SPASHT_OCR=indic          # after Hugging Face grants access to bodhan-ai/indic-ocr
+set SPASHT_OCR=single         # one OCR reader only (faster, fewer values cross-checked)
+set SPASHT_OCRSPACE_KEY=...   # offer OCR.space as an opt-in third reader
 ```
 MedGemma 1.5 (GGUF, CPU via llama.cpp) is used only at build time to reword glossary definitions; every output passes Gate 2 (`scripts/paraphrase_glossary.py`). It never sees a report.
 

@@ -185,7 +185,7 @@ def parse_labs(text: str, g: Glossary, conf_spans=None) -> list[LabResult]:
 def assess(lab: LabResult, g: Glossary, subject: Subject) -> LabResult:
     """Plausibility, confidence, reference range choice and flag. Pure function of the row."""
     e = g.by_id[lab.glossary_id]
-    lab.confirm_reasons = [r for r in lab.confirm_reasons if r == "ocr_character_substitution"] \
+    lab.confirm_reasons = [r for r in lab.confirm_reasons if r in ("ocr_character_substitution", "readers_disagree")] \
         if lab.value_source == "report" else []
     factor = g.unit_factor(lab.glossary_id, lab.unit)
     canon = lab.value * factor if factor is not None else None
@@ -194,7 +194,8 @@ def assess(lab: LabResult, g: Glossary, subject: Subject) -> LabResult:
     if lab.plausible is False:              # physics beats everyone, including the user
         lab.confirm_reasons.append("implausible_value")
     if lab.value_source == "report":
-        if lab.ocr_confidence < OCR_CONF_THRESHOLD:
+        # two different engines agreeing digit for digit outweighs one engine's low confidence
+        if lab.ocr_confidence < OCR_CONF_THRESHOLD and not lab.cross_checked:
             lab.confirm_reasons.append("low_ocr_confidence")
         # soft tier: possible but far from usual (typical of a dropped decimal). The user may confirm it.
         rng0 = e["ranges"].get(subject.sex or "", None) or e["ranges"].get("any") or \
@@ -203,7 +204,7 @@ def assess(lab: LabResult, g: Glossary, subject: Subject) -> LabResult:
             lo0, hi0 = rng0
             if (hi0 and canon > hi0 * UNUSUAL_FACTOR) or (lo0 and canon < lo0 / UNUSUAL_FACTOR):
                 lab.confirm_reasons.append("unusual_value")
-        if lab.page_quality_low:
+        if lab.page_quality_low and not lab.cross_checked:
             lab.confirm_reasons.append("low_image_quality")
     lab.needs_user_confirm = bool(lab.confirm_reasons)
 

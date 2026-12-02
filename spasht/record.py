@@ -56,6 +56,8 @@ class LabResult:
     value_source: str = "report"      # report | user_confirmed
     range_options: list = field(default_factory=list)  # sex-specific ranges printed on one row
     page_quality_low: bool = False    # the whole photo was too unclear to trust any digit
+    cross_checked: bool = False       # two different OCR engines read exactly these digits
+    other_readings: list = field(default_factory=list)  # different digits another OCR engine saw here
 
 
 @dataclass
@@ -88,6 +90,7 @@ class Record:
     pii_masked: int = 0
     image_quality: Optional[float] = None   # median OCR word confidence (photos/scans)
     low_quality: bool = False
+    ocr_readers: list = field(default_factory=list)                # OCR engines that read this photo
     injection_lines: list[Span] = field(default_factory=list)
     gate_log: list[GateEvent] = field(default_factory=list)
     timings_ms: dict = field(default_factory=dict)

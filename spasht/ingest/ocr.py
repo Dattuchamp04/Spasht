@@ -1,4 +1,5 @@
-"""OCR with per-word confidence. Tesseract first, RapidOCR as a pip-only fallback, Indic-OCR when enabled.
+"""OCR with per-word confidence. Photos get up to three independent readers (see read_photo):
+Tesseract, RapidOCR on Sridatta's shadow-proof clean-up (enhance.py), and OCR.space when switched on.
 
 Returns text plus (start, end, confidence 0..1) for every word, so the lab parser
 can send any low-confidence digit to the Confirm screen.
@@ -117,6 +118,60 @@ def ocr_image(img: Image.Image) -> tuple[str, list, str, Image.Image]:
         t, sp, eng = _rapidocr(pre)
         return t, sp, eng, pre
     raise OCRUnavailable("No OCR engine found. Install Tesseract, or run: pip install rapidocr-onnxruntime")
+
+
+def read_photo(img: Image.Image, cloud: bool = False) -> list[dict]:
+    """Independent reads of one photo, run in parallel. The first is the main read.
+
+    Readers: Tesseract (reads Kannada/Hindi too) on the standard clean-up; RapidOCR on the shadow-proof
+    clean-up; OCR.space (cloud) when `cloud` is True and a key is set. Each read is
+    {"text", "spans", "engine", "image"}; a span's page index says which image its box belongs to.
+    SPASHT_OCR=single|rapid|indic gives one read, as before.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    from . import enhance as enh, ocrspace
+    want = os.environ.get("SPASHT_OCR", "auto")
+    if want != "auto":
+        t, sp, eng, used = ocr_image(img)
+        return [{"text": t, "spans": sp, "engine": eng, "image": used}]
+    pre = preprocess(img)
+    jobs = []
+    have_tess, have_rapid = tesseract_available(), rapidocr_available()
+    if have_tess:
+        jobs.append((lambda: _tesseract(pre), pre))
+    elif have_rapid:                     # no Tesseract: RapidOCR on the standard image leads (it is calibrated)
+        jobs.append((lambda: _rapidocr(pre), pre))
+    if have_rapid and enh.available():   # RapidOCR on the shadow-proof image
+        clean = enh.enhance(img)
+        jobs.append((lambda: _clean_tag(_rapidocr(clean)), clean))
+    if cloud and ocrspace.available():
+        jobs.append((lambda: ocrspace.read(pre), pre))
+    if not jobs:
+        raise OCRUnavailable("No OCR engine found. Install Tesseract, or run: pip install rapidocr-onnxruntime")
+    outs = []
+    with ThreadPoolExecutor(max_workers=len(jobs)) as ex:
+        futs = [ex.submit(fn) for fn, _ in jobs]
+        for (_, im), f in zip(jobs, futs):
+            try:
+                outs.append((f.result(), im))
+            except Exception as e:          # one reader failing never stops the others
+                print(f"[spasht] an OCR reader failed: {type(e).__name__}: {e}")
+    if not outs:
+        raise OCRUnavailable("Every OCR reader failed on this photo")
+    pages: list = []
+    reads = []
+    for (t, sp, eng), im in outs:
+        if not any(im is p for p in pages):
+            pages.append(im)
+        page = next(i for i, p in enumerate(pages) if p is im)
+        reads.append({"text": t, "spans": [tuple(w[:3]) + (page,) + tuple(w[4:]) for w in sp],
+                      "engine": eng, "image": im})
+    return reads
+
+
+def _clean_tag(res):
+    t, sp, eng = res
+    return t, sp, eng + "+shadowproof"
 
 
 # RapidOCR scores run lower than Tesseract's. Scores are rescaled so that RAPID_CONF_AT_THRESHOLD lands on

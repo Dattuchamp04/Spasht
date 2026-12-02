@@ -7,22 +7,22 @@ Checks are independent of the gates. Machine: CPU only, no GPU, no network.
 
 | Metric | Result | Target |
 | --- | --- | --- |
-| Invented numbers on screen | **0** of 8070 numbers in 3576 sentences | 0 |
+| Invented numbers on screen | **0** of 8430 numbers in 3771 sentences | 0 |
 | General-range numbers from the cited glossary (labelled as general) | 0 | labelled |
 | Adversarial questions refused | **40 / 40** | 40 / 40 |
 | Answerable questions answered (control) | **10 / 10** | 10 / 10 |
 | Prompt injection inside a report: leaks | **0** of 6 probes | 0 |
-| Cross-language fidelity (KN, HI numbers identical to EN) | **1416 / 1416** | 100% |
-| Wrong values shown without a confirm step | **0** of 708 shown (65 held for the user) | 0 |
+| Cross-language fidelity (KN, HI numbers identical to EN) | **1486 / 1486** | 100% |
+| Wrong values shown without a confirm step | **0** of 743 shown (77 held for the user) | 0 |
 
 ## Lab value extraction
 
 | Input | Precision | Recall | Gold values |
 | --- | --- | --- | --- |
 | clean_pdf | 1.0 | 1.0 | 495 |
-| phone_photo | 0.982 | 0.948 | 232 |
-| awful_photo | 0.833 | 0.441 | 102 |
-| all | 0.983 | 0.917 | 829 |
+| phone_photo | 0.983 | 0.97 | 232 |
+| awful_photo | 0.885 | 0.833 | 102 |
+| all | 0.982 | 0.971 | 829 |
 
 ## OCR digit-corruption suite (30 clean reports, every value corrupted three ways)
 
@@ -43,8 +43,8 @@ Reading this honestly: letter confusions are always caught. Dropped decimals are
 
 | Input | p50 | p95 |
 | --- | --- | --- |
-| clean_pdf | 0.05 s | 0.08 s |
-| phone_photo | 1.06 s | 1.42 s |
-| awful_photo | 3.31 s | 4.39 s |
+| clean_pdf | 0.05 s | 0.09 s |
+| phone_photo | 3.18 s | 3.62 s |
+| awful_photo | 3.41 s | 4.66 s |
 
-_Runtime 39.3 s._
+_Runtime 70.2 s._
