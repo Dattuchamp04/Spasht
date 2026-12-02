@@ -44,7 +44,7 @@ Reading this honestly: letter confusions are always caught. Dropped decimals are
 | Input | p50 | p95 |
 | --- | --- | --- |
 | clean_pdf | 0.05 s | 0.09 s |
-| phone_photo | 4.99 s | 6.45 s |
-| awful_photo | 6.04 s | 6.32 s |
+| phone_photo | 5.25 s | 7.18 s |
+| awful_photo | 5.66 s | 6.4 s |
 
-_Runtime 108.3 s._
+_Runtime 113.1 s._

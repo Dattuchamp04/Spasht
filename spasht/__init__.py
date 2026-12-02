@@ -3,4 +3,4 @@
 Every number on screen is either a span in the user's own report, a value the user
 confirmed, or a labelled value from the cited Bharat Lab Glossary. Nothing else.
 """
-__version__ = "1.0.0"
+__version__ = "2.0.0"

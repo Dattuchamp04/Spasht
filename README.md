@@ -20,6 +20,19 @@ Full results and honest limits: [`eval/results.md`](eval/results.md). Reproduce:
 
 ---
 
+
+## Spasht 2.0
+
+| Piece | What it is | Where it runs |
+| --- | --- | --- |
+| `spasht/` | The engine: OCR readers, parser, three gates, templates in 8 languages, Smart Ask | everywhere |
+| `api/` | FastAPI backend (`/api/analyze`, `/ask`, `/confirm`, card, PDF, crops) | Hugging Face Spaces (Docker) |
+| `web/` | Next.js web app: report, Lab Visualizer, Smart Ask, Next steps, Health vault on the device | Vercel |
+| `app/` | Original Streamlit app | Streamlit Community Cloud |
+
+Deployment steps: [docs/DEPLOY.md](docs/DEPLOY.md). What other lab-report apps get wrong and how Spasht answers each:
+[docs/COMPETITORS.md](docs/COMPETITORS.md).
+
 ## Quick start
 
 **Windows** (PowerShell, from this folder):

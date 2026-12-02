@@ -29,6 +29,7 @@ class Answer:
     definition: Optional[dict] = None                # {title, text, source_name, source_url}
     quote: Optional[str] = None
     gate: str = ""
+    bullets: list = field(default_factory=list)       # one verified sentence per value, for lists
 
 
 # Everyday words people use for a whole group of tests ("my sugar", "ನನ್ನ ಸಕ್ಕರೆ", "मेरा कोलेस्ट्रॉल").
@@ -156,13 +157,13 @@ def _overview(question: str, record: Record, t: dict, lang: str) -> Optional[Ans
         return None
     g = load_glossary()
     shown = [l for l in record.labs if not l.needs_user_confirm]
-    texts, highlights = [], []
+    texts, bullets, highlights = [], [], []
     if out_q:
         out = [l for l in shown if l.flag in ("low", "high", "critical_low", "critical_high")]
         if out:
             texts.append(t["summary"]["some_out"].format(n_out=len(out)))
-            for l in out[:8]:
-                texts.append(lab_text(t, g.display_name(l.glossary_id, lang), l))
+            for l in out[:12]:
+                bullets.append(lab_text(t, g.display_name(l.glossary_id, lang), l))
                 highlights += [s for s in (l.value_span, l.range_span) if s]
         else:
             texts.append(t["summary"]["none_out"])
@@ -176,12 +177,13 @@ def _overview(question: str, record: Record, t: dict, lang: str) -> Optional[Ans
     if pending:
         texts.append(t["summary"]["pending"].format(n_pending=len(pending)))
     text = " ".join(texts)
-    res = verify(text, record)
-    if not res.ok:
-        record.log("verification", "rejected", f"overview withheld: {'; '.join(res.reasons)}")
-        return Answer("report", t["withheld"], gate="verification:rejected")
-    record.log("verification", "pass", f"overview answer verified ({len(res.numbers)} numbers checked)")
-    return Answer("report", text, highlights, gate="verification:pass")
+    for sent in [text, *bullets]:
+        res = verify(sent, record)
+        if not res.ok:
+            record.log("verification", "rejected", f"overview withheld: {'; '.join(res.reasons)}")
+            return Answer("report", t["withheld"], gate="verification:rejected")
+    record.log("verification", "pass", f"overview answer verified ({len(bullets) + 1} sentences)")
+    return Answer("report", text, highlights, gate="verification:pass", bullets=bullets)
 
 
 def _extractive(question: str, record: Record) -> Optional[tuple[int, int]]:

@@ -48,7 +48,7 @@ def test_overview_questions_get_a_grounded_list_and_how_to_questions_are_refused
     root = Path(__file__).resolve().parents[1]
     r = analyze_bytes((root / "samples/01_anaemia_cbc_july.pdf").read_bytes(), "x.pdf")
     bad = answer("what's bad in the report", r, "en")
-    assert bad.gate == "verification:pass" and "outside the range" in bad.text and "9.8" in bad.text
+    assert bad.gate == "verification:pass" and "outside the range" in bad.text and any("9.8" in b for b in bad.bullets)
     good = answer("what can u find good from this report", r, "en")
     assert good.gate == "verification:pass" and "within the range" in good.text
     assert answer("how to deal with occured negatives?", r, "en").gate == "router:advice"

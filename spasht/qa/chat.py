@@ -136,8 +136,8 @@ def chat(question: str, record: Record, lang: str = "en", explain: bool = True) 
         return reply
 
     base = answer(q, record, lang)
-    reply = ChatReply(base.intent, base.text, highlights=base.highlights, definition=base.definition,
-                      quote=base.quote, gate=base.gate)
+    reply = ChatReply(base.intent, base.text, bullets=list(base.bullets), highlights=base.highlights,
+                      definition=base.definition, quote=base.quote, gate=base.gate)
     if base.intent in router.REFUSING or base.intent == "critical_locked" or not explain:
         return reply
     expl, model = _explain(q, record, base, lang)
