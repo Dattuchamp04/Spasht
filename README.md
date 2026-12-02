@@ -74,9 +74,14 @@ unambiguous; short names such as MCH/MCV are never guessed) and garbled units ("
 clean-up contributed by Sridatta Khoday (`spasht/ingest/enhance.py`) is available as an extra reader
 (`SPASHT_SHADOWPROOF=1`); with RapidOCR 3 it no longer adds accuracy, so it is off by default.
 
-OCR.space is off unless you set `SPASHT_OCRSPACE_KEY` (environment variable or Streamlit secret; free key at
-ocr.space/ocrapi) **and** tick the box for that upload, because it sends the photo to OCR.space's servers. Its
-digits never appear on their own (it gives no confidence score): they only confirm another engine's reading.
+**Optional cloud AI readers: Google Gemini and Groq.** Set `GEMINI_API_KEY` and/or `GROQ_API_KEY` (and
+`SPASHT_OCRSPACE_KEY` for OCR.space) as environment variables or Streamlit secrets, and a checkbox appears on the
+upload screen. When ticked, Gemini (default `gemini-4-neon`, falling back to `gemini-3.8-flash`) and Groq (default
+`qwen/qwen3.8-27b`, falling back to Llama 4 Scout) read the lab table from a copy of the photo with names, phone
+numbers and IDs **painted over first**. They are voters, never authors: their digits can confirm a local reading
+(then it is shown without asking) but can never put a number on screen alone or overturn a confident local
+reading. A model that misreads or invents a value can at most send that row to the Confirm screen.
+Override the models with `SPASHT_GEMINI_MODEL` / `SPASHT_GROQ_MODEL`.
 
 **Record-to-Language rendering.** Everyone else translates an English summary into Kannada, and clinical English is exactly where machine translation drops negations and moves decimals. Spasht never generates English first. Each language is rendered straight from the verified record by its own templates, so **the Kannada is exactly as faithful as the English — by construction**. Adding Tamil is a 120-line text file, not a project.
 

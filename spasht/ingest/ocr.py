@@ -122,44 +122,65 @@ def ocr_image(img: Image.Image) -> tuple[str, list, str, Image.Image]:
 
 
 def read_photo(img: Image.Image, cloud: bool = False) -> list[dict]:
-    """Independent reads of one photo, run in parallel. The first is the main read.
+    """Independent reads of one photo. The first is the main read.
 
-    Main reader: RapidOCR 3 (PP-OCRv4) - the most accurate engine on Indian report photos in our tests.
-    Second opinion: Tesseract (also reads Kannada/Hindi). A digit both engines agree on is shown directly.
-    Optional: OCR.space (cloud, opt-in) and RapidOCR on the shadow-proof clean-up (SPASHT_SHADOWPROOF=1).
+    Local (always, in parallel): RapidOCR 3 (PP-OCRv4), the most accurate engine in our tests, then Tesseract
+    as a second opinion (it also reads Kannada/Hindi). SPASHT_SHADOWPROOF=1 adds RapidOCR on the shadow-proof
+    clean-up.
+    Cloud (only when `cloud` is True and a key is set): Gemini, Groq and OCR.space, run in parallel on a copy of
+    the photo with personal details blacked out. They are votes that can confirm a local reading, never sole
+    authors of a number (see vision_llm.py).
     Each read is {"text", "spans", "engine", "image"}; a span's page index says which image its box is on.
-    SPASHT_OCR=single|rapid|indic gives one read, as before.
+    SPASHT_OCR=single|rapid|indic gives one local read, as before.
     """
-    from concurrent.futures import ThreadPoolExecutor
-    from . import enhance as enh, ocrspace
+    from . import enhance as enh, ocrspace, vision_llm as ai
     want = os.environ.get("SPASHT_OCR", "auto")
     if want != "auto":
         t, sp, eng, used = ocr_image(img)
-        return [{"text": t, "spans": sp, "engine": eng, "image": used}]
-    pre = preprocess(img)
-    jobs = []
-    if rapidocr_available():
-        jobs.append((lambda: _rapidocr(pre), pre))
-    if tesseract_available():
-        jobs.append((lambda: _tesseract(pre), pre))
-    if os.environ.get("SPASHT_SHADOWPROOF") == "1" and rapidocr_available() and enh.available():
-        clean = enh.enhance(img)
-        jobs.append((lambda: _clean_tag(_rapidocr(clean)), clean))
-    if cloud and ocrspace.available():
-        jobs.append((lambda: ocrspace.read(pre), pre))
+        reads = [{"text": t, "spans": sp, "engine": eng, "image": used}]
+    else:
+        pre = preprocess(img)
+        jobs = []
+        if rapidocr_available():
+            jobs.append((lambda: _rapidocr(pre), pre))
+        if tesseract_available():
+            jobs.append((lambda: _tesseract(pre), pre))
+        if os.environ.get("SPASHT_SHADOWPROOF") == "1" and rapidocr_available() and enh.available():
+            clean = enh.enhance(img)
+            jobs.append((lambda: _clean_tag(_rapidocr(clean)), clean))
+        if not jobs:
+            raise OCRUnavailable("No OCR engine found. Run: pip install rapidocr onnxruntime")
+        reads = _run_parallel(jobs)
+        if not reads:
+            raise OCRUnavailable("Every OCR reader failed on this photo")
+    if cloud:
+        main = reads[0]
+        safe = ai.redact(main["image"], main["text"], main["spans"])   # names/phones/IDs painted over
+        cjobs = []
+        if ai.gemini_available():
+            cjobs.append((lambda: ai.read_gemini(safe), main["image"]))
+        if ai.groq_available():
+            cjobs.append((lambda: ai.read_groq(safe), main["image"]))
+        if ocrspace.available():
+            cjobs.append((lambda: ocrspace.read(safe), main["image"]))
+        reads += _run_parallel(cjobs, first_page=0, known=[r["image"] for r in reads])
+    return reads
+
+
+def _run_parallel(jobs, first_page: int = 0, known: list | None = None) -> list[dict]:
+    """Run reader jobs [(fn, image)] in parallel. One reader failing never stops the others."""
+    from concurrent.futures import ThreadPoolExecutor
     if not jobs:
-        raise OCRUnavailable("No OCR engine found. Run: pip install rapidocr onnxruntime")
+        return []
     outs = []
     with ThreadPoolExecutor(max_workers=len(jobs)) as ex:
         futs = [ex.submit(fn) for fn, _ in jobs]
         for (_, im), f in zip(jobs, futs):
             try:
                 outs.append((f.result(), im))
-            except Exception as e:          # one reader failing never stops the others
-                print(f"[spasht] an OCR reader failed: {type(e).__name__}: {e}")
-    if not outs:
-        raise OCRUnavailable("Every OCR reader failed on this photo")
-    pages: list = []
+            except Exception as e:
+                print(f"[spasht] an OCR reader failed: {type(e).__name__}: {str(e)[:200]}")
+    pages: list = list(known or [])
     reads = []
     for (t, sp, eng), im in outs:
         if not any(im is p for p in pages):

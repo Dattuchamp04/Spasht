@@ -20,7 +20,8 @@ QUALITY_LOW_FRACTION_MAX = 0.30
 
 
 ENGINE_NAMES = {"tesseract": "Tesseract", "rapidocr": "RapidOCR", "rapidocr+shadowproof": "RapidOCR (shadow-proof)",
-                "ocrspace": "OCR.space"}
+                "ocrspace": "OCR.space", "gemini": "Google Gemini", "groq": "Groq"}
+CLOUD_VOTERS = ("ocrspace", "gemini", "groq")   # no confidence of their own: votes, never sole authors
 
 
 def _family(engine: str) -> str:
@@ -61,7 +62,7 @@ def _merge_reads(doc: ing.Ingested, g) -> tuple[ing.Ingested, dict]:
         cands = [(i, labs[gid]) for i, labs in enumerate(parsed) if i and gid in labs]
         # prefer digits a second engine confirms, then a reader that gives real confidence scores
         i, l = min(cands, key=lambda c: (round(c[1].value, 4) not in ok,
-                                         _family(reads[c[0]]["engine"]) == "ocrspace", c[0]))
+                                         _family(reads[c[0]]["engine"]) in CLOUD_VOTERS, c[0]))
         rd = reads[i]
         a, b = l.line_span
         off = len(text) + 1

@@ -84,7 +84,7 @@ ui:
   reason_low_ocr_confidence: "The photo is unclear here"
   reason_readers_disagree: "Our OCR readers saw different numbers here (another reading: {other})"
   cross_checked_note: "Read exactly the same by two different OCR engines, so we did not ask about them: {n}"
-  cloud_ocr_label: "Also read photos with OCR.space (more accurate; sends the photo to OCR.space's servers)"
+  cloud_ocr_label: "Also read photos with cloud AI ({names}). More accurate; names, phone numbers and IDs are blacked out before upload."
   sex_q: "Your report has different ranges for men and women. Which applies to you?"
   male: "Male"
   female: "Female"

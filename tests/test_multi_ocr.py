@@ -1,6 +1,8 @@
 """Several OCR readers on one photo: agreement, disagreement, gap-filling, and the OCR.space adapter."""
 from pathlib import Path
 
+from PIL import Image
+
 from spasht import ingest as ing
 from spasht.ingest import ocrspace
 from spasht.pipeline import analyze_ingested, analyze_bytes
@@ -107,3 +109,61 @@ def test_trinity_style_subject_borrowed_from_the_second_reader():
     r = analyze_ingested(_doc(main, other))
     assert (r.subject.age_years, r.subject.sex) == (76, "female")
     assert "XYZ" not in r.text                     # only the age/sex snippet is borrowed, never the name line
+
+
+# ---------------------------------------------------------------- cloud AI readers (Gemini / Groq), mocked
+def _fake_post(payload_text):
+    import json as _j
+
+    def post(url, body, headers):
+        if "googleapis" in url:
+            return {"candidates": [{"content": {"parts": [{"text": payload_text}]}}]}
+        return {"choices": [{"message": {"content": payload_text}}]}
+    return post
+
+
+def test_gemini_and_groq_rows_become_votes(monkeypatch):
+    from spasht.ingest import vision_llm as ai
+    rows = '{"rows":[{"test":"HEMOGLOBIN","value":"11.5","unit":"g/dl","range":"11.0-16.0"},' \
+           '{"test":"Patient","value":"","unit":"","range":""}]}'
+    monkeypatch.setattr(ai, "_post_json", _fake_post(rows))
+    monkeypatch.setenv("GEMINI_API_KEY", "x")
+    monkeypatch.setenv("GROQ_API_KEY", "y")
+    for fn, fam in ((ai.read_gemini, "gemini"), (ai.read_groq, "groq")):
+        text, spans, eng = fn(Image.new("RGB", (100, 100), "white"))
+        assert text == "HEMOGLOBIN  11.5  g/dl  11.0-16.0" and eng.startswith(fam + ":")
+        assert all(s[2] == ai.VOTE_CONFIDENCE for s in spans)
+
+
+def test_ai_vote_confirms_an_unsure_local_reading_but_never_authors_one():
+    from spasht.ingest import vision_llm as ai
+    main = _read(ROWS, 0.55, "rapidocr")                        # unsure local read
+    t, sp, eng = ai.rows_to_read([{"test": "Haemoglobin", "value": "11.5", "unit": "g/dL", "range": "12.0 - 15.0"},
+                                  {"test": "Potassium", "value": "4.1", "unit": "mmol/L", "range": "3.5-5.1"}],
+                                 "gemini:test")
+    r = analyze_ingested(_doc(main, {"text": t, "spans": sp, "engine": eng, "image": None}))
+    hb = next(l for l in r.labs if l.glossary_id == "hb")
+    assert hb.cross_checked and not hb.needs_user_confirm      # Gemini agreed with RapidOCR: shown
+    k = next(l for l in r.labs if l.glossary_id == "k")
+    assert k.needs_user_confirm                                # only the model saw it: you check it
+    assert "Google Gemini" in r.ocr_readers
+
+
+def test_ai_disagreement_cannot_overturn_a_confident_local_reading():
+    from spasht.ingest import vision_llm as ai
+    main = _read(ROWS, 0.95, "rapidocr")
+    t, sp, eng = ai.rows_to_read([{"test": "Haemoglobin", "value": "17.5", "unit": "g/dL"}], "groq:test")
+    r = analyze_ingested(_doc(main, {"text": t, "spans": sp, "engine": eng, "image": None}))
+    hb = next(l for l in r.labs if l.glossary_id == "hb")
+    assert hb.value == 11.5 and not hb.needs_user_confirm
+
+
+def test_photo_is_redacted_before_any_cloud_upload():
+    from spasht.ingest import vision_llm as ai
+    img = Image.new("RGB", (400, 60), "white")
+    text = "Name : Ramesh Kumar\nHb 11.5"
+    spans = [(0, 4, .9, 0, (0, 0, 40, 20)), (7, 13, .9, 0, (60, 0, 60, 20)), (14, 19, .9, 0, (130, 0, 50, 20)),
+             (20, 22, .9, 0, (200, 0, 20, 20)), (23, 27, .9, 0, (230, 0, 40, 20))]
+    out = ai.redact(img, text, spans)
+    assert out.getpixel((90, 10)) == (0, 0, 0)        # the name is painted over
+    assert out.getpixel((250, 10)) == (255, 255, 255) # the value is not

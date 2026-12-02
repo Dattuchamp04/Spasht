@@ -26,7 +26,7 @@ from spasht.share.card import make_card  # noqa: E402
 from spasht.share.onepager import make_onepager  # noqa: E402
 from spasht.trends import compare  # noqa: E402
 from spasht.ingest.ocr import OCRUnavailable  # noqa: E402
-from spasht.ingest import ocrspace  # noqa: E402
+from spasht.ingest import ocrspace, vision_llm  # noqa: E402
 
 SAMPLES = ROOT / "samples"
 LANGS = {"kn": "ಕನ್ನಡ", "hi": "हिन्दी", "en": "English"}
@@ -188,17 +188,25 @@ def screen_lang():
 
 
 # ------------------------------------------------------------------ screen 1: capture
-def _load_ocrspace_key():
-    """OCR.space key from env or Streamlit secrets (SPASHT_OCRSPACE_KEY). Never shown in the UI."""
+def _load_cloud_keys():
+    """Cloud reader keys from env or Streamlit secrets. Never shown in the UI."""
     import os
-    if not os.environ.get("SPASHT_OCRSPACE_KEY"):
-        try:
-            os.environ["SPASHT_OCRSPACE_KEY"] = str(st.secrets.get("SPASHT_OCRSPACE_KEY", ""))
-        except Exception:
-            pass
+    for name in ("GEMINI_API_KEY", "GROQ_API_KEY", "SPASHT_OCRSPACE_KEY"):
+        if not os.environ.get(name):
+            try:
+                v = st.secrets.get(name, "")
+                if v:
+                    os.environ[name] = str(v)
+            except Exception:
+                pass
 
 
-_load_ocrspace_key()
+def cloud_readers() -> list[str]:
+    return [n for n, ok in (("Gemini", vision_llm.gemini_available()), ("Groq", vision_llm.groq_available()),
+                            ("OCR.space", ocrspace.available())) if ok]
+
+
+_load_cloud_keys()
 
 
 def run_analysis(kind, payload, name=""):
@@ -257,8 +265,8 @@ def screen_capture():
         payload = ("text", txt, "")
     elif pick != "—":
         payload = ("bytes", (SAMPLES / pick).read_bytes(), pick)
-    if ocrspace.available():            # opt-in: only offered when a key is configured
-        st.checkbox("☁ " + U["cloud_ocr_label"], key="cloud_ocr")
+    if cloud_readers():                 # opt-in: only offered when a key is configured
+        st.checkbox("☁ " + U["cloud_ocr_label"].format(names=", ".join(cloud_readers())), key="cloud_ocr")
     ack = st.checkbox(U["ack"])
     if st.button(U["analyze"], type="primary", disabled=not (payload and ack), width="stretch"):
         r = run_analysis(*payload)
