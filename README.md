@@ -1,6 +1,8 @@
 # Spasht · ಸ್ಪಷ್ಟ · स्पष्ट
 
-**Point your phone at any Indian lab report. Get it back in Kannada, Hindi or English — every sentence traceable to a line on your own slip, and nothing invented.**
+**▶ Try it live: [spasht-app.vercel.app](https://spasht-app.vercel.app)** · API: [dattuchamp04-spasht-api.hf.space/docs](https://dattuchamp04-spasht-api.hf.space/docs)
+
+**Point your phone at any Indian lab report. Get it back in English, Hindi, Kannada, Tamil, Telugu, Malayalam, Bengali or Gujarati — every sentence traceable to a line on your own slip, and nothing invented.**
 
 Not because a model behaved. Because no path to the screen can carry a number that isn't in your report.
 
@@ -26,8 +28,8 @@ Full results and honest limits: [`eval/results.md`](eval/results.md). Reproduce:
 | Piece | What it is | Where it runs |
 | --- | --- | --- |
 | `spasht/` | The engine: OCR readers, parser, three gates, templates in 8 languages, Smart Ask | everywhere |
-| `api/` | FastAPI backend (`/api/analyze`, `/ask`, `/confirm`, card, PDF, crops) | Hugging Face Spaces (Docker) |
-| `web/` | Next.js web app: report, Lab Visualizer, Smart Ask, Next steps, Health vault on the device | Vercel |
+| `api/` | FastAPI backend (`/api/analyze`, `/ask`, `/confirm`, card, PDF, crops) | [Hugging Face Space](https://huggingface.co/spaces/Dattuchamp04/spasht-api) (free) |
+| `web/` | Next.js web app: report, Lab Visualizer, Smart Ask, Next steps, Health vault on the device | [Vercel](https://spasht-app.vercel.app) |
 | `app/` | Original Streamlit app | Streamlit Community Cloud |
 
 Deployment steps: [docs/DEPLOY.md](docs/DEPLOY.md). What other lab-report apps get wrong and how Spasht answers each:
