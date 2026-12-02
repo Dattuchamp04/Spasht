@@ -3,19 +3,21 @@
 Two pieces: the **API** (Python, FastAPI, does the reading and checking) and the **web app** (Next.js).
 The Streamlit app in `app/` still works on its own and is kept as the quick demo.
 
-## 1. API on Hugging Face Spaces (free: 2 vCPU, 16 GB RAM)
+## 1. API on Hugging Face Spaces (free: CPU Basic, 2 vCPU, 16 GB RAM)
 
-1. Create a Space at https://huggingface.co/new-space: SDK **Docker**, template **Blank**, hardware **CPU basic (free)**.
-2. In the Space's **Files** tab add two files, copied from this repo:
-   - `deploy/hf/README.md` → `README.md` (replace the generated one)
-   - `deploy/hf/Dockerfile` → `Dockerfile`
+Docker Spaces now need billing, so the free route uses the **Gradio** SDK, which simply runs `python app.py`.
 
-   The Dockerfile clones this GitHub repo at build time, so no token is needed.
-   To ship a new version later: Space **Settings → Factory rebuild**.
-3. In the Space's **Settings → Variables and secrets** add (all optional):
-   - `GEMINI_API_KEY` (AI explanations in Ask, Gemini photo reader)
-   - `SPASHT_CORS_ORIGINS` = your Vercel URL, e.g. `https://spasht.vercel.app`
+1. https://huggingface.co/new-space → name `spasht-api`, SDK **Gradio**, template **Blank**, hardware **CPU Basic (free)**, **Public**.
+2. In the Space's **Files** tab, replace or add the four files from `deploy/hf-space/`:
+   `README.md`, `app.py`, `requirements.txt`, `packages.txt`.
+   `app.py` clones this GitHub repo each time the Space starts, so no token is needed and
+   **Restart Space** ships the newest `main`.
+3. In **Settings → Variables and secrets** add (all optional):
+   - secret `GEMINI_API_KEY` (AI explanations in Ask, Gemini photo reader)
+   - variable `SPASHT_CORS_ORIGINS` = your Vercel URL, e.g. `https://spasht.vercel.app`
 4. When it says **Running**, open `https://<you>-spasht-api.hf.space/api/health`.
+
+The `Dockerfile` (repo root, and `deploy/hf/`) still works on any container host: Render, Railway, Fly.io, or a paid Docker Space.
 
 Later, to run Surya OCR: switch the Space hardware to a GPU, install `requirements-models.txt`, set `SPASHT_SURYA=1`.
 
