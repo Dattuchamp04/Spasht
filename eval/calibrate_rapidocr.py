@@ -1,6 +1,6 @@
 """Calibrate RapidOCR confidence on the evalset photos: for each extracted value, its raw score vs whether it
 matches the gold label. Pick the score at which no wrong value would be shown unconfirmed.
-Run: SPASHT_OCR=rapid SPASHT_RAPID_CAL=0.80 python eval/calibrate_rapidocr.py   (0.80 = raw scores, unscaled)"""
+Run: SPASHT_OCR=single SPASHT_RAPID_CAL=0.80 python eval/calibrate_rapidocr.py   (0.80 = raw scores, unscaled)"""
 import json, statistics, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]

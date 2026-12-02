@@ -88,19 +88,20 @@ def tesseract_available() -> bool:
 
 @lru_cache(maxsize=1)
 def rapidocr_available() -> bool:
-    try:
-        from rapidocr_onnxruntime import RapidOCR  # noqa: F401
-        return True
-    except Exception:
-        return False
+    for mod in ("rapidocr", "rapidocr_onnxruntime"):
+        try:
+            __import__(mod)
+            return True
+        except Exception:
+            continue
+    return False
 
 
 def ocr_image(img: Image.Image) -> tuple[str, list, str, Image.Image]:
     """Returns (text, word spans [(start, end, conf, page, box)], engine, the image the boxes refer to).
 
-    Engine order: Indic-OCR if asked for -> Tesseract (reads Kannada/Hindi labels too) -> RapidOCR
-    (pip-installed, needs nothing else on the machine) -> OCRUnavailable.
-    SPASHT_OCR=rapid forces RapidOCR.
+    Engine order: Indic-OCR if asked for -> RapidOCR (most accurate, pip-installed) -> Tesseract -> OCRUnavailable.
+    SPASHT_OCR=tesseract forces Tesseract.
     """
     want = os.environ.get("SPASHT_OCR", "auto")
     if want == "indic":
@@ -111,21 +112,22 @@ def ocr_image(img: Image.Image) -> tuple[str, list, str, Image.Image]:
         except Exception as ex:  # fall back, but say so
             print(f"[spasht] Indic-OCR unavailable ({ex}); falling back")
     pre = preprocess(img)
-    if want != "rapid" and tesseract_available():
-        t, sp, eng = _tesseract(pre)
-        return t, sp, eng, pre
-    if rapidocr_available():
+    if want != "tesseract" and rapidocr_available():     # the most accurate engine on report photos
         t, sp, eng = _rapidocr(pre)
         return t, sp, eng, pre
-    raise OCRUnavailable("No OCR engine found. Install Tesseract, or run: pip install rapidocr-onnxruntime")
+    if tesseract_available():
+        t, sp, eng = _tesseract(pre)
+        return t, sp, eng, pre
+    raise OCRUnavailable("No OCR engine found. Run: pip install rapidocr onnxruntime")
 
 
 def read_photo(img: Image.Image, cloud: bool = False) -> list[dict]:
     """Independent reads of one photo, run in parallel. The first is the main read.
 
-    Readers: Tesseract (reads Kannada/Hindi too) on the standard clean-up; RapidOCR on the shadow-proof
-    clean-up; OCR.space (cloud) when `cloud` is True and a key is set. Each read is
-    {"text", "spans", "engine", "image"}; a span's page index says which image its box belongs to.
+    Main reader: RapidOCR 3 (PP-OCRv4) - the most accurate engine on Indian report photos in our tests.
+    Second opinion: Tesseract (also reads Kannada/Hindi). A digit both engines agree on is shown directly.
+    Optional: OCR.space (cloud, opt-in) and RapidOCR on the shadow-proof clean-up (SPASHT_SHADOWPROOF=1).
+    Each read is {"text", "spans", "engine", "image"}; a span's page index says which image its box is on.
     SPASHT_OCR=single|rapid|indic gives one read, as before.
     """
     from concurrent.futures import ThreadPoolExecutor
@@ -136,18 +138,17 @@ def read_photo(img: Image.Image, cloud: bool = False) -> list[dict]:
         return [{"text": t, "spans": sp, "engine": eng, "image": used}]
     pre = preprocess(img)
     jobs = []
-    have_tess, have_rapid = tesseract_available(), rapidocr_available()
-    if have_tess:
-        jobs.append((lambda: _tesseract(pre), pre))
-    elif have_rapid:                     # no Tesseract: RapidOCR on the standard image leads (it is calibrated)
+    if rapidocr_available():
         jobs.append((lambda: _rapidocr(pre), pre))
-    if have_rapid and enh.available():   # RapidOCR on the shadow-proof image
+    if tesseract_available():
+        jobs.append((lambda: _tesseract(pre), pre))
+    if os.environ.get("SPASHT_SHADOWPROOF") == "1" and rapidocr_available() and enh.available():
         clean = enh.enhance(img)
         jobs.append((lambda: _clean_tag(_rapidocr(clean)), clean))
     if cloud and ocrspace.available():
         jobs.append((lambda: ocrspace.read(pre), pre))
     if not jobs:
-        raise OCRUnavailable("No OCR engine found. Install Tesseract, or run: pip install rapidocr-onnxruntime")
+        raise OCRUnavailable("No OCR engine found. Run: pip install rapidocr onnxruntime")
     outs = []
     with ThreadPoolExecutor(max_workers=len(jobs)) as ex:
         futs = [ex.submit(fn) for fn, _ in jobs]
@@ -174,9 +175,11 @@ def _clean_tag(res):
     return t, sp, eng + "+shadowproof"
 
 
-# RapidOCR scores run lower than Tesseract's. Scores are rescaled so that RAPID_CONF_AT_THRESHOLD lands on
-# the shared 0.80 threshold (calibrated on evalset photos: see eval/calibrate_rapidocr.py).
-RAPID_CONF_AT_THRESHOLD = float(os.environ.get("SPASHT_RAPID_CAL", "0.85"))
+# RapidOCR scores are rescaled so that RAPID_CONF_AT_THRESHOLD lands on the shared 0.80 threshold.
+# Calibrated on the 20 evalset photos with RapidOCR 3 (eval/calibrate_rapidocr.py): the only wrong value
+# scored 0.965, so on its own RapidOCR must score >= 0.97 to skip the Confirm screen. Agreement with
+# Tesseract clears a lower score.
+RAPID_CONF_AT_THRESHOLD = float(os.environ.get("SPASHT_RAPID_CAL", "0.97"))
 _CAMEL = re.compile(r"[A-Za-zµμ]{5,}")
 
 
@@ -192,14 +195,36 @@ def _split_glued(text: str) -> str:
 
 @lru_cache(maxsize=1)
 def _rapid_engine():
-    from rapidocr_onnxruntime import RapidOCR
-    return RapidOCR()
+    """RapidOCR 3 (PP-OCRv4 models) when installed - it reads Indian report photos far better than the older
+    rapidocr-onnxruntime package, which stays as a fallback. No angle classifier: on report rows it flipped
+    lines upside down ("EOSINOPHILS" -> "SIHEONISOG")."""
+    try:
+        from rapidocr import RapidOCR
+        eng = RapidOCR(params={"Global.use_cls": False, "Global.text_score": 0.3, "Det.box_thresh": 0.3,
+                               "Global.log_level": "error"})
+
+        def run(arr):
+            out = eng(arr)
+            if out is None or out.boxes is None:
+                return []
+            return [(b.tolist(), t, float(sc)) for b, t, sc in zip(out.boxes, out.txts, out.scores)]
+        run.version = 3
+        return run
+    except ImportError:
+        from rapidocr_onnxruntime import RapidOCR as OldRapidOCR
+        old = OldRapidOCR(use_angle_cls=False)
+
+        def run_old(arr):
+            res, _ = old(arr, text_score=0.3, box_thresh=0.3)   # keep faint short cells ("71", "01")
+            return res or []
+        run_old.version = 1
+        return run_old
 
 
 def _rapidocr(img: Image.Image) -> tuple[str, list, str]:
-    res, _ = _rapid_engine()(np.asarray(img.convert("RGB")))
+    res = _rapid_engine()(np.asarray(img.convert("RGB")))
     items = []
-    for box, text, score in res or []:
+    for box, text, score in res:
         xs, ys = [p[0] for p in box], [p[1] for p in box]
         l, t, r, b = min(xs), min(ys), max(xs), max(ys)
         items.append({"x": l, "yc": (t + b) / 2, "h": b - t, "box": (int(l), int(t), int(r - l), int(b - t)),
@@ -237,6 +262,16 @@ def _tesseract(img: Image.Image) -> tuple[str, list[tuple[int, int, float]], str
     langs = tesseract_langs()
     d = pytesseract.image_to_data(img, lang=langs, config="--psm 6 --oem 1",
                                   output_type=pytesseract.Output.DICT)
+    if langs != "eng" and "eng" in langs.split("+"):
+        # English-only page? The Hindi/Kannada models then invent Indic digits inside English rows
+        # ("0-1" -> "0७1"), so read it again with English alone.
+        sure = "".join(w for w, c in zip(d["text"], d["conf"]) if float(c) >= 60)   # ignore noise "words"
+        indic = len(re.findall(r"[\u0900-\u097F\u0C80-\u0CFF]", sure))
+        latin = len(re.findall(r"[A-Za-z]", sure))
+        if indic < 0.03 * max(1, indic + latin):
+            langs = "eng"
+            d = pytesseract.image_to_data(img, lang=langs, config="--psm 6 --oem 1",
+                                          output_type=pytesseract.Output.DICT)
     lines: dict[tuple, list[tuple[int, str, float]]] = {}
     for i, w in enumerate(d["text"]):
         if not w or not w.strip():

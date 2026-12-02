@@ -17,6 +17,7 @@ import yaml
 
 from ..gates import verify
 from ..glossary import load as load_glossary, ROOT
+from ..textutil import display_num
 from ..record import Record, LabResult, OUT_OF_RANGE, CRITICAL_FLAGS, FLAG_UNKNOWN
 
 TPL_DIR = Path(__file__).resolve().parent / "templates"
@@ -130,7 +131,7 @@ def _range_sentence(t: dict, lab: LabResult) -> str:
 
 
 def lab_text(t: dict, name: str, lab: LabResult) -> str:
-    v = t["lab"]["value"].format(test=name, value=lab.value_text, unit=lab.unit).replace(" .", ".").replace("  ", " ")
+    v = t["lab"]["value"].format(test=name, value=display_num(lab.value_text), unit=lab.unit).replace(" .", ".").replace("  ", " ")
     parts = [v, _range_sentence(t, lab)]
     if lab.flag != FLAG_UNKNOWN:
         parts.append(t["lab"][f"verdict_{lab.flag}"])
@@ -139,11 +140,11 @@ def lab_text(t: dict, name: str, lab: LabResult) -> str:
 
 def range_display(t: dict, lab: LabResult) -> str:
     if lab.ref_kind == "both":
-        return f"{lab.ref_low_text} – {lab.ref_high_text}"
+        return f"{display_num(lab.ref_low_text)} – {display_num(lab.ref_high_text)}"
     if lab.ref_kind == "upper":
-        return f"< {lab.ref_high_text}"
+        return f"< {display_num(lab.ref_high_text)}"
     if lab.ref_kind == "lower":
-        return f"> {lab.ref_low_text}"
+        return f"> {display_num(lab.ref_low_text)}"
     return "—"
 
 
@@ -162,9 +163,9 @@ def render(record: Record, lang: str = "en") -> Rendered:
     for i, lab in shown:
         name = g.display_name(lab.glossary_id, lang)
         out.lab_sentences[i] = [em.emit(lab_text(t, name, lab), "lab", _refs(lab), i)]
-        row_text = f"{name} {lab.value_text} {lab.unit} {range_display(t, lab)}"
+        row_text = f"{name} {display_num(lab.value_text)} {lab.unit} {range_display(t, lab)}"
         ok = em.emit(row_text, "table_row", _refs(lab), i).ok
-        out.lab_rows.append(LabRow(i, name, lab.value_text if ok else "—", lab.unit if ok else "",
+        out.lab_rows.append(LabRow(i, name, display_num(lab.value_text) if ok else "—", lab.unit if ok else "",
                                    range_display(t, lab) if ok else "—", lab.ref_source == "glossary_default",
                                    lab.flag, t["flags"][lab.flag], ARROWS[lab.flag], _refs(lab), ok))
 
@@ -174,7 +175,7 @@ def render(record: Record, lang: str = "en") -> Rendered:
         out.critical.append(Sentence(t["critical"]["title"], "critical_title"))
         for i, lab in crit:
             name = g.display_name(lab.glossary_id, lang)
-            out.critical.append(em.emit(t["critical"]["body"].format(test=name, value=lab.value_text, unit=lab.unit)
+            out.critical.append(em.emit(t["critical"]["body"].format(test=name, value=display_num(lab.value_text), unit=lab.unit)
                                         .replace(" .", "."), "critical", _refs(lab), i))
         out.critical.append(em.emit(t["critical"]["emergency"], "critical"))
     else:
@@ -197,7 +198,7 @@ def render(record: Record, lang: str = "en") -> Rendered:
             for i, lab in flagged[:4]:
                 name = g.display_name(lab.glossary_id, lang)
                 out.ask_doctor.append(em.emit(t["ask_doctor"]["flagged"].format(
-                    test=name, value=lab.value_text, unit=lab.unit).replace(" .", "."), "ask_doctor", _refs(lab), i))
+                    test=name, value=display_num(lab.value_text), unit=lab.unit).replace(" .", "."), "ask_doctor", _refs(lab), i))
             out.ask_doctor.append(em.emit(t["ask_doctor"]["general_1"], "ask_doctor"))
             out.ask_doctor.append(em.emit(t["ask_doctor"]["general_2"], "ask_doctor"))
     if record.pending_confirmation:

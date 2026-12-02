@@ -86,6 +86,9 @@
     "rbc count",
     "rbc",
     "red blood cell count",
+    "red blood cells",
+    "red blood cells (rbc)",
+    "red cells",
     "total rbc count",
     "red cell count",
     "erythrocyte count",
@@ -529,7 +532,8 @@
    "aliases": [
     "eosinophils",
     "eosinophil",
-    "eosinophils %"
+    "eosinophils %",
+    "eosinophiles"
    ],
    "canonical_unit": "%",
    "units": {
@@ -568,7 +572,8 @@
    "aliases": [
     "basophils",
     "basophil",
-    "basophils %"
+    "basophils %",
+    "basophiles"
    ],
    "canonical_unit": "%",
    "units": {

@@ -13,7 +13,7 @@ from typing import Iterable
 
 from ..glossary import load as load_glossary
 from ..record import Record, OUT_OF_RANGE, FLAG_LOW, FLAG_HIGH, CRITICAL_FLAGS
-from ..textutil import ascii_digits, LETTER
+from ..textutil import ascii_digits, LETTER, GROUPED
 from ..units import norm_unit
 
 # Emergency numbers (India ambulance 108, emergency 112) are the only numbers a
@@ -22,7 +22,7 @@ from ..units import norm_unit
 SAFE_CONSTANTS = {108.0, 112.0}
 
 # A number counts unless it is glued to a preceding letter (HbA1c, T3, B12, ಎಚ್‌ಬಿಎ1ಸಿ).
-_NUM = re.compile(rf"(?<![{LETTER}\d.,^])\d{{1,3}}(?:,\d{{2,3}})+(?:\.\d+)?|(?<![{LETTER}\d.,^])\d+(?:\.\d+)?")
+_NUM = re.compile(rf"(?<![{LETTER}\d.,^])(?:{GROUPED})(?![\d])|(?<![{LETTER}\d.,^])\d+(?:\.\d+)?")
 
 
 @dataclass

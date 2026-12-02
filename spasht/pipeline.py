@@ -8,7 +8,7 @@ from typing import Optional
 from . import ingest as ing
 from .extract.entities import find_entities
 from .extract.injection import find_injection_lines
-from .extract.labs import parse_labs, assess
+from .extract.labs import OCR_CONF_THRESHOLD, parse_labs, assess
 from .extract.pii import mask_pii
 from .extract.subject import extract_subject, extract_report_date
 from .gates import enforce_extraction
@@ -44,11 +44,12 @@ def _merge_reads(doc: ing.Ingested, g) -> tuple[ing.Ingested, dict]:
     votes: dict[str, list] = {}
     for rd, labs in zip(reads, parsed):
         for gid, l in labs.items():
-            votes.setdefault(gid, []).append((_family(rd["engine"]), round(l.value, 4), l.value_text))
+            votes.setdefault(gid, []).append((_family(rd["engine"]), round(l.value, 4), l.value_text,
+                                              l.ocr_confidence))
 
     def agreed(gid: str) -> set:
         fams: dict[float, set] = {}
-        for fam, v, _ in votes.get(gid, []):
+        for fam, v, _, _ in votes.get(gid, []):
             fams.setdefault(v, set()).add(fam)
         return {v for v, f in fams.items() if len(f) >= 2}
 
@@ -67,6 +68,20 @@ def _merge_reads(doc: ing.Ingested, g) -> tuple[ing.Ingested, dict]:
         text += "\n" + rd["text"][a:b]
         spans += [(w[0] - a + off, w[1] - a + off) + tuple(w[2:]) for w in rd["spans"] if w[0] >= a and w[1] <= b]
         added.append(gid)
+    # age / sex / report date the main reader missed: borrow just the matching snippet from another reader
+    from .extract.subject import evidence
+    have = evidence(doc.text)
+    for rd in reads[1:]:
+        for key, snip in evidence(rd["text"]).items():
+            if key in have or snip in text:
+                have.setdefault(key, snip)
+                continue
+            a = rd["text"].find(snip)
+            off = len(text) + 1
+            text += "\n" + snip
+            spans += [(w[0] - a + off, w[1] - a + off) + tuple(w[2:]) for w in rd["spans"]
+                      if w[0] >= a and w[1] <= a + len(snip)]
+            have[key] = snip
     merged = ing.Ingested(text, spans, doc.source_kind, doc.ocr_engine, doc.images)
     return merged, {"votes": votes, "agreed": {gid: agreed(gid) for gid in votes}, "added": added,
                     "engines": [rd["engine"].split(":")[0] for rd in reads]}
@@ -104,7 +119,10 @@ def analyze_ingested(doc: ing.Ingested, report_id: Optional[str] = None) -> Reco
         for lab in r.labs:
             v = round(lab.value, 4)
             lab.cross_checked = v in multi["agreed"].get(lab.glossary_id, set())
-            others = sorted({t for _, ov, t in multi["votes"].get(lab.glossary_id, []) if ov != v})
+            # A confident reading is not overturned by another engine's unsure one ("43.5" at low confidence).
+            sure = lab.ocr_confidence >= OCR_CONF_THRESHOLD
+            others = sorted({t for _, ov, t, oc in multi["votes"].get(lab.glossary_id, [])
+                             if ov != v and (not sure or oc >= OCR_CONF_THRESHOLD)})
             if not lab.cross_checked and others:
                 lab.other_readings = others
                 lab.confirm_reasons.append("readers_disagree")

@@ -103,3 +103,31 @@ def test_glued_ocr_words_are_split_but_units_survive():
     assert _split_glued("25-0HVitaminD") == "25-0H Vitamin D"
     for keep in ("mg/dL", "µIU/mL", "HbA1c", "lakhs/cumm"):
         assert _split_glued(keep) == keep
+
+
+def test_misread_decimal_comma_is_read_as_a_decimal_and_asked():
+    (l,) = labs("PLATELET COUNT 3,05 Lakhs/cu 1.40-4.50")
+    assert l.value == 3.05 and l.value_text == "3,05" and l.needs_user_confirm
+    assert "ocr_character_substitution" in l.confirm_reasons
+    (w,) = labs("TOTAL COUNT 7,500 Cells/cu 4,000-11,000")          # real thousands stay thousands
+    assert w.value == 7500 and not w.needs_user_confirm and w.ref_high == 11000
+    (i,) = labs("Platelet count 1,50,000 /cumm 1,50,000 - 4,50,000")  # Indian grouping
+    assert i.value == 150000
+
+
+def test_ocr_garbled_long_name_still_matches_but_short_names_never_guess():
+    (p,) = labs("NEUTROPHIIS 71 % 40-75")
+    assert p.glossary_id == "neut" and p.name_fuzzy and p.value == 71
+    (h,) = labs("HEMOGLDBIN 11.5 g/dl 11.0-16.0")
+    assert h.glossary_id == "hb"
+    assert labs("BOSTNOPHILS 02 % 1-6") == []          # eosinophils or basophils? ambiguous, so no guess
+    assert labs("MCE 28.8 Pg 27.5-33.0") == []                       # MCH? MCHC? too short to guess
+
+
+def test_typewriter_ocr_quirks_units_and_equals_ranges():
+    (b,) = labs("BASOPHILES 00 % 0=1")
+    assert b.glossary_id == "baso" and (b.ref_low, b.ref_high) == (0, 1)
+    (h,) = labs("HEMOGLOBIN 11.5 g/d1 11.0-16.0")
+    assert h.unit == "g/dL"
+    (k,) = labs("Serum Potassium (K+) 3.9 mmo1/1 3.5-5.0")
+    assert k.unit == "mmol/L" and k.plausible

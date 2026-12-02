@@ -15,7 +15,7 @@ import yaml
 from ..glossary import Glossary
 from ..record import (LabResult, Subject, FLAG_LOW, FLAG_HIGH, FLAG_NORMAL, FLAG_UNKNOWN,
                       FLAG_CRITICAL_LOW, FLAG_CRITICAL_HIGH)
-from ..textutil import parse_num
+from ..textutil import parse_num, NUM as _NUM_GRAMMAR, GROUPED, COMMA_DECIMAL
 from ..units import repair_ocr_unit
 
 LAYOUT_PATH = Path(__file__).resolve().parents[2] / "layouts" / "indian_lab_layouts.yaml"
@@ -36,22 +36,25 @@ def layout_pack() -> dict:
     return lp
 
 
-NUM = r"\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|\d+(?:\.\d+)?"
-_SKIP_SEP = re.compile(r"[\s:=\-–.]*")
+NUM = _NUM_GRAMMAR
+_SKIP_SEP = re.compile(r"[\s:=\-–.)\]]*")   # ")" closes an alias matched inside "(RBC)"
 _SKIP_PAREN = re.compile(r"\s*[\(\[][^)\]\d]*[A-Za-z][^)\]]*[\)\]]\s*[:\-]?\s*")
 _FLAG = re.compile(r"\s*(\(?(?:HIGH|LOW|High|Low|H|L)\)?|\*|↑|↓)(?=\s|$|[A-Za-z/%µ])")
-_RANGE_BOTH = re.compile(rf"(?P<lo>{NUM})\s*(?:-|–|—|to|TO)\s*(?P<hi>{NUM})")
+_RANGE_BOTH = re.compile(rf"(?P<lo>{NUM})\s*(?:-|–|—|~|to|TO|=(?=\d))\s*(?P<hi>{NUM})")   # "1=6": OCR read "-" as "="
 _RANGE_UP = re.compile(rf"(?i)(?:<=|<|≤|up\s*to|upto|less\s+than|below)\s*(?P<hi>{NUM})")
 _RANGE_LO = re.compile(rf"(?i)(?:>=|>|≥|more\s+than|greater\s+than|above)\s*(?P<lo>{NUM})")
-_RANGE_AFTER = re.compile(rf"\s*(?:-|–|—|to)\s*(?:{NUM})")
+_RANGE_AFTER = re.compile(rf"\s*(?:-|–|—|~|to|=(?=\d))\s*(?:{NUM})")
 _SEXED = re.compile(rf"(?i)\b(male|female|men|women|m|f)\s*[:\-]?\s*(?P<lo>{NUM})\s*(?:-|–|to)\s*(?P<hi>{NUM})")
 
 
 def _value_at(s: str, lp: dict) -> Optional[tuple[int, int, str, bool]]:
     """Return (start, end, normalised_text, substituted) for a value at the start of s."""
-    m = re.match(r"\d{1,3}(?:,\d{2,3})+(?:\.\d+)?(?![\d])", s)
+    m = re.match(rf"(?:{GROUPED})(?![\d,])", s)
     if m:
         return m.start(), m.end(), m.group(0), False
+    m = re.match(COMMA_DECIMAL, s)
+    if m:                                            # "3,05": decimal point misread as a comma -> ask
+        return m.start(), m.end(), m.group(0), True
     c = lp["_confusable"]
     m = re.match(rf"[\d{c}]+(?:\.[\d{c}]+)?", s)
     if not m or not re.search(r"\d", m.group(0)):
@@ -63,6 +66,8 @@ def _value_at(s: str, lp: dict) -> Optional[tuple[int, int, str, bool]]:
             return None
         if raw[0] not in "0123456789" and not re.match(rf"[{c}]\.", raw):
             return None
+    if raw.endswith("."):                            # "4." at the end of a cell is punctuation
+        raw, end = raw[:-1], end - 1
     fixed = raw.translate(lp["_conf_map"])
     if not re.fullmatch(r"\d+(?:\.\d+)?", fixed):
         return None
@@ -76,6 +81,9 @@ def _min_conf(span, conf_spans) -> float:
     return min(vals) if vals else 1.0
 
 
+_LABEL = re.compile(r"(?P<label>[A-Za-z][A-Za-z.()+\-/]*(?:\s+[A-Za-z(][A-Za-z.()+\-/]*){0,6})[\s:=\-]*(?=\d)")
+
+
 def parse_row(line: str, off: int, g: Glossary, lp: dict, conf_spans) -> Optional[LabResult]:
     if not re.search(r"\d", line):
         return None
@@ -83,46 +91,67 @@ def parse_row(line: str, off: int, g: Glossary, lp: dict, conf_spans) -> Optiona
         gid = g.id_for_alias(m.group(0))
         if not gid or g.by_id[gid]["kind"] != "lab_test":
             continue
-        i = m.end()
-        while True:                                   # skip separators and lettered parentheticals
-            j = _SKIP_SEP.match(line, i).end()
-            p = _SKIP_PAREN.match(line, j)
-            if p and p.end() > j:
-                i = p.end()
-                continue
-            i = j
-            break
-        if i < len(line) and line[i] in "<>≤≥":     # "<0.5": below detection, not interpreted
-            return None
-        v = _value_at(line[i:], lp)
-        if not v:
-            continue
-        vs, ve, vtext, substituted = v
-        vs, ve = i + vs, i + ve
-        if _RANGE_AFTER.match(line, ve):           # "1 - 6": the value cell is missing; this is the range
-            return None
-        lab = LabResult(test=m.group(0), glossary_id=gid, value=parse_num(vtext),
-                        value_text=line[vs:ve], unit="", value_span=(off + vs, off + ve),
-                        name_span=(off + m.start(), off + m.end()), line_span=(off, off + len(line)))
-        if substituted:
-            lab.confirm_reasons.append("ocr_character_substitution")
-            lab.needs_user_confirm = True
-        rest_start = ve
-        f = _FLAG.match(line, rest_start)
-        if f:
-            lab.printed_flag = f.group(1).strip("()")
-            rest_start = f.end()
-        rest = line[rest_start:]
-        # unit (first known unit in the rest of the row), masked out before range search
-        um = g.unit_re.search(rest)
-        masked = rest
-        if um:
-            lab.unit = repair_ocr_unit(um.group(0))
-            masked = rest[:um.start()] + " " * (um.end() - um.start()) + rest[um.end():]
-        _attach_range(lab, masked, off + rest_start)
-        lab.ocr_confidence = _min_conf(lab.value_span, conf_spans)
-        return lab
+        lab = _row_from(line, off, g, lp, conf_spans, gid, m.start(), m.end())
+        if lab is not None or lab is False:
+            return lab or None
+    # No known name: try an OCR-garbled long name ("BOSTNOPHILS 02 % 1-6"). The value itself is untouched.
+    for m in _LABEL.finditer(line):
+        label = m.group("label").strip()
+        core = re.sub(r"\([^)]*\)?", " ", label)
+        gid = g.fuzzy_test_id(core) or g.fuzzy_test_id(label)
+        if gid:
+            s0 = m.start("label")
+            lab = _row_from(line, off, g, lp, conf_spans, gid, s0, s0 + len(label))
+            if lab:
+                lab.name_fuzzy = True
+                return lab
+        break                                       # only the first label on the row is the test name
     return None
+
+
+def _row_from(line, off, g, lp, conf_spans, gid, ns, ne):
+    """Parse value, unit and range after a test name at line[ns:ne]. None: no value; False: stop the row."""
+    i = ne
+    while True:                                   # skip separators and lettered parentheticals
+        j = _SKIP_SEP.match(line, i).end()
+        p = _SKIP_PAREN.match(line, j)
+        if p and p.end() > j:
+            i = p.end()
+            continue
+        i = j
+        break
+    if i < len(line) and line[i] in "<>≤≥":     # "<0.5": below detection, not interpreted
+        return False
+    v = _value_at(line[i:], lp)
+    if not v:
+        return None
+    vs, ve, vtext, substituted = v
+    vs, ve = i + vs, i + ve
+    if _RANGE_AFTER.match(line, ve):           # "1 - 6": the value cell is missing; this is the range
+        return False
+    if re.match(r"\.\d", line[ve:ve + 2]):        # "4.63.5 - 5.2": value glued to its range -> unreadable
+        return False
+    lab = LabResult(test=line[ns:ne], glossary_id=gid, value=parse_num(vtext),
+                    value_text=line[vs:ve], unit="", value_span=(off + vs, off + ve),
+                    name_span=(off + ns, off + ne), line_span=(off, off + len(line)))
+    if substituted:
+        lab.confirm_reasons.append("ocr_character_substitution")
+        lab.needs_user_confirm = True
+    rest_start = ve
+    f = _FLAG.match(line, rest_start)
+    if f:
+        lab.printed_flag = f.group(1).strip("()")
+        rest_start = f.end()
+    rest = line[rest_start:]
+    # unit (first known unit in the rest of the row), masked out before range search
+    um = g.unit_re.search(rest)
+    masked = rest
+    if um:
+        lab.unit = repair_ocr_unit(um.group(0))
+        masked = rest[:um.start()] + " " * (um.end() - um.start()) + rest[um.end():]
+    _attach_range(lab, masked, off + rest_start)
+    lab.ocr_confidence = _min_conf(lab.value_span, conf_spans)
+    return lab
 
 
 def _attach_range(lab: LabResult, rest: str, abs_off: int) -> None:

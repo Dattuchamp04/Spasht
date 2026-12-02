@@ -55,19 +55,24 @@ GATE 3  Verification ─ every sentence, in every language, is checked: each num
                        must exist in the record. One failure → sentence withheld, and logged.
 ```
 
-**Several OCR readers that must agree.** A phone photo is read in parallel by Tesseract, by RapidOCR on a
-shadow-proof clean-up of the photo (contributed by Sridatta Khoday, `spasht/ingest/enhance.py`), and optionally
-by OCR.space. A number goes on screen without asking only when two *different* engines read exactly the same
-digits (two passes of one engine repeat the same mistakes). If they disagree, the user sees both readings next to
-a crop of the photo. Values the main reader missed are filled in from the others. On the evalset's worst photos
-this lifted correct values from 45 to 85 of 102, with still zero wrong values shown.
+**The most accurate OCR we tested, double-checked.** Photos are read by **RapidOCR 3** (PaddleOCR's
+PP-OCRv4 models, pip-installed, CPU) and, in parallel, by **Tesseract** as an independent second opinion. A number
+is shown without asking when RapidOCR is sure of it, or when both engines read exactly the same digits. If a
+confident reading is contradicted by another confident reading, the user sees both next to a crop of the photo.
+Values one engine missed are filled in from the other. Measured on the 20 evalset photos:
 
-| Photos (20, evalset) | Tesseract alone | All readers |
-| --- | --- | --- |
-| Phone photos: values read correctly | 220 / 232 | 225 / 232 |
-| Awful photos: values read correctly | 45 / 102 | 85 / 102 |
-| Awful photos: shown without asking | 0 | 29 (all correct) |
-| Wrong values shown without asking | 0 | 0 |
+| Photos (20, evalset) | Tesseract alone | Old RapidOCR | **Spasht now** |
+| --- | --- | --- | --- |
+| Phone photos: values read correctly | 220 / 232 | 197 / 232 | **232 / 232** |
+| Awful photos: values read correctly | 45 / 102 | 53 / 102 | **101 / 102** |
+| Shown without asking (awful photos) | 0 | 12 | **87, all correct** |
+| Wrong values shown without asking | 0 | 0 | **0** |
+
+The parser also survives typewriter-style phone photos: decimal points misread as commas ("3,05" is read as 3.05 and
+always confirmed), "=" read for "-" in ranges, garbled long test names ("NEUTROPHIIS", matched only when the match is
+unambiguous; short names such as MCH/MCV are never guessed) and garbled units ("mmo1/1", "g/d1"). A shadow-removal
+clean-up contributed by Sridatta Khoday (`spasht/ingest/enhance.py`) is available as an extra reader
+(`SPASHT_SHADOWPROOF=1`); with RapidOCR 3 it no longer adds accuracy, so it is off by default.
 
 OCR.space is off unless you set `SPASHT_OCRSPACE_KEY` (environment variable or Streamlit secret; free key at
 ocr.space/ocrapi) **and** tick the box for that upload, because it sends the photo to OCR.space's servers. Its
@@ -105,7 +110,7 @@ digits never appear on their own (it gives no confidence score): they only confi
 ## Honest limits
 
 - A plausible digit swap (9.8 read as 9.9) cannot be detected from text alone; on photos it is caught only by OCR confidence. See the corruption suite in `eval/results.md`.
-- Awful photos: 83% recall with all readers (44% with Tesseract alone). Values the engines do not agree on still go to the Confirm screen, with a retake suggestion.
+- Photos take about 5-7 s on a 2-core CPU, because two OCR engines run. `SPASHT_OCR=single` uses RapidOCR alone (faster, more values sent to the Confirm screen).
 - The Kannada and Hindi text, the general ranges and the critical thresholds were drafted for this prototype and **need review by native speakers and a clinician** before real use.
 - All evaluation data is synthetic. No real patient data was used anywhere.
 
@@ -120,7 +125,7 @@ pip install -r requirements-models.txt && python scripts/download_models.py
 set SPASHT_ENABLE_NER=1      (Windows)   |  export SPASHT_ENABLE_NER=1     (Linux/macOS)
 set SPASHT_ENABLE_HF_QA=1
 set SPASHT_OCR=indic          # after Hugging Face grants access to bodhan-ai/indic-ocr
-set SPASHT_OCR=single         # one OCR reader only (faster, fewer values cross-checked)
+set SPASHT_OCR=single         # RapidOCR only (faster, fewer values cross-checked)
 set SPASHT_OCRSPACE_KEY=...   # offer OCR.space as an opt-in third reader
 ```
 MedGemma 1.5 (GGUF, CPU via llama.cpp) is used only at build time to reword glossary definitions; every output passes Gate 2 (`scripts/paraphrase_glossary.py`). It never sees a report.

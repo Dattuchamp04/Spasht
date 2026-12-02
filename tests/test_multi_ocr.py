@@ -87,7 +87,23 @@ def test_real_photo_is_read_by_every_available_engine():
     if not (ocr.tesseract_available() and ocr.rapidocr_available()):
         return
     r = analyze_bytes((ROOT / "samples/04_thyroid_phone_photo.jpg").read_bytes(), "x.jpg")
-    assert len(r.ocr_readers) >= 2 and len(r.page_images) == 2
+    assert r.ocr_readers[:2] == ["RapidOCR", "Tesseract"] and len(r.page_images) == 1
     assert any(l.cross_checked for l in r.labs)
     for l in r.labs:                       # every crop comes from the image that reader actually saw
         assert r.crop_for(l.value_span) is not None
+
+
+def test_confident_reading_is_not_overturned_by_an_unsure_one():
+    main = _read(ROWS, 0.95, "rapidocr")
+    unsure = _read(ROWS.replace("11.5", "43.5"), 0.4, "tesseract:eng")
+    r = analyze_ingested(_doc(main, unsure))
+    hb = next(l for l in r.labs if l.glossary_id == "hb")
+    assert not hb.needs_user_confirm and hb.other_readings == []
+
+
+def test_trinity_style_subject_borrowed_from_the_second_reader():
+    main = _read("HEMOGLOBIN 11.5 g/dl 11.0-16.0\n", 0.95, "rapidocr")
+    other = _read("Name : XYZ ABC\nAge/Sex: 76Y  Female  Reported on 06/06/2020\n", 0.9, "tesseract:eng")
+    r = analyze_ingested(_doc(main, other))
+    assert (r.subject.age_years, r.subject.sex) == (76, "female")
+    assert "XYZ" not in r.text                     # only the age/sex snippet is borrowed, never the name line

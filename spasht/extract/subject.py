@@ -11,13 +11,15 @@ _SEX_WORDS = {"m": "male", "male": "male", "f": "female", "female": "female",
               "पुरुष": "male", "महिला": "female", "स्त्री": "female", "ಪುರುಷ": "male", "ಮಹಿಳೆ": "female", "ಸ್ತ್ರೀ": "female"}
 
 _AGE_SEX = re.compile(r"(?i)\b(?:age\s*/\s*(?:sex|gender)\s*[:\-]?\s*)?(\d{1,3})\s*(?:y|yrs?|years?|\S)?\.?\s*(?:\d{1,2}\s*m\w*\s*)?/\s*(male|female|m|f)\b")
+# "Age/Sex: 76Y  Female" - the label makes the slash between age and sex optional
+_AGE_SEX_LBL = re.compile(r"(?i)\bage\s*/\s*(?:sex|gender)\s*[:\-]?\s*(\d{1,3})\s*(?:y|yrs?|years?)?\.?\s*/?\s*(male|female|m|f)\b")
 _AGE = re.compile(r"(?i)(?:\bage|आयु|उम्र|ವಯಸ್ಸು)\s*(?:/\s*(?:sex|gender))?\s*[:\-]?\s*(\d{1,3})(?!\d)")
 _SEX = re.compile(r"(?i)(?:\b(?:sex|gender)|लिंग|ಲಿಂಗ)\s*[:\-]?\s*(male|female|m|f|पुरुष|महिला|स्त्री|ಪುರುಷ|ಮಹಿಳೆ|ಸ್ತ್ರೀ)(?![A-Za-z])")
 
 
 def extract_subject(text: str) -> Subject:
     s = Subject()
-    m = _AGE_SEX.search(text)
+    m = _AGE_SEX_LBL.search(text) or _AGE_SEX.search(text)
     if m:
         s.age_years, s.age_span = int(m.group(1)), m.span(1)
         s.sex, s.sex_span = _SEX_WORDS[m.group(2).lower()], m.span(2)
@@ -64,3 +66,23 @@ def extract_report_date(text: str) -> tuple[Optional[str], Optional[tuple[int, i
                 if d and 2000 <= d.year <= 2100:
                     return d.isoformat(), (m.start(1), m.end(3))
     return None, None
+
+
+def evidence(text: str) -> dict:
+    """The exact snippets that give age, sex and report date in `text` (used to borrow them from another
+    OCR reader's text without copying whole lines, which may carry a name)."""
+    out = {}
+    m = _AGE_SEX_LBL.search(text) or _AGE_SEX.search(text)
+    if m:
+        out["age"] = out["sex"] = m.group(0)
+    if "age" not in out and (m := _AGE.search(text)):
+        out["age"] = m.group(0)
+    if "sex" not in out and (m := _SEX.search(text)):
+        out["sex"] = m.group(0)
+    for label in _LABELS:
+        for kind, pat in (("num", _D_NUM), ("mon", _D_MON), ("iso", _D_ISO)):
+            for m in re.finditer(rf"(?i)\b{label}\s*(?:&\s*time)?\s*[:\-]?\s*{pat}", text):
+                d = _parse(m, kind)
+                if d and 2000 <= d.year <= 2100 and "date" not in out:
+                    out["date"] = m.group(0)
+    return out

@@ -30,8 +30,27 @@ def compile_alternation(phrases, flags=re.IGNORECASE, word=True):
     return re.compile(pat, flags)
 
 
-NUM_RE = re.compile(r"\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|\d+(?:\.\d+)?")
+# Thousands grouping, western (7,500 / 1,234,567) or Indian (1,00,000): the last group always has 3 digits.
+GROUPED = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{1,2}(?:,\d{2})+,\d{3}(?:\.\d+)?"
+# "3,05" / "11,0": a comma followed by 1-2 digits is never a thousands group, so it is a decimal point
+# the OCR misread. Spasht reads it as a decimal and always asks the user to confirm it.
+COMMA_DECIMAL = r"\d+,\d{1,2}(?![\d,])"
+NUM = rf"{GROUPED}|{COMMA_DECIMAL}|\d+(?:\.\d+)?"
+NUM_RE = re.compile(NUM)
+_COMMA_DEC_FULL = re.compile(r"\d+,\d{1,2}")
+
+
+def is_comma_decimal(s: str) -> bool:
+    return bool(_COMMA_DEC_FULL.fullmatch(s.strip()))
 
 
 def parse_num(s: str) -> float:
+    s = s.strip()
+    if is_comma_decimal(s):
+        return float(s.replace(",", "."))
     return float(s.replace(",", ""))
+
+
+def display_num(s: str) -> str:
+    """How a number from the report is shown: a misread decimal comma is shown as a point."""
+    return s.replace(",", ".") if is_comma_decimal(s) else s

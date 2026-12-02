@@ -22,6 +22,11 @@ OCR_UNIT_FIXES = {
     "yiu/ml": "µIU/mL", "piu/ml": "µIU/mL", "plu/ml": "µIU/mL", "ulu/ml": "µIU/mL", "µlu/ml": "µIU/mL",
     "ylu/ml": "µIU/mL", "uiu/ml": "µIU/mL", "pIU/mL".lower(): "µIU/mL",
     "ymol/l": "µmol/L", "umol/l": "µmol/L", "gm/di": "g/dL", "g/di": "g/dL", "mg/di": "mg/dL",
+    # typewriter-style reports photographed on a phone (seen on a Trinity Hospital CBC)
+    "g/d1": "g/dL", "gidl": "g/dL", "g/dl1": "g/dL", "mg/d1": "mg/dL",
+    "mmo1/1": "mmol/L", "mmol/1": "mmol/L", "mmo1/l": "mmol/L", "f1": "fL",
+    "lakhs/cu": "lakhs/cumm", "lakh/cu": "lakh/cumm", "lakha/cu": "lakhs/cumm", "lakhs/cmm": "lakhs/cumm",
+    "cells/cu": "cells/cumm", "cells/cmm": "cells/cumm", "mill/cmm": "mill/cumm", "mil/cmm": "mill/cumm",
 }
 
 
@@ -48,5 +53,6 @@ EXTRA_UNITS = [
     "U/L", "IU/L", "u/l", "mmol/L", "mEq/L", "mmol/l", "µIU/mL", "uIU/mL", "mIU/L", "ng/mL", "ng/dL",
     "pg/mL", "µg/dL", "ug/dL", "mcg/dL", "nmol/L", "pmol/L", "µmol/L", "umol/L", "sec", "secs",
     "seconds", "yg/dL", "pg/dL", "yIU/mL", "pIU/mL", "plU/mL", "ulU/mL", "µlU/mL", "ylU/mL", "ymol/L",
-    "gm/dI", "g/dI", "mg/dI", "mL/min/1.73m2", "mL/min/1.73 m2", "mL/min/1.73m²", "ml/min/1.73m2",
+    "gm/dI", "g/dI", "mg/dI", "g/d1", "gidl", "mg/d1", "mmo1/1", "mmol/1", "mmo1/l", "f1",
+    "lakhs/cu", "lakh/cu", "lakha/cu", "lakhs/cmm", "cells/cu", "cells/cmm", "mill/cmm", "mil/cmm", "mL/min/1.73m2", "mL/min/1.73 m2", "mL/min/1.73m²", "ml/min/1.73m2",
 ]

@@ -56,6 +56,7 @@ class LabResult:
     value_source: str = "report"      # report | user_confirmed
     range_options: list = field(default_factory=list)  # sex-specific ranges printed on one row
     page_quality_low: bool = False    # the whole photo was too unclear to trust any digit
+    name_fuzzy: bool = False          # test name matched despite OCR misspelling ("BOSTNOPHILS")
     cross_checked: bool = False       # two different OCR engines read exactly these digits
     other_readings: list = field(default_factory=list)  # different digits another OCR engine saw here
 

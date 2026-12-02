@@ -31,6 +31,13 @@ class Glossary:
         # Parser: aliases of lab tests (any length), longest first, word-bounded.
         test_aliases = [a for e in self.tests for a in self._all_aliases(e)]
         self.test_alias_re = compile_alternation(test_aliases)
+        # Fuzzy fallback for OCR-garbled long names ("BOSTNOPHILS", "PLATECETCOONT"): letters only, >= 7.
+        self.fuzzy_keys: list[tuple[str, str]] = []
+        for e in self.tests:
+            for a in self._all_aliases(e):
+                k = re.sub(r"[^a-z]", "", a.lower())
+                if len(k) >= 7 and a.isascii():
+                    self.fuzzy_keys.append((k, e["id"]))
         # Free-text term spotting: only aliases >= 4 chars to avoid "PT"/"pH" noise.
         term_aliases = [a for e in self.entries for a in self._all_aliases(e) if len(a) >= 4]
         self.term_alias_re = compile_alternation(term_aliases)
@@ -66,6 +73,27 @@ class Glossary:
 
     def id_for_alias(self, alias: str) -> Optional[str]:
         return self.alias_to_id.get(alias.strip().lower())
+
+    def fuzzy_test_id(self, label: str, min_score: float = 86.0, margin: float = 6.0) -> Optional[str]:
+        """Best lab test for an OCR-garbled label, or None when the match is weak or ambiguous."""
+        from rapidfuzz import fuzz
+        k = re.sub(r"[^a-z]", "", label.lower())
+        if len(k) < 7:
+            return None                    # short names (MCH / MCV / MCHC) are too easy to confuse
+        best: dict[str, float] = {}
+        for key, gid in self.fuzzy_keys:
+            if abs(len(key) - len(k)) > 3:
+                continue
+            sc = fuzz.ratio(k, key)
+            if sc > best.get(gid, 0):
+                best[gid] = sc
+        if not best:
+            return None
+        ranked = sorted(best.items(), key=lambda x: -x[1])
+        top, score = ranked[0]
+        if score < min_score or (len(ranked) > 1 and score - ranked[1][1] < margin):
+            return None
+        return top
 
     def id_for_name(self, name: str) -> Optional[str]:
         return self._name_lookup.get(name.strip().lower())
