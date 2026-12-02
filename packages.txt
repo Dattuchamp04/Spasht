@@ -3,3 +3,4 @@ tesseract-ocr-eng
 tesseract-ocr-hin
 tesseract-ocr-kan
 libgl1
+libfribidi0
