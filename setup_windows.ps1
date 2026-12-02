@@ -30,6 +30,11 @@ foreach ($l in @("eng", "hin", "kan", "osd")) {
   }
 }
 Write-Host "[ok] OCR language data: eng hin kan" -ForegroundColor Green
+$tess = @("C:\Program Files\Tesseract-OCR\tesseract.exe", "$env:LOCALAPPDATA\Programs\Tesseract-OCR\tesseract.exe") |
+        Where-Object { Test-Path $_ } | Select-Object -First 1
+if ($tess) { Write-Host "[ok] Tesseract found: photos read in English, Hindi and Kannada" -ForegroundColor Green }
+else { Write-Host "[info] Tesseract not installed: photos will use the built-in RapidOCR fallback (English text only)." -ForegroundColor Yellow
+       Write-Host "       For Kannada/Hindi labels, install from https://github.com/UB-Mannheim/tesseract/wiki" -ForegroundColor Yellow }
 
 # 4. Optional model plug-ins
 if ($Models) {

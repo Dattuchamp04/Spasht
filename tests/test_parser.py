@@ -88,3 +88,18 @@ def test_glossary_default_only_with_a_real_unit():
     (b,) = labs("Serum Iron 125")
     assert a.ref_source == "glossary_default" and a.flag == "low"
     assert b.ref_source == "none" and b.flag == "unknown"
+
+
+def test_range_is_never_mistaken_for_a_missing_value():
+    assert labs("Eosinophils  1 - 6  %") == []
+    assert labs("Neutrophils  40 - 80") == []
+    (l,) = labs("Eosinophils 4 % 1 - 6")
+    assert l.value == 4
+
+
+def test_glued_ocr_words_are_split_but_units_survive():
+    from spasht.ingest.ocr import _split_glued
+    assert _split_glued("VitaminB12") == "Vitamin B12"
+    assert _split_glued("25-0HVitaminD") == "25-0H Vitamin D"
+    for keep in ("mg/dL", "µIU/mL", "HbA1c", "lakhs/cumm"):
+        assert _split_glued(keep) == keep

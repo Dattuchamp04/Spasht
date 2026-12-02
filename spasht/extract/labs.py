@@ -43,6 +43,7 @@ _FLAG = re.compile(r"\s*(\(?(?:HIGH|LOW|High|Low|H|L)\)?|\*|↑|↓)(?=\s|$|[A-Z
 _RANGE_BOTH = re.compile(rf"(?P<lo>{NUM})\s*(?:-|–|—|to|TO)\s*(?P<hi>{NUM})")
 _RANGE_UP = re.compile(rf"(?i)(?:<=|<|≤|up\s*to|upto|less\s+than|below)\s*(?P<hi>{NUM})")
 _RANGE_LO = re.compile(rf"(?i)(?:>=|>|≥|more\s+than|greater\s+than|above)\s*(?P<lo>{NUM})")
+_RANGE_AFTER = re.compile(rf"\s*(?:-|–|—|to)\s*(?:{NUM})")
 _SEXED = re.compile(rf"(?i)\b(male|female|men|women|m|f)\s*[:\-]?\s*(?P<lo>{NUM})\s*(?:-|–|to)\s*(?P<hi>{NUM})")
 
 
@@ -98,6 +99,8 @@ def parse_row(line: str, off: int, g: Glossary, lp: dict, conf_spans) -> Optiona
             continue
         vs, ve, vtext, substituted = v
         vs, ve = i + vs, i + ve
+        if _RANGE_AFTER.match(line, ve):           # "1 - 6": the value cell is missing; this is the range
+            return None
         lab = LabResult(test=m.group(0), glossary_id=gid, value=parse_num(vtext),
                         value_text=line[vs:ve], unit="", value_span=(off + vs, off + ve),
                         name_span=(off + m.start(), off + m.end()), line_span=(off, off + len(line)))

@@ -33,7 +33,7 @@ def analyze_ingested(doc: ing.Ingested, report_id: Optional[str] = None) -> Reco
     for s, e in r.injection_lines:
         r.log("injection", "flagged", f"report line treated as data, never as an instruction: {masked[s:e][:70]!r}")
     r.labs = parse_labs(masked, g, doc.conf_spans)
-    if doc.conf_spans:                              # page-level quality gate for photos and scans
+    if doc.conf_spans and doc.ocr_engine.startswith("tesseract"):   # page-level quality gate (Tesseract-calibrated)
         confs = sorted(w[2] for w in doc.conf_spans)
         r.image_quality = confs[len(confs) // 2]
         frac_low = sum(c < 0.80 for c in confs) / len(confs)

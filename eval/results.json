@@ -12,12 +12,12 @@
     "gold": 232
    },
    "awful_photo": {
-    "precision": 0.818,
+    "precision": 0.833,
     "recall": 0.441,
     "gold": 102
    },
    "all": {
-    "precision": 0.982,
+    "precision": 0.983,
     "recall": 0.917,
     "gold": 829
    }
@@ -32,7 +32,7 @@
   "shown_values": {
    "shown": 708,
    "wrong_but_shown": 0,
-   "held_for_confirmation": 66
+   "held_for_confirmation": 65
   },
   "cross_language_fidelity": {
    "lab_sentences": 1416,
@@ -45,16 +45,16 @@
   },
   "latency_cpu_no_gpu": {
    "clean_pdf": {
-    "p50_s": 0.06,
-    "p95_s": 0.11
+    "p50_s": 0.05,
+    "p95_s": 0.08
    },
    "phone_photo": {
-    "p50_s": 1.22,
-    "p95_s": 1.72
+    "p50_s": 1.06,
+    "p95_s": 1.42
    },
    "awful_photo": {
-    "p50_s": 3.91,
-    "p95_s": 5.13
+    "p50_s": 3.31,
+    "p95_s": 4.39
    }
   },
   "examples_of_failures": []
@@ -87,5 +87,5 @@
    "held_for_confirmation": 8
   }
  },
- "runtime_s": 47.0
+ "runtime_s": 39.3
 }

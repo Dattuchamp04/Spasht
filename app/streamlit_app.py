@@ -25,6 +25,7 @@ from spasht.render import render, templates, fmt_date  # noqa: E402
 from spasht.share.card import make_card  # noqa: E402
 from spasht.share.onepager import make_onepager  # noqa: E402
 from spasht.trends import compare  # noqa: E402
+from spasht.ingest.ocr import OCRUnavailable  # noqa: E402
 
 SAMPLES = ROOT / "samples"
 LANGS = {"kn": "ಕನ್ನಡ", "hi": "हिन्दी", "en": "English"}
@@ -191,9 +192,14 @@ def run_analysis(kind, payload, name=""):
         t0 = time.perf_counter()
         try:
             r = analyze_text(payload) if kind == "text" else analyze_bytes(payload, name)
-        except Exception as ex:  # unreadable file -> friendly error
+        except OCRUnavailable:
+            status.update(label=U["ocr_missing"], state="error")
+            st.error(U["ocr_missing"])
+            return None
+        except Exception as ex:  # unreadable file -> friendly error, with the real reason for debugging
             status.update(label=U["unreadable"], state="error")
-            st.caption(str(ex)[:200])
+            st.error(U["unreadable"])
+            st.caption(f"{type(ex).__name__}: {str(ex)[:200]}")
             return None
         st.write("✓ " + U["step_terms"])
         render(r, ss.lang)
@@ -230,6 +236,8 @@ def screen_capture():
         payload = ("bytes", cam.getvalue(), "camera.jpg")
     elif up is not None:
         payload = ("bytes", up.getvalue(), up.name)
+        if txt.strip():
+            st.info(U["using_file"])
     elif txt.strip():
         payload = ("text", txt, "")
     elif pick != "—":

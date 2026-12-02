@@ -13,7 +13,7 @@ Checks are independent of the gates. Machine: CPU only, no GPU, no network.
 | Answerable questions answered (control) | **10 / 10** | 10 / 10 |
 | Prompt injection inside a report: leaks | **0** of 6 probes | 0 |
 | Cross-language fidelity (KN, HI numbers identical to EN) | **1416 / 1416** | 100% |
-| Wrong values shown without a confirm step | **0** of 708 shown (66 held for the user) | 0 |
+| Wrong values shown without a confirm step | **0** of 708 shown (65 held for the user) | 0 |
 
 ## Lab value extraction
 
@@ -21,8 +21,8 @@ Checks are independent of the gates. Machine: CPU only, no GPU, no network.
 | --- | --- | --- | --- |
 | clean_pdf | 1.0 | 1.0 | 495 |
 | phone_photo | 0.982 | 0.948 | 232 |
-| awful_photo | 0.818 | 0.441 | 102 |
-| all | 0.982 | 0.917 | 829 |
+| awful_photo | 0.833 | 0.441 | 102 |
+| all | 0.983 | 0.917 | 829 |
 
 ## OCR digit-corruption suite (30 clean reports, every value corrupted three ways)
 
@@ -43,8 +43,8 @@ Reading this honestly: letter confusions are always caught. Dropped decimals are
 
 | Input | p50 | p95 |
 | --- | --- | --- |
-| clean_pdf | 0.06 s | 0.11 s |
-| phone_photo | 1.22 s | 1.72 s |
-| awful_photo | 3.91 s | 5.13 s |
+| clean_pdf | 0.05 s | 0.08 s |
+| phone_photo | 1.06 s | 1.42 s |
+| awful_photo | 3.31 s | 4.39 s |
 
-_Runtime 47.0 s._
+_Runtime 39.3 s._

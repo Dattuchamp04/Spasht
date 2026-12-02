@@ -1,4 +1,4 @@
-"""OCR with per-word confidence. Tesseract by default; Indic-OCR when enabled.
+"""OCR with per-word confidence. Tesseract first, RapidOCR as a pip-only fallback, Indic-OCR when enabled.
 
 Returns text plus (start, end, confidence 0..1) for every word, so the lab parser
 can send any low-confidence digit to the Confirm screen.
@@ -6,6 +6,7 @@ can send any low-confidence digit to the Confirm screen.
 from __future__ import annotations
 
 import os
+import re
 from functools import lru_cache
 
 import numpy as np
@@ -69,18 +70,111 @@ def deskew(img: Image.Image, max_angle: float = 6.0, step: float = 0.5) -> Image
     return img.rotate(best, expand=True, fillcolor=255, resample=Image.BICUBIC)
 
 
+class OCRUnavailable(RuntimeError):
+    """No OCR engine could run on this machine. PDFs and pasted text still work."""
+
+
+@lru_cache(maxsize=1)
+def tesseract_available() -> bool:
+    try:
+        import pytesseract
+        _configure_tesseract()
+        pytesseract.get_tesseract_version()
+        return True
+    except Exception:
+        return False
+
+
+@lru_cache(maxsize=1)
+def rapidocr_available() -> bool:
+    try:
+        from rapidocr_onnxruntime import RapidOCR  # noqa: F401
+        return True
+    except Exception:
+        return False
+
+
 def ocr_image(img: Image.Image) -> tuple[str, list, str, Image.Image]:
-    """Returns (text, word spans [(start, end, conf, page, box)], engine, the image the boxes refer to)."""
-    if os.environ.get("SPASHT_OCR", "tesseract") == "indic":
+    """Returns (text, word spans [(start, end, conf, page, box)], engine, the image the boxes refer to).
+
+    Engine order: Indic-OCR if asked for -> Tesseract (reads Kannada/Hindi labels too) -> RapidOCR
+    (pip-installed, needs nothing else on the machine) -> OCRUnavailable.
+    SPASHT_OCR=rapid forces RapidOCR.
+    """
+    want = os.environ.get("SPASHT_OCR", "auto")
+    if want == "indic":
         try:
             from ..plugins.indic_ocr import indic_ocr_image
             t, sp, eng = indic_ocr_image(img)
             return t, sp, eng, img
         except Exception as ex:  # fall back, but say so
-            print(f"[spasht] Indic-OCR unavailable ({ex}); using Tesseract")
+            print(f"[spasht] Indic-OCR unavailable ({ex}); falling back")
     pre = preprocess(img)
-    t, sp, eng = _tesseract(pre)
-    return t, sp, eng, pre
+    if want != "rapid" and tesseract_available():
+        t, sp, eng = _tesseract(pre)
+        return t, sp, eng, pre
+    if rapidocr_available():
+        t, sp, eng = _rapidocr(pre)
+        return t, sp, eng, pre
+    raise OCRUnavailable("No OCR engine found. Install Tesseract, or run: pip install rapidocr-onnxruntime")
+
+
+# RapidOCR scores run lower than Tesseract's. Scores are rescaled so that RAPID_CONF_AT_THRESHOLD lands on
+# the shared 0.80 threshold (calibrated on evalset photos: see eval/calibrate_rapidocr.py).
+RAPID_CONF_AT_THRESHOLD = float(os.environ.get("SPASHT_RAPID_CAL", "0.85"))
+_CAMEL = re.compile(r"[A-Za-zµμ]{5,}")
+
+
+def _split_glued(text: str) -> str:
+    """RapidOCR sometimes drops spaces: 'VitaminB12' -> 'Vitamin B12', '0HVitaminD' -> '0H Vitamin D'.
+    Only long letter runs are touched, so units (mg/dL, µIU/mL) and names like HbA1c stay intact."""
+    def fix(m):
+        w = m.group(0)
+        w = re.sub(r"(?<=[a-zµμ])(?=[A-Z])", " ", w)
+        return re.sub(r"(?<=[A-Z])(?=[A-Z][a-z])", " ", w)
+    return _CAMEL.sub(fix, text)
+
+
+@lru_cache(maxsize=1)
+def _rapid_engine():
+    from rapidocr_onnxruntime import RapidOCR
+    return RapidOCR()
+
+
+def _rapidocr(img: Image.Image) -> tuple[str, list, str]:
+    res, _ = _rapid_engine()(np.asarray(img.convert("RGB")))
+    items = []
+    for box, text, score in res or []:
+        xs, ys = [p[0] for p in box], [p[1] for p in box]
+        l, t, r, b = min(xs), min(ys), max(xs), max(ys)
+        items.append({"x": l, "yc": (t + b) / 2, "h": b - t, "box": (int(l), int(t), int(r - l), int(b - t)),
+                      "text": _split_glued(text.strip()), "conf": min(1.0, 0.80 * float(score) / RAPID_CONF_AT_THRESHOLD)})
+    if not items:
+        return "", [], "rapidocr"
+    med_h = sorted(i["h"] for i in items)[len(items) // 2]
+    items.sort(key=lambda i: i["yc"])
+    lines: list[list[dict]] = []
+    for it in items:                      # group boxes into rows by vertical centre
+        if lines and abs(it["yc"] - sum(i["yc"] for i in lines[-1]) / len(lines[-1])) < 0.6 * med_h:
+            lines[-1].append(it)
+        else:
+            lines.append([it])
+    parts, spans, pos = [], [], 0
+    for ln in lines:
+        ln.sort(key=lambda i: i["x"])
+        line = ""
+        for it in ln:
+            if not it["text"]:
+                continue
+            if line:
+                line += "  "             # two spaces: keeps names and values apart, like a printed table
+            st = pos + len(line)
+            line += it["text"]
+            for m in re.finditer(r"\S+", it["text"]):   # one span per word, sharing the box's confidence
+                spans.append((st + m.start(), st + m.end(), it["conf"], 0, it["box"]))
+        parts.append(line)
+        pos += len(line) + 1
+    return "\n".join(parts), spans, "rapidocr"
 
 
 def _tesseract(img: Image.Image) -> tuple[str, list[tuple[int, int, float]], str]:

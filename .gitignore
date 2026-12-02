@@ -4,3 +4,7 @@ __pycache__/
 .pytest_cache/
 assets/tessdata/
 glossary/paraphrase_cache.json
+
+# Streamlit agent skills (local symlinks)
+.agents/
+.claude/

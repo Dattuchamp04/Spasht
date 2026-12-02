@@ -74,3 +74,16 @@ def test_every_sample_analyses():
         r = analyze_bytes(p.read_bytes(), p.name)
         assert r.labs, p.name
         assert all(o.rejected == 0 for o in (render(r, l) for l in ("en", "kn", "hi"))), p.name
+
+
+def test_photo_without_tesseract_uses_fallback_or_explains(monkeypatch):
+    import spasht.ingest.ocr as ocr
+    monkeypatch.setattr(ocr, "tesseract_available", lambda: False)
+    data = (ROOT / "samples/04_thyroid_phone_photo.jpg").read_bytes()
+    if ocr.rapidocr_available():
+        r = analyze_bytes(data, "x.jpg")
+        assert r.ocr_engine == "rapidocr" and {l.glossary_id for l in r.labs} >= {"tsh", "t4"}
+    monkeypatch.setattr(ocr, "rapidocr_available", lambda: False)
+    import pytest
+    with pytest.raises(ocr.OCRUnavailable):
+        analyze_bytes(data, "x.jpg")
