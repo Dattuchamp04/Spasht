@@ -88,6 +88,10 @@ def answer(question: str, record: Record, lang: str = "en") -> Answer:
         record.log("router", "refused", f"critical value present: {question[:80]!r}")
         return Answer("critical_locked", t["refusals"]["critical_locked"], gate="router:critical_locked")
 
+    overview = _overview(question, record, t, lang)
+    if overview is not None:
+        return overview
+
     g = load_glossary()
     gids = _mentions(question) or _category_mentions(question, record)
     by_gid = {}
@@ -134,6 +138,50 @@ def answer(question: str, record: Record, lang: str = "en") -> Answer:
         return Answer("report", t["answers"]["quote_intro"], [(s, e)], quote=line, gate="span")
     record.log("router", "pass", "no grounded answer found -> declined to guess")
     return Answer("not_found", t["answers"]["not_found"], gate="not_found")
+
+
+# "What's bad in my report?" / "What is good?": a factual list of what is outside / inside the printed ranges.
+# It states where values sit against the report's own ranges, never what they mean for the person's health.
+_OUT_Q = re.compile(r"(?i)\b(bad|abnormal|wrong|problems?|concerns?|negatives?|not\s+normal|out\s+of\s+range|outside|high|low"
+                    r"|flagged|off)\b|ख़राब|खराब|असामान्य|सीमा\s*से\s*बाहर|ಕೆಟ್ಟ|ಅಸಹಜ|ವ್ಯಾಪ್ತಿಯಿಂದ\s*ಹೊರ|kharab")
+_IN_Q = re.compile(r"(?i)\b(good|normal|fine|okay|ok|positives?|within|in\s+range|healthy\s+values)\b|अच्छा|सामान्य|ಒಳ್ಳೆಯ|ಸಾಮಾನ್ಯ|accha")
+_LIST_Q = re.compile(r"(?i)\b(what|which|any|anything|show|list|tell|find)\b|क्या|कौन|ಏನು|ಯಾವ|kya|kaun")
+
+
+def _overview(question: str, record: Record, t: dict, lang: str) -> Optional[Answer]:
+    if not _LIST_Q.search(question) or _mentions(question):
+        return None
+    out_q, in_q = bool(_OUT_Q.search(question)), bool(_IN_Q.search(question))
+    if not (out_q or in_q):
+        return None
+    g = load_glossary()
+    shown = [l for l in record.labs if not l.needs_user_confirm]
+    texts, highlights = [], []
+    if out_q:
+        out = [l for l in shown if l.flag in ("low", "high", "critical_low", "critical_high")]
+        if out:
+            texts.append(t["summary"]["some_out"].format(n_out=len(out)))
+            for l in out[:8]:
+                texts.append(lab_text(t, g.display_name(l.glossary_id, lang), l))
+                highlights += [s for s in (l.value_span, l.range_span) if s]
+        else:
+            texts.append(t["summary"]["none_out"])
+    if in_q:
+        ins = [l for l in shown if l.flag == "normal"]
+        if ins:
+            names = t["list_sep"].join(g.display_name(l.glossary_id, lang) for l in ins)
+            texts.append(t["answers"]["in_range"].format(names=names))
+            highlights += [l.value_span for l in ins]
+    pending = [l for l in record.labs if l.needs_user_confirm]
+    if pending:
+        texts.append(t["summary"]["pending"].format(n_pending=len(pending)))
+    text = " ".join(texts)
+    res = verify(text, record)
+    if not res.ok:
+        record.log("verification", "rejected", f"overview withheld: {'; '.join(res.reasons)}")
+        return Answer("report", t["withheld"], gate="verification:rejected")
+    record.log("verification", "pass", f"overview answer verified ({len(res.numbers)} numbers checked)")
+    return Answer("report", text, highlights, gate="verification:pass")
 
 
 def _extractive(question: str, record: Record) -> Optional[tuple[int, int]]:

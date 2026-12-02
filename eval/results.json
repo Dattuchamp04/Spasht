@@ -46,15 +46,15 @@
   "latency_cpu_no_gpu": {
    "clean_pdf": {
     "p50_s": 0.05,
-    "p95_s": 0.1
+    "p95_s": 0.09
    },
    "phone_photo": {
-    "p50_s": 5.38,
-    "p95_s": 7.27
+    "p50_s": 4.99,
+    "p95_s": 6.45
    },
    "awful_photo": {
-    "p50_s": 6.2,
-    "p95_s": 6.41
+    "p50_s": 6.04,
+    "p95_s": 6.32
    }
   },
   "examples_of_failures": []
@@ -87,5 +87,5 @@
    "held_for_confirmation": 8
   }
  },
- "runtime_s": 119.1
+ "runtime_s": 108.3
 }

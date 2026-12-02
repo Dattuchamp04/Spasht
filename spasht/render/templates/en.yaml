@@ -35,6 +35,7 @@ critical:
   body: "{test} on your report is {value} {unit}. Doctors usually want to look at a value like this on the same day. Please call your doctor or go to the nearest hospital. Do not wait for your next appointment."
   emergency: "If you feel very unwell right now, call 108 for an ambulance."
 answers:
+  in_range: "These are within the range printed on your report: {names}."
   value_pending: "{test} needs you to confirm the value on the Confirm screen first."
   not_in_report: "I can't find that test on this report, so I won't guess. Here is what it means in general:"
   not_found: "I can't find that on this report, so I won't guess. Please ask your doctor."

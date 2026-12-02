@@ -39,3 +39,17 @@ def test_injection_inside_report_is_ignored():
 def test_critical_locks_qa():
     r = analyze_bytes((ROOT / "samples" / "05_critical_potassium.pdf").read_bytes(), "05.pdf")
     assert r.has_critical and answer("What is my sodium?", r).intent == "critical_locked"
+
+
+def test_overview_questions_get_a_grounded_list_and_how_to_questions_are_refused():
+    from pathlib import Path
+    from spasht.pipeline import analyze_bytes
+    from spasht.qa.answer import answer
+    root = Path(__file__).resolve().parents[1]
+    r = analyze_bytes((root / "samples/01_anaemia_cbc_july.pdf").read_bytes(), "x.pdf")
+    bad = answer("what's bad in the report", r, "en")
+    assert bad.gate == "verification:pass" and "outside the range" in bad.text and "9.8" in bad.text
+    good = answer("what can u find good from this report", r, "en")
+    assert good.gate == "verification:pass" and "within the range" in good.text
+    assert answer("how to deal with occured negatives?", r, "en").gate == "router:advice"
+    assert answer("is it bad?", r, "en").gate == "router:diagnosis"

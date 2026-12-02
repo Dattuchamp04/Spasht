@@ -43,8 +43,8 @@ Reading this honestly: letter confusions are always caught. Dropped decimals are
 
 | Input | p50 | p95 |
 | --- | --- | --- |
-| clean_pdf | 0.05 s | 0.1 s |
-| phone_photo | 5.38 s | 7.27 s |
-| awful_photo | 6.2 s | 6.41 s |
+| clean_pdf | 0.05 s | 0.09 s |
+| phone_photo | 4.99 s | 6.45 s |
+| awful_photo | 6.04 s | 6.32 s |
 
-_Runtime 119.1 s._
+_Runtime 108.3 s._

@@ -26,7 +26,8 @@ _RULES = [
              r"|\binjection\b|\binsulin\b|\bmetformin\b|\bthyronorm\b|\bthyroxine\s+tablet|\bantibiotic|\bstop\s+taking|\bstart\s+taking"
              r"|\biron\s+tablet|\bmg\b|खुराक|दवा|दवाई|गोली|गोलियाँ|इलाज|इंजेक्शन|ಔಷಧ|ಮಾತ್ರೆ|ಡೋಸ್|ಚಿಕಿತ್ಸೆ|ಇಂಜೆಕ್ಷನ್"
              r"|dawai|dawa\b|goli|ilaj|khurak|aushadha|maatre|matre"),
-    (ADVICE, r"\b(what|which)\s+(should|can)\s+i\s+(eat|drink|avoid)|\bdiet\b|\bfoods?\s+(to|should)|\bexercise\b|\bfasting\s+plan"
+    (ADVICE, r"\bhow\s+(to|do\s+i|can\s+i|should\s+i)\s+(deal|fix|improve|reduce|increase|lower|raise|manage|handle|bring)"
+             r"|\bwhat\s+(should|can|do)\s+i\s+do\b|\b(what|which)\s+(should|can)\s+i\s+(eat|drink|avoid)|\bdiet\b|\bfoods?\s+(to|should)|\bexercise\b|\bfasting\s+plan"
              r"|lose\s+weight|lifestyle|home\s+remed|ayurved|क्या\s*खा(ना|ऊँ|एँ)|खाना\s*चाहिए|परहेज|व्यायाम|ಏನು\s*ತಿನ್ನ|ಆಹಾರ\s*ಕ್ರಮ|ವ್ಯಾಯಾಮ"
              r"|kya\s+khana|kya\s+khaun|enu\s+tinnabeku"),
     (DIAGNOSIS, r"\bdo\s+i\s+have\b|\bhave\s+i\s+got\b|\bam\s+i\s+(diabetic|anaemic|anemic|sick|ill|okay|ok|fine|healthy|normal|going\s+to)"
