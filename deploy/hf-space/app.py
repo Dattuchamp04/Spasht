@@ -20,6 +20,20 @@ os.chdir(DEST)
 
 import uvicorn  # noqa: E402
 
+# Free Spaces run on ZeroGPU hardware, which refuses to start unless the app declares one GPU function
+# and reports start-up (Gradio normally does that on launch). Spasht never uses the GPU: it reads on CPU.
+try:
+    import spaces  # noqa: E402
+
+    @spaces.GPU(duration=5)
+    def gpu_available() -> bool:
+        return True
+
+    if spaces.zero.zerogpu_mode_enabled():
+        spaces.zero.startup()
+except ImportError:  # not on a ZeroGPU Space
+    pass
+
 from api.main import app  # noqa: E402
 
 if __name__ == "__main__":
