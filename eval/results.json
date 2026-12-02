@@ -46,15 +46,15 @@
   "latency_cpu_no_gpu": {
    "clean_pdf": {
     "p50_s": 0.05,
-    "p95_s": 0.09
+    "p95_s": 0.1
    },
    "phone_photo": {
-    "p50_s": 5.39,
-    "p95_s": 6.84
+    "p50_s": 5.2,
+    "p95_s": 6.76
    },
    "awful_photo": {
-    "p50_s": 5.78,
-    "p95_s": 6.31
+    "p50_s": 6.18,
+    "p95_s": 6.92
    }
   },
   "examples_of_failures": []
@@ -77,10 +77,9 @@
    "shown_unflagged": 28
   },
   "letter_confusion": {
-   "total": 265,
-   "held_for_confirmation": 234,
-   "not_extracted": 52,
-   "shown_unflagged": 31
+   "not_extracted": 96,
+   "total": 221,
+   "held_for_confirmation": 221
   },
   "plausible_digit_swap": {
    "total": 495,
@@ -88,5 +87,5 @@
    "held_for_confirmation": 8
   }
  },
- "runtime_s": 111.0
+ "runtime_s": 114.5
 }

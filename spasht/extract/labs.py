@@ -81,20 +81,25 @@ def _min_conf(span, conf_spans) -> float:
     return min(vals) if vals else 1.0
 
 
-_LABEL = re.compile(r"(?P<label>[A-Za-z][A-Za-z.()+\-/]*(?:\s+[A-Za-z(][A-Za-z.()+\-/]*){0,6})[\s:=\-]*(?=\d)")
+# a label, then separators, then a number that starts a token (not "l84", where a letter is glued to digits)
+_LABEL = re.compile(r"(?P<label>[A-Za-z][A-Za-z.()+\-/]*(?:\s+[A-Za-z(][A-Za-z.()+\-/]*){0,6})(?:\s+|\s*[:=\-]+\s*)(?=\d)")
 
 
 def parse_row(line: str, off: int, g: Glossary, lp: dict, conf_spans) -> Optional[LabResult]:
     if not re.search(r"\d", line):
         return None
+    known_name = False
     for m in g.test_alias_re.finditer(line):
         gid = g.id_for_alias(m.group(0))
         if not gid or g.by_id[gid]["kind"] != "lab_test":
             continue
+        known_name = True
         lab = _row_from(line, off, g, lp, conf_spans, gid, m.start(), m.end())
         if lab is not None or lab is False:
             return lab or None
-    # No known name: try an OCR-garbled long name ("BOSTNOPHILS 02 % 1-6"). The value itself is untouched.
+    if known_name:            # a real name whose value did not parse ("l84"): never re-read it another way
+        return None
+    # No known name at all: try an OCR-garbled long name ("NEUTROPHIIS 71 % 40-75"). The value is untouched.
     for m in _LABEL.finditer(line):
         label = m.group("label").strip()
         core = re.sub(r"\([^)]*\)?", " ", label)

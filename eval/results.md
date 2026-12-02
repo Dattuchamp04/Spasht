@@ -29,7 +29,7 @@ Checks are independent of the gates. Machine: CPU only, no GPU, no network.
 | Corruption | Values | Held for confirmation | Shown unflagged |
 | --- | --- | --- | --- |
 | decimal_drop | 256 | 228 | 28 |
-| letter_confusion | 265 | 234 | 31 |
+| letter_confusion | 221 | 221 | 0 |
 | plausible_digit_swap | 495 | 8 | 487 |
 
 Reading this honestly: letter confusions are always caught. Dropped decimals are caught when the result is physically impossible; when it is still possible (creatinine 1.4 -> 14) only the photo's OCR confidence can catch it. A plausible digit swap (9.8 -> 9.9) cannot be detected from text at all - that is exactly why low-confidence digits go to the Confirm screen with the photo crop beside them.
@@ -43,8 +43,8 @@ Reading this honestly: letter confusions are always caught. Dropped decimals are
 
 | Input | p50 | p95 |
 | --- | --- | --- |
-| clean_pdf | 0.05 s | 0.09 s |
-| phone_photo | 5.39 s | 6.84 s |
-| awful_photo | 5.78 s | 6.31 s |
+| clean_pdf | 0.05 s | 0.1 s |
+| phone_photo | 5.2 s | 6.76 s |
+| awful_photo | 6.18 s | 6.92 s |
 
-_Runtime 111.0 s._
+_Runtime 114.5 s._
