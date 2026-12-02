@@ -145,6 +145,9 @@ def read_photo(img: Image.Image, cloud: bool = False) -> list[dict]:
             jobs.append((lambda: _rapidocr(pre), pre))
         if tesseract_available():
             jobs.append((lambda: _tesseract(pre), pre))
+        from . import surya_reader
+        if surya_reader.available():         # your own Surya server (GPU): a table-aware voter
+            jobs.append((lambda: surya_reader.read(pre), pre))
         if os.environ.get("SPASHT_SHADOWPROOF") == "1" and rapidocr_available() and enh.available():
             clean = enh.enhance(img)
             jobs.append((lambda: _clean_tag(_rapidocr(clean)), clean))

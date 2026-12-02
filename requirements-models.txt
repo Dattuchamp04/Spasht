@@ -5,3 +5,8 @@ transformers>=4.44
 huggingface_hub>=0.24
 # presidio-analyzer>=2.2      # SPASHT_PRESIDIO=1 (also needs a spaCy English model)
 # llama-cpp-python>=0.3       # SPASHT_MEDGEMMA_GGUF, build-time glossary rewording only
+
+# Surya 2.5 (datalab-to/surya): table-aware OCR voter. Needs a Surya inference server (vLLM on GPU, or
+# llama.cpp on CPU). Enable with SPASHT_SURYA=1 (and SURYA_INFERENCE_URL for a remote server).
+# Code Apache-2.0; model weights under a modified OpenRAIL-M licence - read it before commercial use.
+surya-ocr>=0.24

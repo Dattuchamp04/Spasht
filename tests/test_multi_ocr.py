@@ -167,3 +167,28 @@ def test_photo_is_redacted_before_any_cloud_upload():
     out = ai.redact(img, text, spans)
     assert out.getpixel((90, 10)) == (0, 0, 0)        # the name is painted over
     assert out.getpixel((250, 10)) == (255, 255, 255) # the value is not
+
+
+def test_surya_table_blocks_become_aligned_rows_and_votes():
+    from types import SimpleNamespace as B
+    from spasht.ingest import surya_reader as sr
+    blocks = [B(reading_order=1, label="Table", html="<table><tr><th>Test</th><th>Result</th><th>Unit</th><th>Range"
+                "<tr><td>Haemoglobin<td>11.5<td>g/dL<td>12.0 - 15.0</tr><tr><td>Sodium<td>142<td>mmol/L<td>135 - 145"
+                "</table>", bbox=[10, 100, 610, 300], skipped=False, error=False),
+              B(reading_order=0, label="Text", html="<p>TRINITY HOSPITAL</p>", bbox=[0, 0, 300, 40],
+                skipped=False, error=False),
+              B(reading_order=2, label="Picture", html="", bbox=[0, 0, 1, 1], skipped=True, error=False)]
+    text, spans = sr.blocks_to_read(blocks)
+    assert text.split("\n") == ["TRINITY HOSPITAL", "Test  Result  Unit  Range",
+                                "Haemoglobin  11.5  g/dL  12.0 - 15.0", "Sodium  142  mmol/L  135 - 145"]
+    assert all(s[2] == sr.VOTE_CONFIDENCE for s in spans) and spans[-1][4] == (10, 100, 600, 200)
+    main = _read(ROWS, 0.55, "rapidocr")
+    r = analyze_ingested(_doc(main, {"text": text, "spans": spans, "engine": "surya:2.5", "image": None}))
+    assert all(l.cross_checked and not l.needs_user_confirm for l in r.labs)
+    assert "Surya 2.5" in r.ocr_readers
+
+
+def test_surya_is_off_unless_switched_on(monkeypatch):
+    from spasht.ingest import surya_reader as sr
+    monkeypatch.delenv("SPASHT_SURYA", raising=False)
+    assert not sr.available()

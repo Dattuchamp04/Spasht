@@ -20,8 +20,8 @@ QUALITY_LOW_FRACTION_MAX = 0.30
 
 
 ENGINE_NAMES = {"tesseract": "Tesseract", "rapidocr": "RapidOCR", "rapidocr+shadowproof": "RapidOCR (shadow-proof)",
-                "ocrspace": "OCR.space", "gemini": "Google Gemini", "groq": "Groq"}
-CLOUD_VOTERS = ("ocrspace", "gemini", "groq")   # no confidence of their own: votes, never sole authors
+                "ocrspace": "OCR.space", "gemini": "Google Gemini", "groq": "Groq", "surya": "Surya 2.5"}
+CLOUD_VOTERS = ("ocrspace", "gemini", "groq", "surya")   # no confidence of their own: votes, never sole authors
 
 
 def _family(engine: str) -> str:
