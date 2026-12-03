@@ -1,4 +1,6 @@
 // Typed client for the Spasht API (api/main.py).
+import uiEn from "./ui-en.json";
+
 export const API = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000").replace(/\/$/, "");
 
 export type State = "in_range" | "near" | "outside" | "critical" | "confirm";
@@ -30,6 +32,35 @@ export interface Reply {
   gate: string;
 }
 
+/** English screen text built into the app (scripts/export_web_ui.py): real words on first paint, before the API answers. */
+export const UI_EN = uiEn as UIStrings;
+
+/** Called while a free server wakes up (first visit after it slept), so the page can say so instead of hanging. */
+let onWaking: ((waking: boolean) => void) | null = null;
+export const setWakingListener = (fn: ((waking: boolean) => void) | null) => { onWaking = fn; };
+
+const sleep = (ms: number) => new Promise(r => setTimeout(r, ms));
+
+/** fetch that rides out a cold start: network errors and 502/503/504 are retried for up to ~90 s. */
+async function call(url: string, init?: RequestInit): Promise<Response> {
+  const until = Date.now() + 90_000;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const res = await fetch(url, init);
+      if (![502, 503, 504].includes(res.status) || Date.now() > until) { if (attempt) onWaking?.(false); return res; }
+    } catch (e) {
+      if (Date.now() > until) { onWaking?.(false); throw new Error("Cannot reach the Spasht engine. Please check your connection and try again."); }
+    }
+    onWaking?.(true);
+    await sleep(Math.min(8000, 1500 * (attempt + 1)));
+  }
+}
+
+/** Warm the server as soon as the page opens, so it is ready by the time a report is chosen. */
+export async function wake(): Promise<boolean> {
+  try { return (await call(`${API}/api/health`, { cache: "no-store" })).ok; } catch { return false; }
+}
+
 async function json<T>(res: Response): Promise<T> {
   if (!res.ok) {
     let msg = `${res.status}`;
@@ -42,32 +73,32 @@ async function json<T>(res: Response): Promise<T> {
 export async function analyzeFile(file: File, lang: string, cloud: boolean): Promise<Report> {
   const fd = new FormData();
   fd.append("file", file); fd.append("lang", lang); fd.append("cloud_ocr", String(cloud));
-  return json(await fetch(`${API}/api/analyze`, { method: "POST", body: fd }));
+  return json(await call(`${API}/api/analyze`, { method: "POST", body: fd }));
 }
 
 export async function analyzeText(text: string, lang: string): Promise<Report> {
   const fd = new FormData();
   fd.append("text", text); fd.append("lang", lang);
-  return json(await fetch(`${API}/api/analyze`, { method: "POST", body: fd }));
+  return json(await call(`${API}/api/analyze`, { method: "POST", body: fd }));
 }
 
 export async function analyzeSample(name: string, lang: string): Promise<Report> {
-  return json(await fetch(`${API}/api/samples/${encodeURIComponent(name)}?lang=${lang}`, { method: "POST" }));
+  return json(await call(`${API}/api/samples/${encodeURIComponent(name)}?lang=${lang}`, { method: "POST" }));
 }
 
 export async function getReport(id: string, lang: string): Promise<Report> {
-  return json(await fetch(`${API}/api/report/${id}?lang=${lang}`));
+  return json(await call(`${API}/api/report/${id}?lang=${lang}`));
 }
 
 export async function confirm(id: string, corrections: Record<number, string>, sex: string | null, lang: string): Promise<Report> {
-  return json(await fetch(`${API}/api/report/${id}/confirm`, {
+  return json(await call(`${API}/api/report/${id}/confirm`, {
     method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ corrections, sex, lang }),
   }));
 }
 
 export async function ask(id: string, question: string, lang: string, explain: boolean): Promise<Reply> {
-  return json(await fetch(`${API}/api/report/${id}/ask`, {
+  return json(await call(`${API}/api/report/${id}/ask`, {
     method: "POST", headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ question, lang, explain }),
   }));
@@ -84,9 +115,9 @@ export interface UIStrings {
 }
 
 export async function getUI(lang: string): Promise<UIStrings> {
-  return json(await fetch(`${API}/api/ui?lang=${lang}`));
+  return json(await call(`${API}/api/ui?lang=${lang}`));
 }
 
 export async function getSamples(): Promise<string[]> {
-  return json(await fetch(`${API}/api/samples`));
+  return json(await call(`${API}/api/samples`));
 }

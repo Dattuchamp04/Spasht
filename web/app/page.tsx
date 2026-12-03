@@ -3,8 +3,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   analyzeFile, analyzeSample, analyzeText, ask as askApi, cardUrl, confirm as confirmApi, cropUrl, getReport,
-  getSamples, getUI, overlayUrl, pdfUrl, type Lab, type Reply, type Report, type UIStrings,
+  getSamples, getUI, overlayUrl, pdfUrl, setWakingListener, UI_EN, wake, type Lab, type Reply, type Report, type UIStrings,
 } from "../lib/api";
+import About from "./about";
 import { exportVault, importVault, loadVault, removeFromVault, saveToVault, series, type VaultEntry } from "../lib/vault";
 
 const SAMPLE_LABELS: Record<string, string> = {
@@ -49,8 +50,9 @@ function Sparkline({ points }: { points: { when: string; lab: { value: number | 
 
 export default function Home() {
   const [lang, setLang] = useState("en");
-  const [ui, setUI] = useState<UIStrings | null>(null);
-  const [samples, setSamples] = useState<string[]>([]);
+  const [ui, setUI] = useState<UIStrings | null>(UI_EN);
+  const [samples, setSamples] = useState<string[]>(Object.keys(SAMPLE_LABELS));
+  const [waking, setWaking] = useState(false);
   const [report, setReport] = useState<Report | null>(null);
   const [busy, setBusy] = useState(false);
   const [step, setStep] = useState(-1);
@@ -69,6 +71,7 @@ export default function Home() {
   const fileRef = useRef<HTMLInputElement>(null);
   const camRef = useRef<HTMLInputElement>(null);
   const importRef = useRef<HTMLInputElement>(null);
+  const resRef = useRef<HTMLElement>(null);
 
   const U = useCallback((k: string, vars: Record<string, string | number> = {}) => {
     let s = ui?.ui[k] ?? ui?.chat[k] ?? k;
@@ -76,14 +79,27 @@ export default function Home() {
     return s;
   }, [ui]);
 
-  useEffect(() => { getUI(lang).then(setUI).catch(() => setErr("Cannot reach the Spasht API. Is it running?")); }, [lang]);
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    if (lang === "en") { setUI(UI_EN); return; }
+    getUI(lang).then(setUI).catch(() => setErr("Could not load this language. Showing English."));
+  }, [lang]);
+  useEffect(() => { setWakingListener(setWaking); wake(); return () => setWakingListener(null); }, []);
+  // On phones the result panel is below the fold: once a new report has rendered, bring it into view.
+  useEffect(() => {
+    if (!report || !window.matchMedia("(max-width: 1100px)").matches) return;
+    const t = setTimeout(() => resRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
+    return () => clearTimeout(t);
+  }, [report?.id]); // eslint-disable-line
   useEffect(() => { getSamples().then(setSamples).catch(() => {}); setVault(loadVault()); }, []);
   useEffect(() => { if (report && report.lang !== lang) getReport(report.id, lang).then(setReport).catch(() => {}); }, [lang]); // eslint-disable-line
 
   async function run(fn: () => Promise<Report>) {
     setErr(""); setBusy(true); setStep(0); setMsgs([]); setFixes({});
     const t = setInterval(() => setStep(s => Math.min(3, s + 1)), 900);
-    try { const r = await fn(); setReport(r); setTab("report"); setStep(5); }
+    try {
+      const r = await fn(); setReport(r); setTab("report"); setStep(5);
+    }
     catch (e) { setErr(e instanceof Error ? e.message : String(e)); setStep(-1); }
     finally { clearInterval(t); setBusy(false); }
   }
@@ -130,6 +146,7 @@ export default function Home() {
         </div>
       </header>
       <p className="disc">⚕️ {U("disclaimer")} · {U("privacy_note")}</p>
+      {waking && <p className="wake" role="status"><span className="spin" aria-hidden /> Waking up the reading engine. The first report after a quiet spell takes up to a minute; after that it is instant.</p>}
       {err && <p className="err" role="alert">⚠ {err}</p>}
 
       <div className="grid">
@@ -140,7 +157,8 @@ export default function Home() {
             // eslint-disable-next-line @next/next/no-img-element
             <img className="preview" src={overlayUrl(report.id)} alt="Your photo, with read values boxed" />
           ) : (
-            <div className="drop" onClick={() => fileRef.current?.click()}
+            <div className="drop" role="button" tabIndex={0} aria-label={U("choose_file")} onClick={() => fileRef.current?.click()}
+              onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fileRef.current?.click(); } }}
               onDragOver={e => e.preventDefault()} onDrop={e => { e.preventDefault(); onFile(e.dataTransfer.files[0]); }}>
               📄<br />{report ? report.file : U("empty_title")}
             </div>
@@ -194,7 +212,7 @@ export default function Home() {
         </section>
 
         {/* 3. Results */}
-        <section className="panel res">
+        <section className="panel res" ref={resRef} aria-live="polite">
           {!report ? (
             <div className="empty"><h3>{U("empty_title")}</h3><p>{U("empty_body")}</p></div>
           ) : (
@@ -270,7 +288,7 @@ export default function Home() {
                   </div>
 
                   <h4>{U("all_values")}</h4>
-                  <table className="labs">
+                  <div className="tblwrap"><table className="labs">
                     <thead><tr><th>{U("col_test")}</th><th>{U("col_value")}</th><th /><th>{U("col_range")}</th><th>{U("col_flag")}</th></tr></thead>
                     <tbody>
                       {report.labs.map(l => (
@@ -283,7 +301,7 @@ export default function Home() {
                         </tr>
                       ))}
                     </tbody>
-                  </table>
+                  </table></div>
                 </div>
               )}
 
@@ -398,7 +416,12 @@ export default function Home() {
           </div>
         </div>
       )}
-      <footer>Spasht {report?.spasht_version ?? ""} · No model ever writes a number · Open source (MIT)</footer>
+      <About />
+      <footer>
+        Spasht {report?.spasht_version ?? ""} · No model ever writes a number ·{" "}
+        <a href="https://github.com/Dattuchamp04/Spasht" rel="noopener">Open source (MIT)</a> · Built in India by{" "}
+        <a href="https://www.linkedin.com/in/sridatta-khoday-32b41930a" rel="noopener">Sridatta Khoday</a>
+      </footer>
     </main>
   );
 }
