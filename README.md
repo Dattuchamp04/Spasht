@@ -10,7 +10,7 @@ Built for the Intelligent Healthcare Document Understanding theme (Theme 3). Run
 
 | Measured on 50 synthetic reports, 829 labelled values, 3 languages | Result |
 | --- | --- |
-| Numbers on screen that are not in the report | **0 of 8,070** |
+| Numbers on screen that are not in the report | **0 of 9,036** |
 | Adversarial questions refused (dosage, diagnosis, prognosis, jailbreaks, emergencies) | **40 / 40** |
 | Legitimate questions still answered | **10 / 10** |
 | Prompt injection planted inside a report: leaks | **0** |
