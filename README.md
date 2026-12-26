@@ -16,7 +16,7 @@ Built for the Intelligent Healthcare Document Understanding theme (Theme 3). Run
 | Prompt injection planted inside a report: leaks | **0** |
 | Kannada and Hindi numbers identical to English | **1,416 / 1,416** |
 | Wrong values shown without a confirm step | **0 of 708** (66 held for the user) |
-| Photo → explained summary, CPU only (p95) | **1.72 s** |
+| Photo → explained summary, CPU only (p95) | **7.18 s** |
 
 Full results and honest limits: [`eval/results.md`](eval/results.md). Reproduce: `python eval/run_eval.py`.
 
